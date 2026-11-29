@@ -1,0 +1,3 @@
+H A 6111 E B 106 F p 3 o 0 eqs 72
+H A 6111 E B 106 F p 3 o 1 eqs 72
+T cells 45 pairs 79546085 hits 2

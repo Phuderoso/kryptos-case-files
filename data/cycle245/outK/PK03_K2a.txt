@@ -1,0 +1,5 @@
+H A 40980 E B 30 E p 1 o 0 eqs 72
+H A 40980 E B 30 E p 1 o 1 eqs 72
+H A 40980 F B 30 F p 1 o 0 eqs 72
+H A 40980 F B 30 F p 1 o 1 eqs 72
+T cells 5 pairs 9158136 hits 4
