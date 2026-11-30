@@ -8,3 +8,6 @@ b1e0101767800f2c218c2b6b92f2e028b3ead0fd73eba4116ff7f153c3c18c01  devplants.py
 4a02ba4eca0b6840a3a5eafe00678e854b25703c36b99e9e26a7697d4ed89f69  qg.bin
 28b9e852f588dac5b2ae2552b6db81540018cbfc2808c1910369c1a32d287a43  texts243.txt
 4f750da21fc555ce158ad1b25e77840af2f14a6fa0aa74154f81e45b2f9ce432  tri245.py
+# post-run (cycle 246 results commit): sa246.c fixed to skip UNSAT start lines (the PREREG sha above is the pre-fix file; see case 232), analyze246.py added
+4cef65a6c8883c0340091df1ae0f2e87bb6a5121d4eed0015dc5bc6bf88b8860  sa246.c
+77e7de78b84ce4de8076ac172bef949e41fe73df8d9e6e6630ba4ff42648b8bc  analyze246.py

@@ -1,0 +1,1 @@
+worked example: [('M', 'F', 'F', 'O'), ('O', 'H', 'I', 'B'), ('I', 'B', 'D', 'P')] -> carved starts OBK

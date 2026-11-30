@@ -1,0 +1,27 @@
+# scope=cycle246 Part B gate B-P (23 plants, one per case-231 SAT cell)
+# text=PB00-PB22 input_sha256=eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab (97-letter string, no newline)
+# tool=sa246.c tool_sha256=4cef65a6c8883c0340091df1ae0f2e87bb6a5121d4eed0015dc5bc6bf88b8860
+# seed=209811 args=LAM=MU=20 T 1.0->0.05 R4 IT40000; input_sha is K4's (texts in plantsB246.tsv)
+PB00 5 0 qmean -5.81520 match 35 not
+PB01 7 0 qmean -4.41319 match 94 RECOVERED
+PB02 10 0 qmean -5.58526 match 29 not
+PB03 16 0 qmean -5.81087 match 28 not
+PB04 23 0 qmean -5.83501 match 30 not
+PB05 29 0 qmean -5.46303 match 31 not
+PB06 6 1 qmean -6.08357 match 35 not
+PB07 7 1 qmean -5.44079 match 40 not
+PB08 13 1 qmean -6.03093 match 31 not
+PB09 17 1 qmean -5.85493 match 34 not
+PB10 18 1 qmean -5.70543 match 26 not
+PB11 19 1 qmean -5.64622 match 40 not
+PB12 30 1 qmean -5.62710 match 37 not
+PB13 67 1 qmean -5.66041 match 40 not
+PB14 70 1 qmean -5.15237 match 49 not
+PB15 71 1 qmean -5.68966 match 37 not
+PB16 75 1 qmean -5.95803 match 34 not
+PB17 76 1 qmean -5.91234 match 28 not
+PB18 85 1 qmean -6.17264 match 33 not
+PB19 88 1 qmean -5.84036 match 29 not
+PB20 89 1 qmean -5.29036 match 48 not
+PB21 92 1 qmean -5.90809 match 34 not
+PB22 93 1 qmean -5.96150 match 30 not

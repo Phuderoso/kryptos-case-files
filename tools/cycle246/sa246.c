@@ -79,6 +79,7 @@ int main(void){
   char lab[64], cts[256], bs[64]; int p,o,R; long long IT; unsigned long long seed;
   while(scanf("%63s %255s %d %d %llu %d %lld %63s",lab,cts,&p,&o,&seed,&R,&IT,bs)==8){
     int ct[97]; for(int i=0;i<N;i++) ct[i]=cts[i]-'A'; build(p,o); rs=seed*0x9E3779B97F4A7C15ULL+12345;
+    if(bs[0]!='R' && strlen(bs)!=27){ printf("%s %d %d SKIPPED_%s\n",lab,p,o,bs); fflush(stdout); continue; } /* UNSAT cell (fix, see case 232) */
     int B0[27], RANDSTART=(bs[0]=='R'); int lc[27];   /* BSTART 'R' = fresh random B every restart */
     if(!RANDSTART){ for(int t=0;t<27;t++) B0[sym(bs[t])]=t;   /* Bc[symbol]=cell */
       if(!crib_ok(ct,B0,lc)){ printf("%s %d %d START_INCONSISTENT\n",lab,p,o); fflush(stdout); continue; } }

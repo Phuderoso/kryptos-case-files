@@ -1,0 +1,27 @@
+# scope=cycle246 Part A hit counts
+# text=K4+NA00-11+PA00-09 input_sha256=eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab (97-letter string, no newline)
+# tool=ser246.py tool_sha256=72171222107298f9aeacaaca0fc54ded2edb2f074e3a038e309b9225e1a5c591
+# seed=209809/209810 args=p 1-24
+K4 distinct perms 555 hits 0
+NA00 distinct perms 555 hits 0
+NA01 distinct perms 555 hits 0
+NA02 distinct perms 555 hits 0
+NA03 distinct perms 555 hits 0
+NA04 distinct perms 555 hits 0
+NA05 distinct perms 555 hits 0
+NA06 distinct perms 555 hits 0
+NA07 distinct perms 555 hits 0
+NA08 distinct perms 555 hits 0
+NA09 distinct perms 555 hits 0
+NA10 distinct perms 555 hits 0
+NA11 distinct perms 555 hits 0
+PA00 distinct perms 555 hits 3
+PA01 distinct perms 555 hits 4
+PA02 distinct perms 555 hits 14
+PA03 distinct perms 555 hits 10
+PA04 distinct perms 555 hits 6
+PA05 distinct perms 555 hits 40
+PA06 distinct perms 555 hits 26
+PA07 distinct perms 555 hits 112
+PA08 distinct perms 555 hits 4
+PA09 distinct perms 555 hits 3

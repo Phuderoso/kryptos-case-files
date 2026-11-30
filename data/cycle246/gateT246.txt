@@ -1,0 +1,6 @@
+# scope=cycle246 gate T (A: ser246 consistent vs decrypt; B: C map vs tri245.decode)
+# text=random input_sha256=eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab (97-letter string, no newline)
+# tool=ser246.py tool_sha256=72171222107298f9aeacaaca0fc54ded2edb2f074e3a038e309b9225e1a5c591
+# seed=209815 args=2000 each
+gateT-A 2000 positives 1000 mismatches 0
+gateT 2000 mismatches 0
