@@ -1,0 +1,36 @@
+cycle 206 anagram_tokens_distinct 20 files 1 shared_with_other_cycles 20 cycles 215
+cycle 208 anagram_tokens_distinct 20 files 1 shared_with_other_cycles 20 cycles 215
+cycle 210 anagram_tokens_distinct 62 files 3 shared_with_other_cycles 0 
+cycle 211 anagram_tokens_distinct 200 files 1 shared_with_other_cycles 0 
+cycle 212 anagram_tokens_distinct 20 files 1 shared_with_other_cycles 0 
+cycle 213 anagram_tokens_distinct 100 files 1 shared_with_other_cycles 0 
+cycle 214 anagram_tokens_distinct 30 files 2 shared_with_other_cycles 0 
+cycle 215 anagram_tokens_distinct 40 files 1 shared_with_other_cycles 40 cycles 206,208
+cycle 216 anagram_tokens_distinct 30 files 2 shared_with_other_cycles 0 
+cycle 218 anagram_tokens_distinct 1 files 1 shared_with_other_cycles 0 
+cycle 219 anagram_tokens_distinct 9 files 2 shared_with_other_cycles 8 cycles 223
+cycle 220 anagram_tokens_distinct 8 files 2 shared_with_other_cycles 0 
+cycle 221 anagram_tokens_distinct 1 files 1 shared_with_other_cycles 0 
+cycle 222 anagram_tokens_distinct 1 files 1 shared_with_other_cycles 0 
+cycle 223 anagram_tokens_distinct 168 files 2 shared_with_other_cycles 8 cycles 219
+cycle 224 anagram_tokens_distinct 120 files 2 shared_with_other_cycles 0 
+cycle 225 anagram_tokens_distinct 8 files 2 shared_with_other_cycles 0 
+cycle 228 anagram_tokens_distinct 8 files 2 shared_with_other_cycles 0 
+cycle 229 anagram_tokens_distinct 16 files 1 shared_with_other_cycles 0 
+cycle 230 anagram_tokens_distinct 11 files 2 shared_with_other_cycles 0 
+cycle 231 anagram_tokens_distinct 20 files 1 shared_with_other_cycles 0 
+cycle 232 anagram_tokens_distinct 32 files 1 shared_with_other_cycles 0 
+cycle 234 anagram_tokens_distinct 1 files 1 shared_with_other_cycles 0 
+cycle 235 anagram_tokens_distinct 24 files 1 shared_with_other_cycles 0 
+cycle 236 anagram_tokens_distinct 6 files 1 shared_with_other_cycles 0 
+cycle 237 anagram_tokens_distinct 26 files 2 shared_with_other_cycles 0 
+cycle 238 anagram_tokens_distinct 2 files 1 shared_with_other_cycles 0 
+cycle 239 anagram_tokens_distinct 6 files 1 shared_with_other_cycles 0 
+cycle 240 anagram_tokens_distinct 12 files 1 shared_with_other_cycles 0 
+cycle 241 anagram_tokens_distinct 24 files 1 shared_with_other_cycles 0 
+cycle 242 anagram_tokens_distinct 12 files 1 shared_with_other_cycles 0 
+cycle 243 anagram_tokens_distinct 12 files 1 shared_with_other_cycles 1 cycles 244
+cycle 244 anagram_tokens_distinct 25 files 2 shared_with_other_cycles 1 cycles 243
+cycle 245 anagram_tokens_distinct 24 files 2 shared_with_other_cycles 0 
+cycle 246 anagram_tokens_distinct 12 files 2 shared_with_other_cycles 0 
+total distinct anagram nulls 1062 appearing in >1 cycle 49

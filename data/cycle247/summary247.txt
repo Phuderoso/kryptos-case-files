@@ -1,0 +1,28 @@
+# scope=cycle247 audit (PREREG247, local 39b1cb7) summary
+# text=K4 input_sha256=eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab (97-letter string, no newline)
+# tools: 657545a6358096b5 null247.py; 034a15a684308139 partb247.py; cd53bce707ce57e2 memb247.py; 713ece0d046a7e50 twin247.py; 4f11cccd436513c7 val218.py; 50f5890de3909643 run247.sh; d80fec640efc53d8 sa247fix.c; sa246.c 4cef65a6c8883c03 (unchanged)
+# seeds: 209816 (T1 fresh nulls), 209817 (T2 plants), 209818 (T2 SA base), 209819 (T2 nulls), 209820 (T5), 209821 (T4 control); next free 209822
+# run: run247.sh 10:37:50-10:38:21 MST (31 s wall); post-hoc sa247fix PC04 4.6 s
+T1a strict-crib analytic E per text (case 232 Part A, 319,680 cells) = 0.02508; P(0 hits in 12 nulls) = 0.740 -> published 0/12 is EXPECTED
+T1b one-crib live gate: 24 null texts distinct 24, anagrams 24, = K4 0, min pairwise Hamming 87
+    R-B (BERLINCLOCK): E 126,863.1; null mean 126,921.8 (ratio 1.0005; old 126,870.6, fresh 126,973.0; range 126,387-127,655); K4 126,881 -> PASS
+    R-E (EASTNORTHEAST): E 97,392.5; null mean 97,366.2 (ratio 0.9997; old 97,398.8, fresh 97,333.7; range 97,039-97,711); K4 97,116 -> PASS
+    -> T1b PASS (no frozen-layout bug in the case 232 null pipeline)
+T1c sweep (sweep247.txt): 1,062 distinct K4-anagram nulls in data/ tools/ cycle2xx; 49 appear in >1 cycle, all labelled reuses:
+    40 = cycle 215 cmds.txt (case 201 cluster recount of the case 193 / 195 nulls, seeds 206206 / 208208, declared);
+    8 = cycle 223 texts.tsv re-reading cycle 219's nulls 209234... (labels null2092xx, regeneration of case 205 cells in case 209, declared);
+    1 = data/cycle244/null771.tsv = cycle 243 null 209771 (case 230 gate T reproduction, declared). Unexplained duplicates: 0.
+    Code reading, cycles 231-246 (every mknull*.py, tri245.gen, ser246.gen, gatet246, plant232): each null is a fresh list(K4) shuffled
+    with its own seed or the next draw of one RNG stream inside the per-null loop; no generator draws once and reuses. -> no BUG
+T2 7:o0 power (gateC247.txt): plants recovered 0/10 (PC00-PC09 match 25-40/97; PC04 NONE = sentinel bug, see below), Wilson 95% [0, 0.278]
+    with case 232's PB01: 1/11 [0.016, 0.377]. Registered rule k = 0 -> 7:o0 relabelled NOT TESTABLE (no power).
+    K4 re-run (SA 209818): -5.95915 (case 232: -5.98733). Fresh nulls 209819: 9 crib-consistent (3 UNSAT skipped): -5.94623, -5.66407,
+    -6.19419, -6.08458, -6.11095, -5.83821, -6.11388, -5.93252, -6.22935; 4/9 >= K4. Descriptive only (cell untestable).
+    BUG (sa246.c): the start-string sentinel 'R' (= random B) is tested as bs[0]=='R', so a SAT model whose first symbol is R is read as
+    a random start. PC04's model began with R -> 4 random restarts, no crib-exact state (NONE). Case 232's 36 job lines: 0 began with R
+    (unaffected). Post hoc (sa247fix.c, sentinel = the 1-char string "R"): PC04 match 29/97, not recovered -> k stays 0 (0/11 post hoc).
+T3 case 232's 555 permutations vs bank.bin (165,065 rows) and all.bin (165,782 rows): 0 rows, 0 inverse rows -> no overlap (new coverage)
+T4 keys218 value audit (val218.txt): 7,719 / 7,719 rows rebuilt, 0 mismatches; planted wrong-term control 40/40 -> VERIFIED
+    convention: 'first 900 digits' includes the integer part (ln 2 starts 0693...); all 400 ln2 rows depend on it (400/400 differ otherwise)
+T5 I-412 Z26 reflection identities: 7 x 10,000 draws, 0 mismatches; alpha.bin 86,731 alphabets, 57,602 with reverse listed (28,801 pairs), 0 self-reverse
+T6 S18 blind check: Voynich c9944df (freeze) / 58a9a65 (result), AGREE; her keys237 sha b43e35db...e414f = HASHES237 line 13; her b-file sha 8000706b = data/cycle237/b005341.txt

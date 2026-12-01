@@ -1,0 +1,9 @@
+(V, X, Y^R, k) == (B, X, Y, k') : mismatches 0 / 10000
+(B, X, Y^R, k) == (V, X, Y, k') : mismatches 0 / 10000
+(A, X, Y^R, k) == (B, X, Y, k') : mismatches 0 / 10000
+(V, X^R, Y, k) == (B, X, Y, k') : mismatches 0 / 10000
+(B, X^R, Y, k) == (V, X, Y, k') : mismatches 0 / 10000
+(A, X^R, Y, k) == (B, X, Y, k') : mismatches 0 / 10000
+(V, X^R, Y^R, k) == (A, X, Y, k') : mismatches 0 / 10000
+total mismatches 0
+alpha.bin sha256 2b4ffb693ddd62965ba0e30ccf165f63cdc3916c950d8a28370c0ec05113c84b alphabets 86731 distinct 86731 reverse_listed 57602 self_reverse 0 reverse_pairs 28801

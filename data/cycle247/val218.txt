@@ -1,0 +1,9 @@
+keys218.bin sha256 e3f46e438b2131bb76dde8bec897567ed51c2641166ef9574e6d404cebfdb872 rows 7719 tsv rows 7719
+pi head 314159265358 e 27182818 ln2 06931471 phi 16180339
+families {'B': 648, 'N': 648, 'NP': 648, 'D2': 1225, 'D3': 1474, 'T3': 3076} mismatches 0
+ln2 rows differing under the no-leading-zero reading: 400 of 400
+hand B U:KRYPTOS 0 0 [23, 4, 11, 2, 6, 1, 5, 23, 4, 11]
+hand D2 U:KRYPTOS 0 0 [23, 4, 11, 2, 6, 1, 5, 23, 4, 11]
+hand T3 pi 0 0 [2, 3, 5, 20, 17, 11, 14, 4, 0, 15]
+hand T3 ded_mdy 0 -1 [5, 6, 16, 24, 16, 10, 4, 1, 5, 6]
+planted wrong-term control flagged 40 / 40

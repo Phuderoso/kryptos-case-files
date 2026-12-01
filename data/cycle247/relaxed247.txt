@@ -1,0 +1,33 @@
+{
+ "check": {
+  "distinct": 24,
+  "anagram": 24,
+  "equal_K4": 0,
+  "min_hamming": 87
+ },
+ "gate_B": {
+  "E": 126863.14594025804,
+  "mean": 126921.79166666667,
+  "ratio": 1.0004622755172432,
+  "min": 126387,
+  "max": 127655,
+  "all_equal": false,
+  "K4": 126881,
+  "old_mean": 126870.58333333333,
+  "fresh_mean": 126973.0,
+  "PASS": true
+ },
+ "gate_E": {
+  "E": 97392.45866616411,
+  "mean": 97366.20833333333,
+  "ratio": 0.9997304685271294,
+  "min": 97039,
+  "max": 97711,
+  "all_equal": false,
+  "K4": 97116,
+  "old_mean": 97398.75,
+  "fresh_mean": 97333.66666666667,
+  "PASS": true
+ },
+ "PASS": true
+}

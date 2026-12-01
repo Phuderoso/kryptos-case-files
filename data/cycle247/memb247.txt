@@ -1,0 +1,6 @@
+bank.bin sha256 004ffc248d17e1a3fbb918122d580c4a0b2461ab4f4d43f3efbdc2e006e7e862 rows 165065 distinct_rows 165064
+  case232 perms 555 found_as_row 0 found_as_inverse_row 0 any 0
+  configs covered by read-off R: {}
+all.bin sha256 8a9e1b3200cf803cc03fda7f60d0e181dacf479b127077c2632d818a45f9e857 rows 165782 distinct_rows 165740
+  case232 perms 555 found_as_row 0 found_as_inverse_row 0 any 0
+  configs covered by read-off R: {}
