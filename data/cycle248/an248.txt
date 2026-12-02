@@ -1,0 +1,45 @@
+plant PL00 perm 6119 knight:7x14:s3.4:m3:rowb:C:1 ['KA', 'V', 21, 'T'] recovered
+plant PL01 perm 133008 knight:12x12:s2.2:m1:col:C:1 ['KA', 'V', 8, 'T'] recovered
+plant PL02 perm 56712 knight:5x20:s4.2:m2:col:S:0 ['AZKA', 'B', 23, 'T'] recovered
+plant PL03 perm 77092 knight:8x13:s3.8:m6:col:C:1 ['AZ', 'V', 5, 'T'] recovered
+plant PL04 perm 103952 knight:6x17:s3.2:m7:rowb:C:1 ['AZ', 'A', 20, 'T'] recovered
+plant PL05 perm 68997 knight:25x4:s7.3:m7:rowb:S:0 ['KA', 'V', 21, 'S'] recovered
+plant PL06 perm 142764 knight:12x12:s8.9:m2:rowb:C:1 ['KAAZ', 'B', 22, 'S'] recovered
+plant PL07 perm 70584 knight:25x4:s23.3:m6:rowb:C:1 ['AZ', 'A', 6, 'S'] recovered
+plant PL08 perm 23930 knight:14x7:s13.0:m0:rowb:C:0 ['KAAZ', 'A', 11, 'S'] recovered
+plant PL09 perm 105019 knight:6x17:s3.12:m0:col:C:0 ['AZ', 'A', 24, 'T'] recovered
+plant PL10 perm 54818 knight:5x20:s2.10:m2:colb:C:0 ['AZKA', 'V', 16, 'T'] recovered
+plant PL11 perm 30390 knight:9x11:s7.5:m5:row:C:0 ['KAAZ', 'A', 23, 'T'] recovered
+plant PL12 perm 95321 knight:13x8:s10.7:m5:col:S:0 ['AZ', 'A', 4, 'T'] recovered
+plant PL13 perm 53647 knight:5x20:s1.9:m1:rowb:C:1 ['AZ', 'B', 15, 'T'] recovered
+plant PL14 perm 3015 knight:7x14:s1.7:m2:rowb:S:1 ['KA', 'B', 23, 'T'] recovered
+plant PL15 perm 42917 knight:10x10:s3.4:m7:row:S:1 ['KAAZ', 'A', 18, 'S'] recovered
+plant PL16 perm 28898 knight:9x11:s5.3:m7:colb:C:0 ['KAAZ', 'B', 2, 'S'] recovered
+plant PL17 perm 13678 knight:14x7:s1.0:m6:col:S:0 ['AZKA', 'A', 17, 'T'] recovered
+plant PL18 perm 43049 knight:10x10:s3.6:m0:col:S:1 ['KAAZ', 'A', 8, 'S'] recovered
+plant PL19 perm 62409 knight:20x5:s11.4:m1:rowb:S:1 ['KA', 'A', 8, 'T'] recovered
+gate P 20 / 20
+band M: K4 0  nulls mean 0.00 min 0 max 0  rank(K4>=null) 24/24
+band p1-8: K4 0  nulls mean 0.00 min 0 max 0  rank(K4>=null) 24/24
+band p9-16: K4 0  nulls mean 0.00 min 0 max 0  rank(K4>=null) 24/24
+band p17-24: K4 236  nulls mean 241.50 min 182 max 308  rank(K4>=null) 14/24
+K4 hits by p {24: 236}
+null hits by p (sum of 24) {22: 11, 23: 181, 24: 5604}
+best NC (nq>=10): K4 -7.468  nulls [-7.785, -7.728, -7.615, -7.602, -7.58, -7.569, -7.557, -7.538, -7.523, -7.504, -7.503, -7.499, -7.489, -7.465, -7.461, -7.459, -7.436, -7.431, -7.402, -7.392, -7.388, -7.367, -7.364, -7.278]
+plants best NC [-7.587, -7.522, -7.411, -5.016, -4.828, -4.58, -4.57, -4.569, -4.532, -4.417, -4.389, -4.372, -4.101, -4.054, -3.986, -3.986, -3.985, -3.965, -3.841, -3.799]
+K4 top 12 hits by NC:
+  NC -7.468 nq 57 all -6.593 KRXSFEUMMSIONONUMFRLWEASTNORTHEASTGIDQPPVMZMVU?PNFOLDVJAJJKWJE?BERLINCLOCK?CTPSUVPFGUDTORSDJIHYU? perm 148093 knight:3x33:s0.22:m4:colb:S:0 KAAZ V p24 T keyknown 23
+  NC -7.468 nq 57 all -6.593 KRXSFEUMMSIONONUMFRLWEASTNORTHEASTGIDQPPVMZMVU?PNFOLDVJAJJKWJE?BERLINCLOCK?CTPSUVPFGUDTORSDJIHYU? perm 148093 knight:3x33:s0.22:m4:colb:S:0 KAAZ A p24 T keyknown 23
+  NC -7.476 nq 64 all -6.852 JHYLORRAIODFUQPADZVSXEASTNORTHEASTNVGHCBUONFLEAETIRZSYBVGQSISRGBERLINCLOCKHDTQXIRZAYASMENGNHUTNMT perm 68444 knight:25x4:s2.0:m3:colb:C:1 KAAZ B p24 T keyknown 24
+  NC -7.494 nq 55 all -6.614 YC?NMDENOTHPAUKIWXIFEEASTNORTHEASTMBWX?UWLFFZLJBSRLDIMPYXVOUDI?BERLINCLOCK?NWDNTPUWNGXWPGGALCCECU perm 149256 gmort:33x3:id:rev1:rowb:S:1 AZKA B p24 T keyknown 23
+  NC -7.524 nq 55 all -6.61 KRXFFEUMMSIONONUMFRLWEASTNORTHEASTGIDQPPVMZMVU?PNFOLDVJAJJKWJE?BERLINCLOCK?CTPSUVPUSTGOJIDUDSR?HY perm 148095 knight:3x33:s0.22:m4:colb:C:0 KAAZ V p24 T keyknown 23
+  NC -7.524 nq 55 all -6.61 KRXFFEUMMSIONONUMFRLWEASTNORTHEASTGIDQPPVMZMVU?PNFOLDVJAJJKWJE?BERLINCLOCK?CTPSUVPUSTGOJIDUDSR?HY perm 148095 knight:3x33:s0.22:m4:colb:C:0 KAAZ A p24 T keyknown 23
+  NC -7.589 nq 64 all -6.929 LRYMONRHIUDFUQPADZVSXEASTNORTHEASTNVGHCBNOTFYEZEVARQSIBUGLSISRGBERLINCLOCKHDTQXIRZAYASMENGNHOTJAT perm 69052 knight:25x4:s8.0:m3:colb:C:1 KAAZ B p24 T keyknown 24
+  NC -7.594 nq 64 all -6.875 WVNTDOFEEHTVXZYEMRLKYEASTNORTHEASTJTQWLESSVPMDREQSHUVJPCOASNYMFBERLINCLOCKUSTXOWEMBVYHOILKVXIGWVT perm 69228 knight:25x4:s10.0:m2:colb:C:1 KA V p24 T keyknown 24
+  NC -7.594 nq 64 all -6.875 WVNTDOFEEHTVXZYEMRLKYEASTNORTHEASTJTQWLESSVPMDREQSHUVJPCOASNYMFBERLINCLOCKUSTXOWEMBVYHOILKVXIGWVT perm 69228 knight:25x4:s10.0:m2:colb:C:1 KA A p24 T keyknown 24
+  NC -7.618 nq 64 all -6.855 VXSEGLJRMLTJISOOBEUPCEASTNORTHEASTAKGXWQGWTYXRCESEAIJJKHZXYZFUZBERLINCLOCKBSTSYRJERSBQOOPGRYUSIKT perm 68428 knight:25x4:s2.0:m2:colb:C:1 KAAZ V p24 T keyknown 24
+  NC -7.618 nq 64 all -6.855 VXSEGLJRMLTJISOOBEUPCEASTNORTHEASTAKGXWQGWTYXRCESEAIJJKHZXYZFUZBERLINCLOCKBSTSYRJERSBQOOPGRYUSIKT perm 68428 knight:25x4:s2.0:m2:colb:C:1 KAAZ A p24 T keyknown 24
+  NC -7.618 nq 64 all -6.892 VENODVFHELTVXZYEMRLKYEASTNORTHEASTJTQWAENSSPLDMEVQHRVUPSOCSJYMFBERLINCLOCKUSTXOWEMBVYHOIWKIXWGVTT perm 69036 knight:25x4:s8.0:m2:colb:C:1 KA V p24 T keyknown 24
+K4 hits with fully determined key: 132
+K4 hits per order family: {'hilb': 1, 'knight': 170, 'gmort': 52, 'mort': 13}
+null hits per order family: {'gmort': 889, 'hilb': 20, 'knight': 4562, 'mort': 315, 'magic-dbleven': 2, 'magic-siam': 8}

@@ -1,0 +1,6 @@
+gateT true-config plants 500 consistent 500
+gateT C-vs-Python full sub scan on 300 random (perm, shuffle) pairs: mismatches 0
+
+real	0m2.157s
+user	0m2.638s
+sys	0m0.205s

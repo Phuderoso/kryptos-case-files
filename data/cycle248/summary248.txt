@@ -1,0 +1,17 @@
+Cycle 248 (case 234, PREREG248 5e77107) -- order-defined grid transpositions x periodic tableau / simple substitution
+Permutations: 154,320 configs -> 150,599 distinct (perms248.py; perms248.bin sha256 746413cd5e2dbb9b..., not committed, rebuilt in ~11 s)
+  first-label family: knight 145,112 | gilbert 1,172 | Morton 2,003 | Gray-Morton 2,068 | magic Strachey10 128, Siamese11 60, doubly-even12 48 | 1-D 8
+  overlap with bank.bin / all.bin rows: 0 / 0
+Layers: periodic V/B/A p1-24 x AZ,KA,AZKA,KAAZ x key by ct(T)/pt(S) (576) + M (any simple substitution)
+Scan: 45 texts x 150,599 perms, 1 m 35 s (sc248.c)
+Gate P: 20/20 plants recovered (209822; no plant drew M) ; post hoc M control 5/5, each with exactly 1 M hit = the truth (209825)
+Gate T (209824): reference consistent() 500/500 true configs; C vs Python full layer scan 300 pairs, 0 mismatches
+K4 / nulls (24 shuffles, 209823):
+  M (simple substitution)  K4 0   null mean 0.00   -> EXACT-EXCL
+  p 1-8                    K4 0   null mean 0.00   -> EXACT-EXCL
+  p 9-16                   K4 0   null mean 0.00   -> EXACT-EXCL
+  p 17-24 (registered band) K4 236  null mean 241.5 (182-308), 14/24 nulls >= K4 -> NOT TESTABLE by cribs; English read NO-SIGNAL
+    post hoc split: p17-21 K4 0 / nulls 0 ; p22 K4 0 / null mean 0.458 ; p23 K4 0 / 7.542 (22/24 nulls hit) ; p24 K4 236 / 233.5
+    => K4 is crib-inconsistent with every list config at p <= 23 (exact); only p 24 admits fits, at the null rate
+  best non-crib quadgram mean among hits (nq >= 10): K4 -7.468 ; nulls -7.785 .. -7.278 (11/24 above K4) ; no readable decrypt
+Seeds used 209822-209825. Next free seed 209826.

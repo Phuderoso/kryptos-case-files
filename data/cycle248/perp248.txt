@@ -1,0 +1,4 @@
+p 21: K4 0  null mean 0.000  nulls with >=1 hit 0/24  K4 rank (nulls >= K4) 24/24
+p 22: K4 0  null mean 0.458  nulls with >=1 hit 4/24  K4 rank (nulls >= K4) 24/24
+p 23: K4 0  null mean 7.542  nulls with >=1 hit 22/24  K4 rank (nulls >= K4) 24/24
+p 24: K4 236  null mean 233.500  nulls with >=1 hit 24/24  K4 rank (nulls >= K4) 14/24

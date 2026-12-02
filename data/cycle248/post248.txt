@@ -1,0 +1,7 @@
+PM0 true perm 91764 M hits 1 true recovered True
+PM1 true perm 36361 M hits 1 true recovered True
+PM2 true perm 89796 M hits 1 true recovered True
+PM3 true perm 125906 M hits 1 true recovered True
+PM4 true perm 113211 M hits 1 true recovered True
+bank.bin 004ffc248d17e1a3 rows 165065 perms248 in rows 0 (inverse-closed list, so inverses same) 0
+all.bin 8a9e1b3200cf803c rows 165782 perms248 in rows 0 (inverse-closed list, so inverses same) 0
