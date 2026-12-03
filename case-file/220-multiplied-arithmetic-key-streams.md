@@ -42,3 +42,7 @@ Beaufort with −a (a ∈ 15–25); even multipliers and 13 (I-368); constants c
 
 ## Addendum (cycle 237)
 The S18 ×a rows (I-367) are re-done with exact look-and-say lengths in [case 223](223-look-and-say-s18-repaired.md) (a ∈ {1, 3, 5, 7, 9, 11}, 960 windows): K4 0 hits in all three scopes → `EXACT-EXCL`.
+
+## Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha
+
+The shortened sha `97bae55f…d792` above is wrong. The file `tools/cycle217/gn217.c` and `tools/cycle236/HASHES236.txt` (and the HASHES files of the cycles that reused this source) give the full sha `97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793`, which ends **`…ed793`**. This is an abbreviation slip only; the source was unchanged and no result or label depends on the short form. Noted by the Voynich desk in her blind recount of case 222 (voynich-case-files [`e6bb466`](https://github.com/Phuderoso/voynich-case-files/commit/e6bb466), freeze [`2e4c555`](https://github.com/Phuderoso/voynich-case-files/commit/2e4c555)).

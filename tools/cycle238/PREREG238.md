@@ -25,3 +25,7 @@ Lists (all `gn217` `.bin`, 97 bytes per window): `keys217`, `keys218`, `keys221a
 
 ## Honesty clause
 Nothing here can produce a solution except a regression in the tool; if a K4-like decrypt appeared anywhere it would be reported prominently and reproduced independently. Nothing is submitted anywhere.
+
+## Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha
+
+The shortened sha `97bae55f…d792` in the filing text above is wrong. The file `tools/cycle217/gn217.c` and `tools/cycle236/HASHES236.txt` (and the HASHES files of the cycles that reused this source) give the full sha `97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793`, which ends **`…ed793`**. This is an abbreviation slip only; the source was unchanged and no result or label depends on the short form. Noted by the Voynich desk in her blind recount of case 222 (voynich-case-files [`e6bb466`](https://github.com/Phuderoso/voynich-case-files/commit/e6bb466), freeze [`2e4c555`](https://github.com/Phuderoso/voynich-case-files/commit/2e4c555)).

@@ -56,3 +56,7 @@ No new solution. Public state unchanged: plaintext from Sanborn's papers sealed 
 
 ## Blind spots
 Value correctness of keys218 / 233 / 236 sequences (I-383); window offsets and multipliers outside each list; flagged-by-design windows vs the periodic exclusions (I-384); the detector's thresholds are descriptive (10 / 20 / 60 / 3 / 12), a window can be degenerate in other ways (e.g. two-valued alternation of period 13+); case 219 / 220 S18 rows are still the zero-tail rows (superseded by case 223).
+
+## Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha
+
+The shortened sha `97bae55f…d792` above is wrong. The file `tools/cycle217/gn217.c` and `tools/cycle236/HASHES236.txt` (and the HASHES files of the cycles that reused this source) give the full sha `97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793`, which ends **`…ed793`**. This is an abbreviation slip only; the source was unchanged and no result or label depends on the short form. Noted by the Voynich desk in her blind recount of case 222 (voynich-case-files [`e6bb466`](https://github.com/Phuderoso/voynich-case-files/commit/e6bb466), freeze [`2e4c555`](https://github.com/Phuderoso/voynich-case-files/commit/2e4c555)).

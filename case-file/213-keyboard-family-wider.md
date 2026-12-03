@@ -109,3 +109,7 @@ no keyboard Polybius with digit keys; periodic keys only for V / Q; one crib err
 ## Verdict
 No solution. K4 was not typed through a Blickensderfer DHIATENSOR board, a KRYPTOS / PALIMPSEST / ABSCISSA-lettered keyboard or a
 staggered finger move, in any of the discriminating scopes above.
+
+## Addendum (cycle 249, 2026-12-02): V geo a bank p 19 and p 20 reclassified in case 215
+
+The labels above for **V geo a bank p 19** and **p 20** (`NO-SIGNAL`, "K4-only") were reclassified in [case 215](215-nc-bar-quadgram-floor-audit.md) Part B (cycle 229, I-337), when the same cells were rerun at **full scale** on 16 fresh nulls (this file had measured those V nulls only on every 10th row). Both cells sit inside the null range and are **`INSUFFICIENT-DISCRIMINATION`**. The text above is kept as written in cycle 227. The missing pointer from this file to that reclassification was noted by the Voynich desk in her review of `CORRECTIONS.md` at main `4404e21`.

@@ -55,3 +55,7 @@ Even multipliers and 13; Beaufort with −a; S18 digit string; other audioactive
 
 ## Addendum (cycle 238, [case 224](224-key-list-degeneracy-audit.md))
 The row-stride-10 deviation of the nulls is closed: two fresh nulls (209707, 209708) at full scale (stride 1) on `keys237.bin` give 0 hits in direct, bank and all.bin (machinery check, two nulls). The list passes the degeneracy detector with 0 flagged windows out of 960.
+
+## Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha
+
+The shortened sha `97bae55f…d792` above is wrong. The file `tools/cycle217/gn217.c` and `tools/cycle236/HASHES236.txt` (and the HASHES files of the cycles that reused this source) give the full sha `97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793`, which ends **`…ed793`**. This is an abbreviation slip only; the source was unchanged and no result or label depends on the short form. Noted by the Voynich desk in her blind recount of case 222 (voynich-case-files [`e6bb466`](https://github.com/Phuderoso/voynich-case-files/commit/e6bb466), freeze [`2e4c555`](https://github.com/Phuderoso/voynich-case-files/commit/2e4c555)).

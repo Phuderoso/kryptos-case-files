@@ -45,3 +45,7 @@ A hit is a **candidate** only if NC ≥ bar (and the decrypt reads as English); 
 
 ## Honesty clause
 Any plain-English decrypt with both cribs at the official positions and NC ≥ bar will be reported prominently *and* reproduced independently before it is called a solution. Nothing is submitted anywhere.
+
+## Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha
+
+The shortened sha `97bae55f…d792` in the filing text above is wrong. The file `tools/cycle217/gn217.c` and `tools/cycle236/HASHES236.txt` (and the HASHES files of the cycles that reused this source) give the full sha `97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793`, which ends **`…ed793`**. This is an abbreviation slip only; the source was unchanged and no result or label depends on the short form. Noted by the Voynich desk in her blind recount of case 222 (voynich-case-files [`e6bb466`](https://github.com/Phuderoso/voynich-case-files/commit/e6bb466), freeze [`2e4c555`](https://github.com/Phuderoso/voynich-case-files/commit/2e4c555)).

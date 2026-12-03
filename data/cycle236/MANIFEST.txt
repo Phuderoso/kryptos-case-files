@@ -5,3 +5,4 @@ plants236.tsv  plants (seed 209672): id scope ct row dir ix X Y form w corrupted
 nulls236.tsv   fresh shuffled nulls: seed text sha256
 summaryP.txt   gate P per-plant PASS / FAIL (20/20 PASS)
 time.txt       wall-clock per stage (373 s total)
+# Adenda (cycle 249, 2026-12-02): the gn217.c short sha on the first line should end …ed793 (full sha in HASHES236.txt / tools/cycle217/gn217.c). Abbreviation slip only; noted by the Voynich desk, case 222 blind recount, voynich-case-files e6bb466.
