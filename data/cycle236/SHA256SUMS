@@ -1,4 +1,5 @@
-99ede260f15eb3dd6594971978f14e58d68962af32b6015afcc23b2652ca88e7  ./MANIFEST.txt
+# provenance: ./MANIFEST.txt original sha 99ede260f15eb3dd6594971978f14e58d68962af32b6015afcc23b2652ca88e7 frozen at commit 9ed3d33 (cycle 236 results). Changed at 46ba9ab (c249-corrections, tip d6f78ee) by a dated addendum (gn217.c short-sha typo; correction, see CORRECTIONS.md). The line below is the current file. The frozen original is kept here and must not be deleted.
+e6a3d597d2a709753cfb088305f867f94cfcbb060b78cab43d824536086c60bf  ./MANIFEST.txt
 3805d7926a744a576e6f916f16e891d56bb582ca1a4323c5e2b889fc2ff759a0  ./P/c0.tsv
 6174206468703e9a70bd7a6f81a477f01ee5c51dcb4af02f14c80f88122ac843  ./P/c1.tsv
 a53f1c157b4d81bed12287565392fe8df415fd05c6944fa1ac22bd353a6259d1  ./P/c10.tsv

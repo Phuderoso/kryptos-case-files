@@ -5,4 +5,5 @@ ac1b47bf65b151c5137e8a7405f70c472a4f6738e687a7e91a226c75b053dbf0  indep238.py
 056e3b9d1cf1cb3b4912075e8242666534423e049d2f3ce470c48f501e7038b8  plant238.py
 d360a1a250b7699aea18b0658b53f3eb22bbbc8256da7ef20bddf1a7168ace05  runB.sh
 fabc700034768e2abb9bf4ad30e67f843c1e9b3e638b0a82933a05df3aa5f2e6  srcscan238.sh
-9f84738ec7753c02562dec339064208cf3338d9f75b97fa852e526ed7a565a74  PREREG238.md
+# provenance: PREREG238.md original sha 9f84738ec7753c02562dec339064208cf3338d9f75b97fa852e526ed7a565a74 frozen at commit 4ebbe1f (PREREG238 filing; recorded in HASHES238 at 6cd742e). Changed at 46ba9ab (c249-corrections, tip d6f78ee) by a dated addendum (gn217.c short-sha typo; correction, see CORRECTIONS.md). The line below is the current file. The frozen original is kept here and must not be deleted.
+10e4b68165aea06f92e513c7dfcbd08619ac5ecd5e656782c3d11b6c2e6c20ff  PREREG238.md
