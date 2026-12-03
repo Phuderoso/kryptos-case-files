@@ -1,0 +1,10 @@
+# cycle 250 / case 235 T2 (I-432): retro scan for gates changed before / after a freeze, case files 2xx on main 8bc46f0
+# grep: rg -i "gate|bar" case-file/2*.md | rg -i "post hoc|deviation|relabel|withdrawn|replaces|retired|moved|not adopted|instead" (17 lines) + case 232/233 7:o0 relabel read by hand
+case	gate change	old verdict on file	new verdict on file	both ways?
+212	frozen 5th-pct oracle bar FAIL gate P -> post hoc flat NC >= -6.0 bar	yes (INSUFFICIENT-DISCRIMINATION, not adopted)	yes (post hoc, flagged NOT pre-registered)	yes
+214	all-letter -6.0 bar retired -> NC bar; re-read of cases 205/206/211	yes (case 211 "best -6.78" kept)	yes	yes
+215	possible bar at -5.5..-5.6 (post hoc)	n/a (only queued, I-342)	n/a	n/a
+230	8 one-error rows relabelled NOT TESTABLE (descriptive); class rule post hoc for case 229	yes (pooled rates beside)	yes	yes
+232->233	cell 7:o0 NO-SIGNAL -> NOT TESTABLE after 0/10 extra plants	yes (case 232 + addendum)	yes (case 233)	yes
+234	post hoc M control added (5 plants, 209825)	n/a (a control added, no gate moved)	n/a	n/a
+# result: 4 gate changes, 4/4 reported both ways; 0 verdicts resting only on a moved gate. Limit: grep-based, only words above; PREREG files not hand-read.

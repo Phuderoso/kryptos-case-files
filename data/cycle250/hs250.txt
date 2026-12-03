@@ -1,0 +1,14 @@
+# refit check max|beta - published| = 0
+== case 218 (cycle 232): published with-replacement 95% vs half-sample m=10 of 20 without replacement, levels 1/2/5/10, B 1000, seed 209826, basic form, factor 1.000 ==
+stat	estimate	pub_lo	pub_hi	covers_own	hs_lo	hs_hi	width_ratio_pub/hs	shift_halfwidths	sign_pub	sign_hs
+b1	+0.078595	+0.034622	+0.119965	YES	+0.040011	+0.132213	0.926	-0.191	+	+
+b2	+0.000274	-0.002186	+0.002257	YES	-0.002389	+0.002474	0.913	-0.003	0	0
+c	-0.019217	-0.019712	-0.017884	YES	-0.020516	-0.018664	0.987	+0.856	-	-
+b(1e1)	+0.079856	+0.045155	+0.110364	YES	+0.051447	+0.121040	0.937	-0.244	+	+
+b(1e3)	+0.082378	+0.066006	+0.091700	YES	+0.073027	+0.100205	0.945	-0.571	+	+
+b(1e5)	+0.084900	+0.069533	+0.088410	YES	+0.076284	+0.098378	0.854	-0.757	+	+
+b(1e6)	+0.086161	+0.060097	+0.097959	YES	+0.065844	+0.109478	0.868	-0.396	+	+
+gate a (own estimate covered): 7/7; published narrower than half-sample: 7/7; sign-class differences: 0
+
+== case 221 (cycle 235) Hodges-Lehmann: recomputed -0.2388 (log -0.2388); published 95% -0.3164..-0.1627 covers own: YES
+half-sample m 12/24 nulls x 10/20 calibration, without replacement, B 2000, seed 209827, basic form: -0.3164..-0.1650; width ratio pub/hs 1.015; shift +0.015 half-widths; sign pub - hs -

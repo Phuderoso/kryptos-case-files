@@ -1,0 +1,18 @@
+# cycle 250 / case 235 T3 (I-427): in-band marker audit of the 25 tools/cycle2*/*.c on main 8bc46f0 (static read; frozen files untouched)
+# class: OOB = legitimate value set cannot contain the marker; GUARDED = collision possible but excluded by a check; CONVENTION = mode word in an argv slot that otherwise takes a file name (collides only with a file literally so named); COLLIDE = a legitimate value can equal it
+file	marker	where	legit_values	class	published_inputs_colliding	note
+tools/cycle246/sa246.c	bs[0]=='R' (random-start)	job-line field 8 (start string)	27-char cube strings over A-Z#, may begin with R	COLLIDE	1 (PC04 in case 233 T2; case 232 0/36 lines)	POSITIVE CONTROL: known bug, flagged
+tools/cycle247/sa247fix.c	bs[0]=='R' && bs[1]==0	same	27-char strings	GUARDED	0	FIXED CONTROL: exact "R" only, length check before
+tools/cycle246/sa246.c, sa247fix.c	'#' -> symbol 26	cube symbol map	A-Z plus # by design	OOB	0	27th Trifid symbol, not a marker
+tools/cycle206/wrbank.c, cycle210/wrq.c, cycle212/wrj.c, cycle214/gron214.c, cycle216/gron216.c, cycle217/gn217.c, cycle224/kb224.c, cycle226/kb226.c, cycle227/kb227.c, cycle229/kb229.c, cycle230/bsk230.c, cycle231/bsk230.c, cycle235/gn235.c, cycle237/gn237nm.c	argv[2]=="x" (direct, no permutation)	argv slot for permutation file	*.bin paths	CONVENTION	0 (62 direct calls in run scripts, all intended; no file named x in tools/ or data/)	latent only
+tools/cycle212/wrj.c	argv[6]=="all" (all alphabet pairs)	argv slot for pair file	pair-list paths	CONVENTION	0	latent only
+tools/cycle245/kc245.c	argv[4]=="all" (all cells)	argv slot for cell list p:o,...	cell lists	CONVENTION	0	a cell list cannot spell "all"
+tools/cycle242/tri242.c, cycle243/rk243.c	argv[4]=="eq"	mode word	eq / other mode	OOB	0	mode keyword only
+tools/cycle206/wrbank.c, cycle210/wrq.c, cycle212/wrj.c (m[k]==255), cycle243/rk243.c (Lq==255)	255 = unset key value	key arrays	0..25	OOB	0	-
+tools/cycle206/wrbank.c, cycle210/wrq.c	'?' undetermined key letter	printed key	A-Z	OOB	0	output only
+tools/cycle224/kb224.c, cycle226/kb226.c, cycle227/kb227.c, cycle229/kb229.c	'?' undetermined decrypt letter (tie = '?')	quadgram scorer	A-Z	OOB	0	-
+tools/cycle220/col1e4.c	SECOND=-1 (no fixed pi[1])	argv[8] default	0..w-1	OOB	0	-
+tools/cycle216/gron216.c (and run scripts)	perm=-1 in output lines = direct	output field	perm index >= 0	OOB	0	-
+tools/cycle205/wnull.c, cycle205/wrect.c, cycle219/col1e.c, cycle223/col21.c, cycle248/sc248.c	none found	-	-	-	-	no in-band marker
+# side finding (not a sentinel): 15 tools read the 97-letter text with no length check (14 from argv[1]: wrbank, wrq, wrj, gron214, gron216, gn217, kb224, kb226, kb227, kb229, bsk230 x2, gn235, gn237nm; sc248.c from its texts file). col1e, col1e4, col21, tri242, rk243 check strlen == 97; kc245 uses strlen. All 46,179 long upper-case strings (80-120 letters) in published data/cycle2* tsv/txt/json files have length 97 -> latent only (I-437).
+# totals: 25 files; 1 COLLIDE (the known sa246 marker = gate S PASS), 1 GUARDED (sa247fix), 3 CONVENTION markers in 15 files, rest OOB / none. New COLLIDE: 0.

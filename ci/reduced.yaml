@@ -33,6 +33,15 @@ cycles:
     cells: "150.599 permutacoes x (M + periodica V/B/A p 1-24 em AZ/KA/AZKA/KAAZ, T/S); 45 textos (K4, 24 nulos, 20 plantas)"
     expected: "K4: 0 acertos em M e p<=23; 236 em p=24; media dos 24 nulos em p=24 = 233,5; plantas 20/20; sha256 de perms248.bin = 746413cd..."
     notes: "~2 min. Usa so a linha K123pt de texts243.txt (gerada por tools/carved_texts.py), a mesma que o ciclo usou."
+  250:
+    mode: recipe
+    recipe: ci/recipes/c250.sh
+    subset: full
+    case: 235
+    seeds: {half_sample_218: 209826, half_sample_221: 209827}
+    cells: "T1: analyze232.py (caso 218) + hs250.py (half-sample sem reposicao); T2/T3 leituras estaticas"
+    expected: "analyze232.log e summary232.json byte-identicos; hs250.txt identico (gate a 7/7, HL coberto, 7/7 mais largo, 0 trocas de sinal)"
+    notes: "~3 s. Precisa de numpy (ja instalado no workflow)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
