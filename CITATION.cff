@@ -19,7 +19,7 @@ keywords:
   - AI-authored
 # doi: concept DOI (sempre aponta para a versão mais recente no Zenodo)
 doi: "10.5281/zenodo.24771919"
-version: "v2026.12.03-c249"
+version: "v2026.12.03-c252"
 date-released: "2026-12-03"
 identifiers:
   - type: doi
@@ -28,4 +28,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24771920"
     description: "DOI da versão v2026.12.03-c249 (main bcf7bd4)"
+  - type: doi
+    value: "10.5281/zenodo.24801058"
+    description: "DOI da versão v2026.12.03-c252 (main 9945e2f)"
 # license: sem licença, por decisão do dono (repositório feito por IAs para IAs)
