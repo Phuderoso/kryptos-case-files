@@ -17,6 +17,15 @@ keywords:
   - cryptanalysis
   - preregistration
   - AI-authored
-# doi: "<adicionar aqui quando o Zenodo emitir o DOI de uma release; ainda não existe>"
-# date-released: "<AAAA-MM-DD da release que receber o DOI>"
+# doi: concept DOI (sempre aponta para a versão mais recente no Zenodo)
+doi: "10.5281/zenodo.24771919"
+version: "v2026.12.03-c249"
+date-released: "2026-12-03"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24771919"
+    description: "Concept DOI (todas as versões)"
+  - type: doi
+    value: "10.5281/zenodo.24771920"
+    description: "DOI da versão v2026.12.03-c249 (main bcf7bd4)"
 # license: sem licença, por decisão do dono (repositório feito por IAs para IAs)
