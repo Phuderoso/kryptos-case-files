@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+"""Gera VERDICTS.csv (schema v1) a partir dos arquivos de caso, do git log e dos PREREG publicados.
+
+Regra de ouro: campo que o arquivo de caso nao declara fica VAZIO. Nada e inventado.
+Uso (na raiz do repo):  python3 tools/verdicts_build.py > VERDICTS.csv
+Os campos auto-extraidos estao descritos em VERDICTS.md (secao 'Como foi extraido').
+"""
+import csv, glob, os, re, subprocess, sys
+from datetime import datetime, timezone
+
+REPO = "kryptos-case-files"
+COLUMNS = ["repo", "case_id", "cycle", "idea_id", "family", "cell", "layout", "label", "plants_hit",
+           "plants_total", "nulls_hit", "nulls_total", "statistic", "value", "p_rank", "seeds", "code_sha256",
+           "prereg_commit", "result_commit", "date_utc", "correction_of", "notes",
+           "alpha", "multiplicity", "power", "informative_frac"]
+# vocabulario: casa + o combinado com voynich-case-files (schema v1). Mais longos primeiro.
+VOCAB = ["INSUFFICIENT-DISCRIMINATION-FRONTEIRA", "NO-SIGNAL-FRONTEIRA", "INSUFFICIENT-DISCRIMINATION",
+         "STRUCTURAL MULTIPLICITY", "NO DRIFT DETECTED", "NO-DISCRIMINATION", "STAT-DISFAVOURED", "NOT REPLICATED",
+         "NOT TESTABLE", "NOT UNUSUAL", "HALF-BOUNDARY", "PROVISIONAL", "DISCRIMINATING", "EXACT-EXCL", "NO-SIGNAL",
+         "LOW-POWER", "UNRESOLVED", "REPLICATED", "CONFIRMED", "FRONTEIRA", "EXCLUDED", "VERIFIED", "SHARED",
+         "COSTLY", "DRIFT"]
+VOCAB_RE = re.compile(r"(?<![A-Za-z-])(" + "|".join(re.escape(v) for v in VOCAB) + r")(?![A-Za-z-])")
+ADD_RE = re.compile(r"^#{2,3}\s+.*\b(addend|errat|correction|cycle \d+ addendum)", re.I)
+# Adendos que corrigem/reclassificam algo publicado (curado a mao a partir da leitura dos adendos; ver CORRECTIONS.md).
+# (caso que contem o adendo, trecho do titulo da secao, caso corrigido)
+CORR_TARGET = [
+    ("153", "A correction first", "152"), ("157", "Errata to case 156", "156"), ("187", "Erratum", "187"),
+    ("189", "Errata to case 187", "187"), ("192", "look-elsewhere correction", "192"),
+    ("193", "Addendum (cycle 207", "193"), ("193", "Addendum 2", "193"), ("193", "Addendum 3", "193"),
+    ("195", "Addendum 3", "195"), ("195", "Addendum 4", "195"), ("196", "Errata of this cycle", "196"),
+    ("212", "Addendum (cycle 227", "212"), ("215", "Addendum (cycle 244", "215"),
+    ("217", "bank W", "217"), ("218", "Addendum (cycle 244", "218"), ("219", "Addendum (cycle 234", "219"),
+    ("219", "Addendum (cycle 237", "219"), ("220", "Addendum (cycle 237", "220"), ("221", "Addendum (cycle 239", "221"),
+    ("228", "Addendum (cycle 244", "228"), ("229", "Addendum (cycle 244", "229"), ("232", "Addendum (cycle 247", "232"),
+]
+HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
+
+
+# Preenchimento manual (casos 225-234): cada valor abaixo esta DECLARADO no arquivo de caso citado em 'fonte'.
+# (case_id, prefixo da cell, label ou None) -> campos
+MANUAL = [
+    ("225", "headline", None, dict(plants_hit="20", plants_total="20", seeds="209710-209716"), "caso 225: 'gate P 20/20', semente 209710, 6 nulos 209711-209716"),
+    ("226", "headline", None, dict(plants_hit="20", plants_total="20"), "caso 226: 'Plants 20/20'"),
+    ("227", "headline", None, dict(plants_hit="10", plants_total="10", nulls_hit="0", nulls_total="24"), "caso 227: 'gate P 10/10', '0/24 fresh nulls'"),
+    ("228", "headline", None, dict(plants_hit="20", plants_total="20", nulls_hit="0", nulls_total="12"), "caso 228: 'plants 20/20', 12 nulos 0 hits"),
+    ("229", "headline", "EXACT-EXCL", dict(plants_hit="10", plants_total="10", nulls_hit="0", nulls_total="12"), "caso 229: gate E 10/10; 12 nulos 0 cada"),
+    ("229", "headline", "NO-SIGNAL", dict(plants_hit="9", plants_total="10", statistic="Hmax", value="-5.2598", p_rank="0.692"), "caso 229: gate H 9/10; Hmax -5.2598; rank p 0.692 (z -0.52 no notes)"),
+    ("230", "headline", None, dict(seeds="209783-209806"), "caso 230: 'Seeds 209783-209806'"),
+    ("231", "headline", None, dict(plants_hit="10", plants_total="10"), "caso 231: 'Gate S-P 10/10'"),
+    ("232", "Serpentine 14", None, dict(plants_hit="10", plants_total="10", nulls_hit="0", nulls_total="12", seeds="209809-209810"), "caso 232: plants 10/10 (209809), nulls 12 (209810)"),
+    ("232", "Two-cube Trifid English search", None, dict(plants_hit="1", plants_total="23", seeds="209811"), "caso 232: 'plants 1/23 (209811)'"),
+    ("233", "Two-cube Trifid English search, cell 7:o0", None, dict(plants_hit="0", plants_total="10", seeds="209817-209818",
+          correction_of="kryptos-case-files:232:Two-cube Trifid English search, cell 7:o0"), "caso 233: 0/10 plantas (209817, SA 209818); NOT TESTABLE substitui NO-SIGNAL do caso 232"),
+    ("233", "keys218 values", None, dict(plants_hit="40", plants_total="40", seeds="209821"), "caso 233: controle 40/40 (209821)"),
+    ("234", "headline", None, dict(plants_hit="20", plants_total="20"), "caso 234: 'Gate P: 20/20' (209822)"),
+]
+
+
+def sh(*a):
+    return subprocess.run(a, capture_output=True, text=True).stdout.strip()
+
+
+def clean(s):
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    return re.sub(r"[*`]", "", s).strip()
+
+
+def labels_in(text):
+    out = []
+    for m in VOCAB_RE.finditer(text):
+        if m.group(1) not in out:
+            out.append(m.group(1))
+    return out
+
+
+def first_add_commit(path):
+    r = sh("git", "log", "--diff-filter=A", "--format=%h|%aI", "--", path).split("\n")
+    r = [x for x in r if x]
+    if not r:
+        return "", ""
+    h, d = r[-1].split("|")
+    dt = datetime.fromisoformat(d).astimezone(timezone.utc)
+    return h, dt.strftime("%Y-%m-%d")
+
+
+def seeds_of(text):
+    for line in text.split("\n"):
+        if re.match(r"^\W*Seeds?\b", line):
+            seg = re.split(r"Next free|next free", line)[0]
+            toks = re.findall(r"\d{5,6}(?:\s*[–-]\s*\d{5,6})?", seg)
+            toks = [re.sub(r"\s*[–-]\s*", "-", t) for t in toks]
+            if toks:
+                return ",".join(toks)
+    return ""
+
+
+def num(s):
+    s = clean(s).replace(",", "").replace("\u2212", "-")
+    return s if re.fullmatch(r"-?\d+(\.\d+)?", s) else ""
+
+
+def split_row(l):
+    return [c.strip() for c in l.strip().strip("|").split("|")]
+
+
+def main():
+    rows = []
+    prereg = {}
+    for p in glob.glob("tools/cycle*/PREREG*.md"):
+        m = re.search(r"PREREG(\d+)\.md$", p)
+        if m:
+            prereg[int(m.group(1))] = first_add_commit(p)[0]
+    files = sorted(glob.glob("case-file/*.md"),
+                   key=lambda f: (int(re.match(r"(\d+)", os.path.basename(f)).group(1)), f))
+    seen = {}
+    for f in files:
+        b = os.path.basename(f)
+        n = int(re.match(r"(\d+)", b).group(1))
+        seen.setdefault(n, []).append(f)
+    for f in files:
+        b = os.path.basename(f)
+        n = int(re.match(r"(\d+)", b).group(1))
+        cid = str(n)
+        dup = ""
+        if len(seen[n]) > 1:
+            cid = str(n) + "abcdefg"[seen[n].index(f)]
+            dup = "numero de caso duplicado no repo (ver VERDICTS.md); arquivo de %s: %s" % (cid, b)
+        text = open(f, encoding="utf-8").read()
+        lines = text.split("\n")
+        title = lines[0].lstrip("# ").strip()
+        m = re.search(r"\(([^()]*?)cycles? (\d+)(?:\s*[–-]\s*(\d+))?", title)
+        cycle = ""
+        if m:
+            cycle = m.group(2) + ("-" + m.group(3) if m.group(3) else "")
+        else:
+            pm = re.search(r"PREREG(\d+)", text)
+            if pm:
+                cycle = pm.group(1)
+        fam = re.sub(r"^(Case file|Case File|Case)\s+\d+\s*[—:-]*\s*|^\d+\s*[—:-]\s*", "", title)
+        fam = re.sub(r"\s*\((?:[^()]*?)cycles? \d+[^()]*\)\s*$", "", fam).strip()
+        # bloco de cabecalho: antes do primeiro '## '
+        hdr_end = next((i for i, l in enumerate(lines) if i > 0 and l.startswith("## ")), len(lines))
+        hdr = lines[1:hdr_end]
+        hdr_text = "\n".join(hdr)
+        ideas = []
+        for seg in re.findall(r"(?:^|\W)(?:Items?|Ideas?)\W+((?:[^.\n]|\.(?=\d))*)", hdr_text):
+            for i in re.findall(r"\bI-\d{3}\b", seg.split("Also logged")[0]):
+                if i not in ideas:
+                    ideas.append(i)
+        # frase de veredito: paragrafo que comeca com **Verdict / **Status / **Veredito
+        verdict = ""
+        for i, l in enumerate(hdr):
+            if re.match(r"^\W*\**(Verdict|Status|Veredito|Result)\b", l, re.I):
+                para = [l]
+                for l2 in hdr[i + 1:]:
+                    if not l2.strip():
+                        break
+                    para.append(l2)
+                verdict = clean(" ".join(para))
+                break
+        head_labels = labels_in(verdict) if verdict else []
+        if not head_labels:
+            head_labels = labels_in(hdr_text)
+            if head_labels and not verdict:
+                verdict = clean(" ".join(x for x in hdr if x.strip()))[:400]
+        rh, dt = first_add_commit(f)
+        pc = prereg.get(int(cycle.split("-")[0])) if cycle else ""
+        pc = pc or ""
+        cyc0 = cycle.split("-")[0] if cycle else ""
+        hashes = ""
+        if cyc0:
+            for pat in ("HASHES%s.txt", "SHA256SUMS"):
+                pth = "tools/cycle%s/" % cyc0 + (pat % cyc0 if "%" in pat else pat)
+                if os.path.exists(pth):
+                    hashes = pth
+                    break
+        seeds = seeds_of(text)
+        alpha = ""  # nao extraido automaticamente (ambiguo: alfa pre-registrado vs. barra citada)
+
+        def base(**kw):
+            r = dict.fromkeys(COLUMNS, "")
+            r.update(repo=REPO, case_id=cid, cycle=cycle, idea_id=";".join(ideas), family=fam,
+                     seeds=seeds, prereg_commit=pc, result_commit=rh, date_utc=dt, alpha=alpha)
+            r.update(kw)
+            return r
+
+        notes_extra = "; ".join(x for x in [dup, ("hashes: " + hashes) if hashes else ""] if x)
+        # linha(s) de manchete
+        if head_labels:
+            for lab in head_labels:
+                rows.append(base(cell="headline", label=lab, notes="; ".join(x for x in ["veredito: " + verdict[:400], notes_extra] if x)))
+        else:
+            rows.append(base(cell="headline", notes="; ".join(x for x in [("veredito: " + verdict[:400]) if verdict else "sem rotulo da casa na manchete", notes_extra] if x)))
+        # secoes, tabelas, adendos
+        sec = ""
+        sec_cycle = cycle
+        sec_date = dt
+        in_add = False
+        i = 0
+        while i < len(lines):
+            l = lines[i]
+            if l.startswith("## ") or l.startswith("### "):
+                sec = clean(l.lstrip("# "))
+                in_add = bool(ADD_RE.match(l)) or bool(re.match(r"^#{2,3}\s+(Part [A-Z] — .*addendum)", l, re.I))
+                sec_cycle = cycle
+                sec_date = dt
+                if in_add:
+                    cm = re.search(r"cycles? (\d+)", l)
+                    dm = re.search(r"(20\d\d-\d\d-\d\d)", l)
+                    sec_cycle = cm.group(1) if cm else ""
+                    sec_date = dm.group(1) if dm else ""
+                    body = []
+                    for l2 in lines[i + 1:]:
+                        if l2.startswith("## ") or l2.startswith("### "):
+                            break
+                        body.append(l2)
+                    btxt = clean(" ".join(x for x in body if x.strip() and not x.startswith("|")))
+                    labs = labels_in(sec + " " + btxt[:500])
+                    corr = next(("kryptos-case-files:%s:*" % t for c_, h_, t in CORR_TARGET if c_ == cid and h_ in sec), "")
+                    rows.append(base(cell="addendum: " + sec[:80], cycle=sec_cycle, date_utc=sec_date or "",
+                                     label=labs[0] if len(labs) == 1 else "",
+                                     correction_of=corr, plants_hit="", plants_total="", nulls_hit="",
+                                     nulls_total="", seeds="", result_commit=rh,
+                                     notes="; ".join(x for x in ["adendo: " + btxt[:300],
+                                                     ("rotulos citados: " + ",".join(labs)) if len(labs) > 1 else ""] if x)))
+            if l.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|\s*$", lines[i + 1]):
+                H = split_row(l)
+                lab_idx = [k for k, h in enumerate(H) if re.search(r"label|verdict|status", h, re.I)]
+                j = i + 2
+                trs = []
+                while j < len(lines) and lines[j].startswith("|"):
+                    trs.append(lines[j])
+                    j += 1
+                if lab_idx:
+                    li = lab_idx[-1]
+                    hl = [clean(h).lower() for h in H]
+                    data_start = next((k for k, h in enumerate(hl) if re.match(r"k4\b|.*(fits|hits|configs|entries|routes|cells|nulls|full-power|power|z_|null)", h)), 1)
+                    data_start = max(1, data_start)
+                    scope_cols = [k for k in range(data_start) if hl[k] == "scope"]
+                    cell_cols = [k for k in range(data_start) if k not in scope_cols]
+                    k4 = next((k for k, h in enumerate(hl) if h.startswith("k4")), None)
+                    for r in trs:
+                        C = split_row(r)
+                        if len(C) != len(H):
+                            continue
+                        labs = labels_in(C[li])
+                        cellname = " / ".join(clean(C[k]) for k in cell_cols if clean(C[k]))[:120]
+                        stat = clean(H[k4]) if k4 is not None and num(C[k4]) else ""
+                        val = num(C[k4]) if k4 is not None else ""
+                        rows.append(base(cell=cellname, layout=" / ".join(clean(C[k]) for k in scope_cols)[:80],
+                                         label=labs[0] if labs else "", cycle=sec_cycle if in_add else cycle,
+                                         date_utc=(sec_date if in_add else dt) or "",
+                                         plants_hit="", plants_total="", nulls_hit="", nulls_total="", seeds="",
+                                         statistic=stat, value=val,
+                                         notes="; ".join(x for x in ["secao: " + sec[:80],
+                                                         "linha: " + " | ".join(clean(c) for c in C)[:300],
+                                                         ("rotulos na celula: " + ",".join(labs)) if len(labs) > 1 else "",
+                                                         ("rotulo nao-casa: " + clean(C[li])[:60]) if not labs else ""] if x)))
+                i = j
+                continue
+            i += 1
+    # caso 12: correcao da propria pista (secao 1, 'Correction (fact vs. inference)')
+    rows.append(dict.fromkeys(COLUMNS, "") | dict(
+        repo=REPO, case_id="12", cycle="13", family="Strips, periodic keys, and a correction to my own lead",
+        cell="addendum: 1. Audit first: the 'strips' lead was over-read in cycle 12",
+        correction_of="kryptos-case-files:10:*",
+        result_commit=first_add_commit("case-file/12-strips-and-periodic-keys.md")[0],
+        date_utc=first_add_commit("case-file/12-strips-and-periodic-keys.md")[1],
+        notes="adendo: 'the strips were a 1990 disclosure device for the plaintext, not a documented step of the encryption' (caso 12, secao 1); corrige a pista do ciclo 12; alvo: hipotese S6 do caso 10 e a leitura de 'scrambled plain text' do ciclo 2"))
+    for r in rows:
+        r["notes"] = HOUSE_PATH.sub("[caminho local omitido]", r["notes"])
+        for cid_, pref, lab, flds, src in MANUAL:
+            if r["case_id"] == cid_ and r["cell"].startswith(pref) and (lab is None or r["label"] == lab):
+                r.update(flds)
+                r["notes"] = (r["notes"] + "; " if r["notes"] else "") + "preenchido a mao: " + src
+    w = csv.DictWriter(sys.stdout, fieldnames=COLUMNS, lineterminator="\n")
+    w.writeheader()
+    for r in rows:
+        w.writerow(r)
+
+
+if __name__ == "__main__":
+    main()
