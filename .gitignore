@@ -9,3 +9,4 @@ site/verdicts.qmd
 site/VERDICTS.csv
 site/site_libs/
 /.quarto/
+hf/out/
