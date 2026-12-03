@@ -32,6 +32,13 @@ CORR_TARGET = [
     ("217", "bank W", "217"), ("218", "Addendum (cycle 244", "218"), ("219", "Addendum (cycle 234", "219"),
     ("219", "Addendum (cycle 237", "219"), ("220", "Addendum (cycle 237", "220"), ("221", "Addendum (cycle 239", "221"),
     ("228", "Addendum (cycle 244", "228"), ("229", "Addendum (cycle 244", "229"), ("232", "Addendum (cycle 247", "232"),
+    ("210", "Addendum (cycle 225", "210"),
+    ("213", "Addendum (cycle 249", "213"),
+    ("219", "Addendum (cycle 249", "219"),
+    ("220", "Addendum (cycle 249", "220"),
+    ("222", "Addendum (cycle 249", "222"),
+    ("223", "Addendum (cycle 249", "223"),
+    ("224", "Addendum (cycle 249", "224"),
 ]
 HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
 
@@ -53,6 +60,12 @@ MANUAL = [
           correction_of="kryptos-case-files:232:Two-cube Trifid English search, cell 7:o0"), "caso 233: 0/10 plantas (209817, SA 209818); NOT TESTABLE substitui NO-SIGNAL do caso 232"),
     ("233", "keys218 values", None, dict(plants_hit="40", plants_total="40", seeds="209821"), "caso 233: controle 40/40 (209821)"),
     ("234", "headline", None, dict(plants_hit="20", plants_total="20"), "caso 234: 'Gate P: 20/20' (209822)"),
+    ("188", "headline", "LOW-POWER", dict(correction_of="kryptos-case-files:187:*"),
+     "caso 188 (ciclo 201): retira STAT-DISFAVOURED de P 8, 13, 23 no caso 187 para LOW-POWER (model-sensitive); q_rev 0.090/0.081/0.096"),
+    ("215", "V geo a bank p 19", None, dict(correction_of="kryptos-case-files:213:V / geo a"),
+     "caso 215 Part B: V geo a bank p 19 reclassificado de NO-SIGNAL (caso 213) para INSUFFICIENT-DISCRIMINATION"),
+    ("215", "V geo a bank p 20", None, dict(correction_of="kryptos-case-files:213:V / geo a"),
+     "caso 215 Part B: V geo a bank p 20 reclassificado de NO-SIGNAL (caso 213) para INSUFFICIENT-DISCRIMINATION"),
 ]
 
 
@@ -267,6 +280,21 @@ def main():
         result_commit=first_add_commit("case-file/12-strips-and-periodic-keys.md")[0],
         date_utc=first_add_commit("case-file/12-strips-and-periodic-keys.md")[1],
         notes="adendo: 'the strips were a 1990 disclosure device for the plaintext, not a documented step of the encryption' (caso 12, secao 1); corrige a pista do ciclo 12; alvo: hipotese S6 do caso 10 e a leitura de 'scrambled plain text' do ciclo 2"))
+    rows.append(dict.fromkeys(COLUMNS, "") | dict(
+        repo=REPO, case_id="101", cycle="109", family="closing the open cases of cycle 105",
+        cell="addendum: Correction to cycle 105 (control generator)",
+        correction_of="kryptos-case-files:97:*",
+        result_commit=first_add_commit("case-file/101-cycle105-open-cases.md")[0],
+        date_utc=first_add_commit("case-file/101-cycle105-open-cases.md")[1],
+        notes="adendo no corpo do caso 101 (ciclo 109): o gerador de controles do ciclo 105 (caso 97) so cifrava Vigenere; as conclusoes do 105 seguem de pe; lacuna do CORRECTIONS.md apontada pela mesa da Voynich na revisao em 4404e21"))
+    rows.append(dict.fromkeys(COLUMNS, "") | dict(
+        repo=REPO, case_id="187", cycle="201", family="serial dependence rhythm panel",
+        cell="addendum: Update (cycle 201, case 188): STAT-DISFAVOURED withdrawn",
+        label="LOW-POWER",
+        correction_of="kryptos-case-files:187:*",
+        result_commit=first_add_commit("case-file/188-robustness-of-sat-open-period-disfavouring.md")[0],
+        date_utc=first_add_commit("case-file/188-robustness-of-sat-open-period-disfavouring.md")[1],
+        notes="atualizacao no cabecalho do caso 187 e veredito do caso 188: P 8, 13, 23 passam a LOW-POWER (model-sensitive), q_rev 0.090/0.081/0.096; lacuna do indice apontada pela mesa da Voynich na revisao de CORRECTIONS.md em 4404e21"))
     for r in rows:
         r["notes"] = HOUSE_PATH.sub("[caminho local omitido]", r["notes"])
         for cid_, pref, lab, flds, src in MANUAL:
