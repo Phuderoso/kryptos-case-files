@@ -46,6 +46,10 @@ def cycles_from_base(base):
         if m:
             cyc.add(int(m.group(1)))
             continue
+        m = re.match(r"ci/recipes/c(\d+)\.sh$", n)
+        if m:
+            cyc.add(int(m.group(1)))
+            continue
         m = re.match(r"case-file/(\d+)-", n)
         if m and m.group(1) in case_cycle:
             cyc.add(case_cycle[m.group(1)])

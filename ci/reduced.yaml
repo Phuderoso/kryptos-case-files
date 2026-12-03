@@ -40,7 +40,7 @@ cycles:
     case: 235
     seeds: {half_sample_218: 209826, half_sample_221: 209827}
     cells: "T1: analyze232.py (caso 218) + hs250.py (half-sample sem reposicao); T2/T3 leituras estaticas"
-    expected: "analyze232.log e summary232.json byte-identicos; hs250.txt identico (gate a 7/7, HL coberto, 7/7 mais largo, 0 trocas de sinal)"
+    expected: "analyze232.log, summary232.json e hs250.txt conferem via ci/cmp_float.py (I-441: deriva de 15a casa = PLATFORM-DRIFT); gate a 7/7, HL coberto, 7/7 mais largo, 0 trocas de sinal"
     notes: "~3 s. Precisa de numpy (ja instalado no workflow)."
   251:
     mode: recipe
@@ -49,7 +49,7 @@ cycles:
     case: 236
     seeds: {plants: 209828, nulls: "209829-209834", smoke: 209835, half_sample_218: 209826}
     cells: "integridade da lista congelada keys251 (67.128 janelas; tier B 11.940) + regeneracao dos nulos + hsbias251 (adendo do caso 235); buscas gn217 NAO reexecutadas (alpha.bin / bank.bin / all.bin / themed144.bin fora do repo)"
-    expected: "sha keys251.bin 88bd88c2..., keys251b.bin 8b0bc9e5..., 0 janelas divergentes do superset; nulls251.tsv e hsbias251.txt identicos"
+    expected: "sha keys251.bin 88bd88c2..., keys251b.bin 8b0bc9e5..., 0 janelas divergentes do superset; nulls251.tsv identicos; hsbias251.txt via ci/cmp_float.py (I-441)"
     notes: "~5 s. Precisa de numpy (hsbias251). K4 / nulos / plantas: so hash (data/cycle251/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)

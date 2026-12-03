@@ -4,7 +4,8 @@
 # Reexecuta: (1) lista congelada: keys251.bin.gz / keys251.tsv.gz com sha registrada, prefixo tier B (keys251b.bin) com sha registrada,
 # e cada janela igual a janela de mesmo rotulo gerada por keys251.py sem listas anteriores (ci/check_c251.py);
 # (2) nulos: mknull251.py (sementes 209829-209834) identico a nulls251.tsv; (3) adendo do caso 235: hsbias251.py identico a
-# data/cycle251/hsbias251.txt (semente 209826; plataforma de referencia Linux x86_64, regra 8 do README).
+# data/cycle251/hsbias251.txt (semente 209826; plataforma de referencia Linux x86_64, regra 8 do README;
+# compara com ci/cmp_float.py / I-441: deriva de 15a casa do OpenBLAS DYNAMIC_ARCH e PLATFORM-DRIFT, nao falha).
 set -euo pipefail
 R="$(git rev-parse --show-toplevel)"
 T="$R/tools/cycle251"
@@ -25,5 +26,5 @@ printf '%s' OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVT
 python3 "$T/mknull251.py"
 cmp nulls251.tsv "$T/nulls251.tsv"
 python3 "$T/hsbias251.py" "$R" > hsbias251.txt
-cmp hsbias251.txt "$R/data/cycle251/hsbias251.txt"
+python3 "$R/ci/cmp_float.py" hsbias251.txt "$R/data/cycle251/hsbias251.txt"
 echo "c251 OK (REDUZIDO): lista congelada integra (67.128 janelas, tier B 11.940), nulos identicos, hsbias251 identico. Buscas gn217 nao reexecutadas (suporte fora do repo)."

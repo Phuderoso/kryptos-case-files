@@ -36,7 +36,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.13"
       - name: Valida colunas, vocabulário, ids de caso e commits
         run: python3 tools/verdicts_check.py VERDICTS.csv --git
 
@@ -69,7 +69,9 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          # Reference series, README rule 8 (box: 3.13.5). Not sufficient alone:
+          # OpenBLAS DYNAMIC_ARCH on GitHub runners can still drift at the 15th digit; recipes use ci/cmp_float.py (I-441).
+          python-version: "3.13"
       - name: Dependências
         run: pip install pyyaml numpy
       - name: Compila, confere sha256 e reexecuta com as sementes registradas
@@ -104,7 +106,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.13"
       - name: Roda o check nomeado do outro repositório, se existir
         env:
           CHECK: ${{ github.event.inputs.cross_check }}
