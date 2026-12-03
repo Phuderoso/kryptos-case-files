@@ -1,0 +1,21 @@
+S k251 DE16 windows 1620 ANY 0 
+S k251 DE32 windows 3804 ANY 0 
+S k251 DE32U windows 2684 ANY 0 
+S k251 DE32X windows 4188 ANY 0 
+S k251 DE8 windows 540 ANY 0 
+S k251 DEA32 windows 1104 ANY 0 
+S k251 ELL windows 412 ANY 0 
+S k251 ELN windows 9324 ANY 0 
+S k251 ELNUK windows 2628 ANY 0 
+S k251 ELNUKX windows 2664 ANY 0 
+S k251 ELNX windows 10560 ANY 0 
+S k251 ELS windows 2304 ANY 0 
+S k251 EN32B windows 4296 ANY 0 
+S k251 EN32O windows 4104 ANY 0 
+S k251 EN32X windows 4872 ANY 0 
+S k251 FR16 windows 1620 ANY 0 
+S k251 FR32 windows 4740 ANY 0 
+S k251 FR32X windows 5124 ANY 0 
+S k251 FR8 windows 540 ANY 0 
+L k251 windows 67128 distinct 67128 sha256 88bd88c2f517c627
+D within-list duplicate windows 0 cross-list duplicates (first occurrence elsewhere) 0
