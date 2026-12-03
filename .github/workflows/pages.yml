@@ -1,0 +1,54 @@
+# Site Quarto (GitHub Pages). Só funciona depois que o dono habilitar Pages em
+#   Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+# Até lá o job `build` roda (e prova que o site compila) e o job `deploy` falha por Pages desabilitado: é esperado.
+# O deploy publica SOMENTE o site renderizado (site/_site). Não escreve no repositório.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths: ["site/**", "VERDICTS.csv", "CORRECTIONS.md", "AUTHORSHIP.md", "case-file/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - name: Renderiza o site (pre-render gera as páginas de caso e o índice de veredictos)
+        run: quarto render site
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/_site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

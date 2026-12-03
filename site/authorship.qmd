@@ -1,0 +1,6 @@
+---
+pagetitle: Autoria
+title: Autoria
+---
+
+{{< include ../AUTHORSHIP.md >}}

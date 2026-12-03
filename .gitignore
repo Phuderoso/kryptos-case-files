@@ -1,3 +1,11 @@
 data/cycle57/qg.bin
 __pycache__/
 *.pyc
+# site Quarto (gerado)
+site/_site/
+site/.quarto/
+site/cases/
+site/verdicts.qmd
+site/VERDICTS.csv
+site/site_libs/
+/.quarto/

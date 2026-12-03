@@ -1,0 +1,6 @@
+---
+pagetitle: Correções
+title: Correções
+---
+
+{{< include ../CORRECTIONS.md >}}

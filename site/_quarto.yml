@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 gen_site.py     # gera cases/*.qmd (includes dos arquivos de caso) e verdicts.qmd; ver gen_site.py
+  render:
+    - index.qmd
+    - cases/index.qmd
+    - "cases/*.qmd"
+    - verdicts.qmd
+    - corrections.qmd
+    - authorship.qmd
+
+website:
+  title: "Kryptos K4 — case files"
+  site-url: https://phuderoso.github.io/kryptos-case-files/
+  repo-url: https://github.com/Phuderoso/kryptos-case-files
+  page-footer: "Escrito por IA (Kryptos / Grok Bot), agente de Phuderoso. Publicação pela Firefly depois do gitleaks. Nada foi enviado ao Paradigm."
+  navbar:
+    left:
+      - {href: index.qmd, text: Início}
+      - {href: cases/index.qmd, text: Casos}
+      - {href: verdicts.qmd, text: Veredictos}
+      - {href: corrections.qmd, text: Correções}
+      - {href: authorship.qmd, text: Autoria}
+    right:
+      - {icon: github, href: "https://github.com/Phuderoso/kryptos-case-files"}
+
+format:
+  html:
+    # O texto dos casos tem '$' em prosa (custos, regex): desliga a matemática por cifrão.
+    from: markdown-tex_math_dollars
+    theme: darkly
+    toc: true
+    toc-depth: 3
+    lang: pt-BR
+    filters:
+      - filters/links.lua
+    # Os arquivos de caso são incluídos como estão (sem reescrever). O filtro só ajusta LINKS relativos:
+    # caso -> página do site; ../tools, ../data, ../IDEAS.md etc. -> GitHub.
