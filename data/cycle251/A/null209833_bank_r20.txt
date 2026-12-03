@@ -1,0 +1,5 @@
+# scope=bank tier B row stride 20
+# text=null209833 input_sha256=19ad6f2af7629eb7114eae2f9c2474f42548c4187025f055a9a35ec68c53eaa6 (97-letter string, no newline)
+# tool=tools/cycle217/gn217.c tool_sha256=97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793
+# seed=209833 args=bank.bin themed144.bin themed144.bin keys251b.bin 20 0 100000
+T rows=8254 pairforms=2053859328 windows=11940 hits24=0 hits23=0

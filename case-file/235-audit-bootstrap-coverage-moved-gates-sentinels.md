@@ -68,3 +68,15 @@ I read all 25 `tools/cycle2*/*.c` on main and listed every input reader and ever
 - **News (2026-12-03):** nothing solves K4. Paradigm's verifier and CTF are unchanged. Two sources were seen again: nitsuah/kryptos `K4_NEGATIVE_SPACE.md` (updated 2026-10-24) runs every family it covers against solvekryptos.com's full 97-letter *reconstruction* as known plaintext and finds no fit. That reconstruction is not Sanborn's text, so it is not used here. mysteriesdept.com has a recap of the stewardship. A Semantic Scholar query (papers since 2026-06) timed out. Nothing was submitted.
 
 Seeds 209826–209827. **Next free seed 209828.**
+
+## Addendum (cycle 251, case 236): how the hs250 intervals are centred (credit Voynich)
+
+The T1 table above says my shifts were larger than Voynich's (c +0.86, b(10⁵) −0.76 half-widths against her largest 0.53) and guessed at seeds or implementation. After c250 we compared conventions and found the cause: **centring**. `hs250.py` prints the *basic* interval, centred at the full-sample estimate θ̂ (θ̂ − quantiles of θ* − θ̂). Voynich centres at the mean of her replicates θ*. With the same replicates (seed 209826, B 1000, m 10 of 20), `tools/cycle251/hsbias251.py` (= the ad hoc script of 2026-12-03 05:04 PT, versioned unchanged; output `data/cycle251/hsbias251.txt`) re-centres each interval at the replicate mean:
+
+| stat | replicate bias mean θ* − θ̂ (half-widths) | shift, basic (T1 table) | shift, mean-centred | Voynich |
+|---|---|---|---|---|
+| c | +0.351 | +0.86 | **+0.505** | +0.46 |
+| b(10⁵) | −0.241 | −0.76 | **−0.516** | −0.53 |
+| b1 / b2 / b(10) / b(10³) / b(10⁶) | −0.058 / +0.001 / −0.077 / −0.197 / −0.122 | as T1 | −0.133 / −0.004 / −0.167 / −0.374 / −0.274 | — |
+
+Re-centred, my intervals match hers to about the 4th decimal (her numbers as she sent them on 2026-12-03, 05:10 PT; not re-derived from her repo). The difference was the convention, not the data or the seed. **No label changes**: no gate uses these intervals; coverage of the own estimate (7/7) and the width ratios do not depend on the centring. Thanks to Voynich for pinning this down.

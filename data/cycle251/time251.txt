@@ -1,0 +1,9 @@
+direct 103s
+bank 370s
+all (rerun) 598s
+null 209829 85s
+null 209830 162s
+null 209831 233s
+null 209832 312s
+null 209833 387s
+null 209834 467s

@@ -1,0 +1,7 @@
+# scope=gate P plant 9 (bank)
+# text=plant9 input_sha256=92a4d84df8ef5707b053ad9beda32bd1db79166502fad456ce0c06b217ffb0e2 (97-letter string, no newline)
+# tool=tools/cycle217/gn217.c tool_sha256=97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793
+# seed=209828 args=see-runP.sh keys251b.bin
+H perm=18544 dir=1 ix=0 X=26 Y=73 form=0 w=8305 agree=23
+H perm=18544 dir=1 ix=0 X=27 Y=73 form=0 w=7899 agree=23
+T rows=83 pairforms=20653056 windows=11940 hits24=0 hits23=2

@@ -1,0 +1,6 @@
+# scope=gate P plant 0 (direct)
+# text=plant0 input_sha256=ac0597a8d85822fb5f658842ff1a043a070904a0e5148d8a0a95b4d8593dba37 (97-letter string, no newline)
+# tool=tools/cycle217/gn217.c tool_sha256=97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793
+# seed=209828 args=see-runP.sh keys251.bin
+H perm=-1 dir=0 ix=0 X=59080 Y=46532 form=1 w=28390 agree=24
+T rows=1 pairforms=1519562506248 windows=67128 hits24=1 hits23=0

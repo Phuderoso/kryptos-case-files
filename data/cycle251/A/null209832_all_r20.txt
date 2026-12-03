@@ -1,0 +1,5 @@
+# scope=all.bin tier B row stride 20
+# text=null209832 input_sha256=7a0a55de099b89ae29369de223055d219e6d8e606f94d303f9fc0f916865a29a (97-letter string, no newline)
+# tool=tools/cycle217/gn217.c tool_sha256=97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793
+# seed=209832 args=all.bin themed144.bin themed144.bin keys251b.bin 20 0 100000
+T rows=8290 pairforms=2062817280 windows=11940 hits24=0 hits23=0

@@ -1,0 +1,10 @@
+# refit check max|beta - published| = 0
+== case 218 (cycle 232): published with-replacement 95% vs half-sample m=10 of 20 without replacement, levels 1/2/5/10, B 1000, seed 209826, basic form, factor 1.000 ==
+stat	estimate	pub_lo	pub_hi	covers_own	hs_lo	hs_hi	width_ratio_pub/hs	shift_halfwidths	sign_pub	sign_hs
+BIAS b1 meanθ*-θ̂=-0.002696 (-0.058 hw) | mean-centred [+0.037315,+0.129517] shift -0.133
+BIAS b2 meanθ*-θ̂=+0.000001 (+0.001 hw) | mean-centred [-0.002388,+0.002476] shift -0.004
+BIAS c meanθ*-θ̂=+0.000325 (+0.351 hw) | mean-centred [-0.020191,-0.018339] shift +0.505
+BIAS b(1e1) meanθ*-θ̂=-0.002689 (-0.077 hw) | mean-centred [+0.048758,+0.118350] shift -0.167
+BIAS b(1e3) meanθ*-θ̂=-0.002677 (-0.197 hw) | mean-centred [+0.070350,+0.097528] shift -0.374
+BIAS b(1e5) meanθ*-θ̂=-0.002664 (-0.241 hw) | mean-centred [+0.073620,+0.095713] shift -0.516
+BIAS b(1e6) meanθ*-θ̂=-0.002658 (-0.122 hw) | mean-centred [+0.063186,+0.106820] shift -0.274

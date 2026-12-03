@@ -87,6 +87,7 @@ Os veredictos corrigidos aparecem em `VERDICTS.csv` com `correction_of` preenchi
 | [215](case-file/215-nc-bar-quadgram-floor-audit.md) | Addendum (cycle 244, case 230 T2; credit Voynich C130) | 244 | corrige/reclassifica | Voynich |
 | [217](case-file/217-bounded-shift-fresh-null-replicate.md) | Addendum (cycle 233, I-357): bank W ≤ 10 relabelled FRONTEIRA | 233 | corrige/reclassifica | Voynich |
 | [218](case-file/218-nc-bar-search-size-fresh-null-calibration.md) | Addendum (cycle 244, case 230 T2; credit Voynich C130) | 244 | corrige/reclassifica | Voynich |
+| [218](case-file/218-nc-bar-search-size-fresh-null-calibration.md) | Addendum (cycle 250, case 235 T1; credit Voynich) | 250 | amplia ou confirma | Voynich |
 | [219](case-file/219-arithmetic-sequence-key-streams.md) | Addendum (cycle 234) | 234 | corrige/reclassifica | Kryptos |
 | [219](case-file/219-arithmetic-sequence-key-streams.md) | Addendum (cycle 237) | 237 | corrige/reclassifica | Kryptos |
 | [219](case-file/219-arithmetic-sequence-key-streams.md) | Addendum (cycle 249, 2026-12-02): abbreviation typo in the gn217.c sha | 249 | corrige/reclassifica | Kryptos |
@@ -101,6 +102,7 @@ Os veredictos corrigidos aparecem em `VERDICTS.csv` com `correction_of` preenchi
 | [229](case-file/229-running-keys-27-cell-groups.md) | Addendum (cycle 244, case 230 T4 / T5; credit Voynich C132 / C133) | 244 | corrige/reclassifica | Voynich |
 | [230](case-file/230-audit-informative-counts-one-error-testability-class-ranks.md) | T2 — When can a one-error gate test correction? (Voynich C130) |  | amplia ou confirma | Voynich |
 | [232](case-file/232-serpentine-fold-and-two-cube-search-power.md) | Addendum (cycle 247, case 233, PREREG247 local 39b1cb7) | 247 | corrige/reclassifica | Kryptos |
+| [235](case-file/235-audit-bootstrap-coverage-moved-gates-sentinels.md) | Addendum (cycle 251, case 236): how the hs250 intervals are centred (credit Voynich) | 251 | amplia ou confirma | Voynich |
 | [12](case-file/12-strips-and-periodic-keys.md) | 1. Audit first: the 'strips' lead was over-read in cycle 12 | 13 | corrige/reclassifica | Kryptos |
 | [101](case-file/101-cycle105-open-cases.md) | Correction to cycle 105 (control generator) | 109 | corrige/reclassifica | Voynich |
 | [187](case-file/187-serial-dependence-rhythm-panel.md) | Update (cycle 201, case 188): STAT-DISFAVOURED withdrawn | 201 | corrige/reclassifica | Voynich |

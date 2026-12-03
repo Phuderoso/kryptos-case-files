@@ -1,0 +1,5 @@
+# scope=direct keys251.bin Y stride 10
+# text=null209830 input_sha256=2c96aed162ce812b80a8490bac406e042e9fa667d00f56579ad2a09eb4ada4c7 (97-letter string, no newline)
+# tool=tools/cycle217/gn217.c tool_sha256=97bae55f2f2bd443a3bc50d9d1773b71def5f34e1350354d909a9987692ed793
+# seed=209830 args=x alpha.bin alpha.bin keys251.bin 10 0 100000
+T rows=1 pairforms=151502128496496 windows=67128 hits24=0 hits23=0
