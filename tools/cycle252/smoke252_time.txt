@@ -1,0 +1,9 @@
+# Timing smokes before PREREG252 was filed (text = smoke252.txt, seed 209836, shuffled K4, NOT a null; 0 hits everywhere)
+# 1) gn217 (unchanged), 2,760 windows (rest252.bin at window stride 20), full rows: bank killed by timeout 200 s (no T line); all.bin ~230 s:
+T rows=165782 pairforms=41251866624 windows=2760 hits24=0 hits23=0
+# -> gn217 cost is the pair loop (rows x 144^2 x 3 x 2 dir x 2 ix), almost independent of the window count; the full rest behind both banks
+#    would take ~15-20 min with nulls. gn252 written (same model / hit rule / output; faster pair loop).
+# gate-E smoke: 4 case-236 plants (ids 8-11, bank, keys251b.bin, row stride 2000): gn217 ~400 ms, gn252 ~110 ms, sorted outputs identical 4/4.
+# 2) gn252, all 55,188 rest windows, row stride 20 (1/20 of rows, I-445 rule), load ~6-9 on 8 cores:
+bank r20 9002ms T rows=8254 pairforms=2053859328 windows=55188 hits24=0 hits23=0
+all r20 8981ms T rows=8290 pairforms=2062817280 windows=55188 hits24=0 hits23=0
