@@ -1,0 +1,64 @@
+# scope: cycle 253 full run
+# text: K4 (97 letters)
+# input_sha256: eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab
+# tool_sha256: 29e179997dfcfe38130545df87cb38851ba52f9fa69ba8663d765d29e29aac82
+F1 cells: 8068 letter sets x 4 windows; F2 sets: ['KRYPTOS', 'PALIMPSEST', 'ABSCISSA', 'BERLIN', 'CLOCK', 'BERLINCLOCK', 'EASTNORTHEAST', 'NORTHEAST', 'SHADOW', 'LUCID', 'MEMORY', 'IQLUSION', 'UNDERGRUUND', 'DESPARATLY', 'LANGLEY', 'SANBORN', 'SCHEIDT', 'WEBSTER', 'VIRGINIA', 'CARTER', 'TUTANKHAMUN', 'EGYPT', 'MAGNETIC', 'INVISIBLE', 'LAYER', 'WHATSTHEPOINT']
+offsets: E21:+1 A22:+11 S23:-1 T24:+2 N25:+3 O26:+2 R27:-2 T28:-2 H29:+6 E30:+2 A31:+10 S32:+0 T33:-1 B63:+12 E64:-6 R65:-2 L66:+10 I67:+11 N68:+6 C69:+10 L70:-12 O71:-9 C72:-13 K73:+0
+G0 recount: KRYPTOS seats 10, within +-2 9; other seats 14, within +-2 2; all 11/24
+K4: T1 6.2021 (best cell w 2, set EKRST, n 11, h 10); T2 5.5266; F0 h 9
+G1 brute-force T1 6.202095 vs vectorised 6.202095: PASS
+N1 (100000 reps): p_fw F1 0.00099 (null 95% 3.919), p_fw F2 0.00009 (null 95% 2.688), F0 p (h>=9) 0.000010
+N2 (100000 reps): p_fw F1 0.00184 (null 95% 4.249), p_fw F2 0.00027 (null 95% 2.764), F0 p (h>=9) 0.000160
+null wall: N1 49.2 s, N2 45.0 s
+plant  0 pos q0.9  set ABCKLS  T1 7.876 p_fw(N1 ref) 0.0000 p_fw(own shuffle 2000) 0.0005 brute PASS
+plant  1 pos q0.9  set CILST   T1 6.444 p_fw(N1 ref) 0.0005 p_fw(own shuffle 2000) 0.0010
+plant  2 pos q0.9  set EHIKRS  T1 5.012 p_fw(N1 ref) 0.0091 p_fw(own shuffle 2000) 0.0060
+plant  3 pos q0.9  set CKNRT   T1 7.876 p_fw(N1 ref) 0.0000 p_fw(own shuffle 2000) 0.0005
+plant  4 pos q0.9  set ABHILT  T1 7.160 p_fw(N1 ref) 0.0001 p_fw(own shuffle 2000) 0.0005
+plant  5 pos q0.9  set CIKLNS  T1 7.876 p_fw(N1 ref) 0.0000 p_fw(own shuffle 2000) 0.0005
+plant  6 pos q0.9  set ABCHLN  T1 6.444 p_fw(N1 ref) 0.0005 p_fw(own shuffle 2000) 0.0005
+plant  7 pos q0.9  set BHIOST  T1 8.592 p_fw(N1 ref) 0.0000 p_fw(own shuffle 2000) 0.0005
+plant  8 pos q0.9  set BKLORS  T1 7.655 p_fw(N1 ref) 0.0000 p_fw(own shuffle 2000) 0.0005
+plant  9 pos q0.9  set BHINRT  T1 5.728 p_fw(N1 ref) 0.0020 p_fw(own shuffle 2000) 0.0040
+plant 10 neg       set -       T1 2.696 p_fw(N1 ref) 0.2795 p_fw(own shuffle 2000) 0.2479 brute PASS
+plant 11 neg       set -       T1 1.832 p_fw(N1 ref) 0.6583 p_fw(own shuffle 2000) 0.6212
+plant 12 neg       set -       T1 2.073 p_fw(N1 ref) 0.4863 p_fw(own shuffle 2000) 0.4783
+plant 13 neg       set -       T1 2.182 p_fw(N1 ref) 0.4550 p_fw(own shuffle 2000) 0.4438
+plant 14 neg       set -       T1 1.747 p_fw(N1 ref) 0.6840 p_fw(own shuffle 2000) 0.6672
+plant 15 neg       set -       T1 1.047 p_fw(N1 ref) 0.9096 p_fw(own shuffle 2000) 0.9125
+plant 16 neg       set -       T1 3.203 p_fw(N1 ref) 0.1440 p_fw(own shuffle 2000) 0.1144
+plant 17 neg       set -       T1 1.933 p_fw(N1 ref) 0.5274 p_fw(own shuffle 2000) 0.5012
+plant 18 neg       set -       T1 2.199 p_fw(N1 ref) 0.4472 p_fw(own shuffle 2000) 0.4298
+plant 19 neg       set -       T1 1.425 p_fw(N1 ref) 0.7986 p_fw(own shuffle 2000) 0.7566
+gate P: positives detected 10/10, negatives flagged 0/10
+power F1 (n_S 10, q 0.5): 0.347  (1000 plants, p_fw vs N1 <= 0.05)
+power F1 (n_S 10, q 0.7): 0.718  (1000 plants, p_fw vs N1 <= 0.05)
+power F1 (n_S 10, q 0.9): 0.979  (1000 plants, p_fw vs N1 <= 0.05)
+power F1 (n_S 10, q 1.0): 1.000  (1000 plants, p_fw vs N1 <= 0.05)
+LOO drop E21: T1 5.728 p_fw 0.0027
+LOO drop A22: T1 6.202 p_fw 0.0007
+LOO drop S23: T1 5.527 p_fw 0.0031
+LOO drop T24: T1 5.527 p_fw 0.0037
+LOO drop N25: T1 6.202 p_fw 0.0011
+LOO drop O26: T1 6.202 p_fw 0.0009
+LOO drop R27: T1 5.527 p_fw 0.0030
+LOO drop T28: T1 5.527 p_fw 0.0033
+LOO drop H29: T1 6.202 p_fw 0.0009
+LOO drop E30: T1 5.728 p_fw 0.0026
+LOO drop A31: T1 6.202 p_fw 0.0009
+LOO drop S32: T1 5.527 p_fw 0.0036
+LOO drop T33: T1 5.527 p_fw 0.0036
+LOO drop B63: T1 6.202 p_fw 0.0005
+LOO drop E64: T1 7.160 p_fw 0.0001
+LOO drop R65: T1 5.527 p_fw 0.0022
+LOO drop L66: T1 6.202 p_fw 0.0012
+LOO drop I67: T1 6.202 p_fw 0.0011
+LOO drop N68: T1 6.202 p_fw 0.0009
+LOO drop C69: T1 6.202 p_fw 0.0007
+LOO drop L70: T1 6.202 p_fw 0.0013
+LOO drop O71: T1 6.881 p_fw 0.0003
+LOO drop C72: T1 6.202 p_fw 0.0011
+LOO drop K73: T1 5.527 p_fw 0.0029
+LOO p_fw range 0.0001 .. 0.0037
+LABEL (F1, registered rule): REPLICATED
+wall 208.3 s

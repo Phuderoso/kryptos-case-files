@@ -1,0 +1,6 @@
+29e179997dfcfe38130545df87cb38851ba52f9fa69ba8663d765d29e29aac82  fp253.py
+a882faa7acce96bffe29553ccbac28e1e87778b62b2827544ad5273f86716119  posthoc253.py
+c24da0b1eb8d2941cd3eec0c7eab544d21876d0fc5ecee9ac62358b5c20a6972  smoke253.txt
+bc821cee17c3538c8dd18f38a471a29c985b8fe0f916fcda23451dda5cb504c8  null253_N1.npy
+feb948212d306e6fb38e6fcb5e8a2ffe5214c84881ba921fad93d4af2ca44dde  null253_N2.npy
+BUILD: no C tool this cycle (I-449); Python 3.13.5, numpy 2.5.5, Linux x86_64. run253.sh: sha at PREREG cbc6112e...a060 (called /usr/bin/time, absent on the box: the wrapper failed before python started, nothing ran); fixed to the bash time keyword, sha 5cc9675a...6119 (declared deviation, case 238). null253_N*.npy (100,000 x 3 float32: T1, T2, F0 h) kept outside the repo (support backup); the first 2,000 rows are re-derived in CI (ci/check_c253.py).

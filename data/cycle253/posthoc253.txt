@@ -1,0 +1,4 @@
+region split |d|<=2: EASTNORTHEAST 9/13, BERLINCLOCK 2/11, Fisher two-sided p 0.0188
+  EASTNORTHEAST: KRYPTOS letters 7/7, others 2/6
+  BERLINCLOCK: KRYPTOS letters 2/3, others 0/8
+N3 within-crib permutation (20000 reps, seed 209849): K4 T1 6.2021, p_fw 0.00340, null 95% 4.349
