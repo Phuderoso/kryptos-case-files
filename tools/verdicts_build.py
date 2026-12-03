@@ -61,6 +61,7 @@ MANUAL = [
     ("233", "keys218 values", None, dict(plants_hit="40", plants_total="40", seeds="209821"), "caso 233: controle 40/40 (209821)"),
     ("234", "headline", None, dict(plants_hit="20", plants_total="20"), "caso 234: 'Gate P: 20/20' (209822)"),
     ("236", "headline", None, dict(plants_hit="20", plants_total="20", nulls_hit="0", nulls_total="6", seeds="209828-209835"), "caso 236: 'Gate P (seed 209828): 20 / 20'; seis nulos 209829-209834, 0 hits; smoke 209835"),
+    ("237", "headline", None, dict(plants_hit="20", plants_total="20", nulls_hit="0", nulls_total="6", seeds="209836-209843"), "caso 237: 'Gate P (seed 209837): 20 / 20'; gate E 20 / 20; seis nulos 209838-209843, 0 hits; smoke 209836"),
     ("188", "headline", "LOW-POWER", dict(correction_of="kryptos-case-files:187:*"),
      "caso 188 (ciclo 201): retira STAT-DISFAVOURED de P 8, 13, 23 no caso 187 para LOW-POWER (model-sensitive); q_rev 0.090/0.081/0.096"),
     ("215", "V geo a bank p 19", None, dict(correction_of="kryptos-case-files:213:V / geo a"),

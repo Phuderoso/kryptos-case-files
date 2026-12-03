@@ -1,0 +1,14 @@
+k4 bank rc 0 218s load 18.01
+k4 all rc 0 463s load 15.50
+null 209838 bank rc 0 472s load 15.48
+null 209838 all rc 0 482s load 15.26
+null 209839 bank rc 0 490s load 14.59
+null 209839 all rc 0 499s load 14.42
+null 209840 bank rc 0 508s load 14.07
+null 209840 all rc 0 517s load 13.61
+null 209841 bank rc 0 527s load 13.06
+null 209841 all rc 0 536s load 13.38
+null 209842 bank rc 0 546s load 13.40
+null 209842 all rc 0 554s load 12.87
+null 209843 bank rc 0 562s load 12.72
+null 209843 all rc 0 572s load 12.39

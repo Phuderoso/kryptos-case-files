@@ -15,3 +15,5 @@ e0c1b627f6316b89d2cc4a5158e01374ccd1350f8c7b41e91eb55c0608e2a790  themed144.bin
 0fc76ccbb67a26ef8eefbf21dd02d429ba75cbf1b57d14828c5b890ed3c2e65e  runAll.sh
 07b893c2c52d1c14ce0debe730ed0f0e8efeea8a0f345d410674e5615b68f238  plant252.py
 f6b53384accadda698d0d139e7f1d5ad5408ea9979faa3d145e6d4ea8a50d34d  mknull252.py
+BUILD gn252: gcc -O3 -march=x86-64-v2 -fopenmp -o gn252 gn252.c (Debian GCC 14.2.0-19); gn217: existing binary from cycle 251 (gn217.c 97bae55f..., gcc -O2 -fopenmp per PREREG251)
+965168617b30cd2c8fea9004e587f904e9ea26c7d5e95966080912a3bf648d79  rest252.bin

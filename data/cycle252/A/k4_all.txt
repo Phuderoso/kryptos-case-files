@@ -1,0 +1,5 @@
+# scope=all.bin themed144^2 rest252.bin (keys251 windows 11,940-67,127; 55,188)
+# text=K4 input_sha256=eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab (97-letter string, no newline)
+# tool=tools/cycle252/gn252.c tool_sha256=3a30d4833d837d39feb61b314f9992ce9240536646e41ae3f2fdda8f39268d4d
+# seed=- args=all.bin themed144.bin themed144.bin rest252.bin 1 0 100000
+T rows=165782 pairforms=41251866624 windows=55188 hits24=0 hits23=0

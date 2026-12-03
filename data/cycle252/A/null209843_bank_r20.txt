@@ -1,0 +1,5 @@
+# scope=bank.bin themed144^2 rest252.bin row stride 20
+# text=null209843 input_sha256=4b09dd812e97f643c9f5fd5719d24c00f88a6d5ed6fbd74f8c903588563ebd65 (97-letter string, no newline)
+# tool=tools/cycle252/gn252.c tool_sha256=3a30d4833d837d39feb61b314f9992ce9240536646e41ae3f2fdda8f39268d4d
+# seed=209843 args=bank.bin themed144.bin themed144.bin rest252.bin 20 0 100000
+T rows=8254 pairforms=2053859328 windows=55188 hits24=0 hits23=0

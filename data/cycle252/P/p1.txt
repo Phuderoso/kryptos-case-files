@@ -1,0 +1,6 @@
+# scope=bank.bin plant slice row stride 2000
+# text=plant1 input_sha256=64be59b20e0c0cd89027812725bc429dc83abd144fe78422f2117543f2b22029 (97-letter string, no newline)
+# tool=tools/cycle252/gn252.c tool_sha256=3a30d4833d837d39feb61b314f9992ce9240536646e41ae3f2fdda8f39268d4d
+# seed=209837 args=gn252
+H perm=6280 dir=0 ix=1 X=115 Y=13 form=2 w=10828 agree=23
+T rows=83 pairforms=20653056 windows=55188 hits24=0 hits23=1
