@@ -1,0 +1,44 @@
+# ci/reduced.yaml -- o que o CI de reproducao (.github/workflows/repro.yml) roda por ciclo, e o subconjunto REDUZIDO
+# registrado para os ciclos pesados (SAT/SA, > ~6 h num runner do GitHub). O CI nunca publica nada nem escreve no repo.
+#
+# Modos por ciclo (chave = numero do ciclo, o mesmo de tools/cycleN/):
+#   recipe                 -> roda `recipe` (script) com as SEMENTES REGISTRADAS e confere o resultado publicado.
+#                             `subset: full` = o ciclo inteiro cabe no limite; `subset: reduced` = so as celulas/sementes
+#                             listadas em `cells`/`seeds` (o runner imprime "REDUZIDO" no resumo do job).
+#   compile-and-hash-only  -> compila o C, confere os sha256 de HASHES*/SHA256SUMS; NAO reexecuta (o runner imprime
+#                             "SEM REPRO REGISTRADA" e o motivo). E o padrao de todo ciclo que nao esta listado aqui.
+#
+# Regra para registrar um ciclo novo: copie ci/recipes/c248.sh, use as sementes do PREREG, e escreva um check que compare
+# com os numeros do arquivo de caso. Registrar um ciclo e trabalho de curadoria; ate la ele fica em compile-and-hash-only.
+version: 1
+limits:
+  job_timeout_minutes: 330        # abaixo do teto de 6 h do GitHub
+  recipe_timeout_minutes: 300
+compile:
+  # tenta nesta ordem; o primeiro que compila vale (alguns lrk*.c precisam de -march=native)
+  commands:
+    - "gcc -O2 -w -o {out} {src} -lm"
+    - "gcc -O2 -w -march=native -o {out} {src} -lm"
+hashes:
+  # arquivos HASHES*/SHA256SUMS podem listar o mesmo nome mais de uma vez (ex.: sa246.c pre-correcao e pos-correcao,
+  # ver caso 232 e HASHES246). Vale se bater com QUALQUER sha listado; se bater so com um anterior, o runner avisa.
+  self_names: ["SHA256SUMS", "./SHA256SUMS"]
+cycles:
+  248:
+    mode: recipe
+    recipe: ci/recipes/c248.sh
+    subset: full
+    case: 234
+    seeds: {plants: 209822, nulls: 209823, gate_t: 209824}   # gate T (209824) nao e reexecutado: so plantas + nulos + K4
+    cells: "150.599 permutacoes x (M + periodica V/B/A p 1-24 em AZ/KA/AZKA/KAAZ, T/S); 45 textos (K4, 24 nulos, 20 plantas)"
+    expected: "K4: 0 acertos em M e p<=23; 236 em p=24; media dos 24 nulos em p=24 = 233,5; plantas 20/20; sha256 de perms248.bin = 746413cd..."
+    notes: "~2 min. Usa so a linha K123pt de texts243.txt (gerada por tools/carved_texts.py), a mesma que o ciclo usou."
+  # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
+  # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
+  83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
+  91:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat)", reduced: "nao registrado"}
+  106: {mode: compile-and-hash-only, heavy: true, reason: "MaxSAT (Alberti)", reduced: "nao registrado"}
+  203: {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat)", reduced: "nao registrado"}
+  206: {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat)", reduced: "nao registrado"}
+  245: {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat), Trifid de dois cubos", reduced: "nao registrado"}
+  246: {mode: compile-and-hash-only, heavy: true, reason: "SAT + recozimento simulado (sa246.c), parte B do caso 232", reduced: "nao registrado"}

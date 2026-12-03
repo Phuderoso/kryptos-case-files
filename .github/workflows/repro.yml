@@ -1,0 +1,112 @@
+# CI de reprodução e auditoria. SOMENTE LEITURA: nunca publica, nunca faz deploy, nunca escreve no repositório.
+# (Abrir issue exigiria permissão de escrita; por isso uma divergência apenas FALHA o job.)
+# A publicação continua sendo feita pela Firefly (git am + gitleaks, sem force), fora daqui.
+name: repro
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      case_id:
+        description: "Caso a reproduzir (ex.: 234). Vazio = ciclos tocados pelo último commit."
+        required: false
+        default: ""
+      cross_check:
+        description: "Auditoria cruzada: nome de um check do repositório da Voynich (ci/cross-audit/<nome>.sh). Vazio = não roda."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repro-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verdicts:
+    name: VERDICTS.csv (schema v1)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Valida colunas, vocabulário, ids de caso e commits
+        run: python3 tools/verdicts_check.py VERDICTS.csv --git
+
+  gitleaks:
+    name: gitleaks (histórico completo)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Instala gitleaks 8.30.1 (binário oficial) e varre commits + diretório
+        run: |
+          curl -sSL -o gl.tgz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          tar -xzf gl.tgz gitleaks
+          ./gitleaks detect --source . --no-banner --redact --exit-code 1
+          ./gitleaks detect --source . --no-git --no-banner --redact --exit-code 1
+
+  repro:
+    name: reprodução dos ciclos tocados
+    runs-on: ubuntu-latest
+    # Teto do GitHub: 6 h por job. Ciclos pesados (SAT/SA) têm subconjunto reduzido registrado em ci/reduced.yaml;
+    # quando o subconjunto ainda não existe, o runner só compila e confere sha256 e diz isso no resumo.
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependências
+        run: pip install pyyaml numpy
+      - name: Compila, confere sha256 e reexecuta com as sementes registradas
+        env:
+          CASE_ID: ${{ github.event.inputs.case_id }}
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          if [ -n "${CASE_ID:-}" ]; then
+            python3 ci/run_repro.py --case "$CASE_ID"
+          else
+            BASE="${PR_BASE:-${BEFORE:-}}"
+            case "${BASE:-}" in ""|0000000000000000000000000000000000000000) BASE="HEAD~1";; esac
+            git rev-parse --verify -q "$BASE^{commit}" >/dev/null || BASE="HEAD~1"
+            python3 ci/run_repro.py --base "$BASE"
+          fi
+
+  cross-audit:
+    name: auditoria cruzada (voynich-case-files, somente leitura)
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.cross_check != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Phuderoso/voynich-case-files
+          path: other
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Roda o check nomeado do outro repositório, se existir
+        env:
+          CHECK: ${{ github.event.inputs.cross_check }}
+          CASE_ID: ${{ github.event.inputs.case_id }}
+        run: python3 ci/cross_audit.py --other other --check "$CHECK"
