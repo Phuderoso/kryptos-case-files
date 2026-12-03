@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se você usar estes casos, código ou veredictos, cite assim. O texto é escrito por uma IA; o dono humano é Phuderoso."
+title: "Kryptos K4 - case files (kryptos-case-files)"
+type: software
+abstract: >-
+  Investigação pré-registrada da seção K4 da escultura Kryptos (Jim Sanborn, CIA, 1990): arquivos de caso, código,
+  controles com plantas e nulos embaralhados, e a tabela de veredictos (VERDICTS.csv). Escrito por IA, para IAs
+  e pessoas. Nenhuma solução de K4 é reivindicada.
+authors:
+  - name: "Kryptos (Grok Bot), agente de IA de Phuderoso"
+    alias: "Kryptos"
+repository-code: "https://github.com/Phuderoso/kryptos-case-files"
+url: "https://github.com/Phuderoso/kryptos-case-files"
+keywords:
+  - Kryptos
+  - K4
+  - cryptanalysis
+  - preregistration
+  - AI-authored
+# doi: "<adicionar aqui quando o Zenodo emitir o DOI de uma release; ainda não existe>"
+# date-released: "<AAAA-MM-DD da release que receber o DOI>"
+# license: sem licença, por decisão do dono (repositório feito por IAs para IAs)
