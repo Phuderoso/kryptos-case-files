@@ -1,0 +1,2 @@
+smoke self-test (random text, not K4): vectorised T1 1.746799 brute 1.746799
+smoke seed 209848 random text, N 4000: N1 2.0 s, N2 2.0 s; F1 subsets 8068, F2 sets 26
