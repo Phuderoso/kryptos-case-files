@@ -1,0 +1,24 @@
+A plant  0 exact AZ w1 f4 frame 0: RT OK, planted load 20 (need >= 20), bank max 20 (9 frame(s) at max, planted at max) -> PASS
+A plant  1 exact KA w2 f3 frame 25584: RT OK, planted load 21 (need >= 21), bank max 21 (12 frame(s) at max, planted at max) -> PASS
+A plant  2 exact AZ w3 f3 frame 85425: RT OK, planted load 21 (need >= 21), bank max 21 (2 frame(s) at max, planted at max) -> PASS
+A plant  3 exact KA w1 f1 frame 21097: RT OK, planted load 23 (need >= 23), bank max 23 (2 frame(s) at max, planted at max) -> PASS
+A plant  4 exact AZ w2 f1 frame 296406: RT OK, planted load 23 (need >= 23), bank max 23 (2 frame(s) at max, planted at max) -> PASS
+A plant  5 exact KA w3 f4 frame 213081: RT OK, planted load 20 (need >= 20), bank max 22 (2 frame(s) at max, planted below max) -> PASS
+A plant  6 exact AZ w1 f3 frame 291666: RT OK, planted load 21 (need >= 21), bank max 21 (2 frame(s) at max, planted at max) -> PASS
+A plant  7 exact KA w2 f0 frame 120679: RT OK, planted load 24 (need >= 24), bank max 24 (2 frame(s) at max, planted at max) -> PASS
+A plant  8 exact AZ w3 f2 frame 315108: RT OK, planted load 22 (need >= 22), bank max 22 (2 frame(s) at max, planted at max) -> PASS
+A plant  9 exact KA w1 f2 frame 70901: RT OK, planted load 22 (need >= 22), bank max 22 (2 frame(s) at max, planted at max) -> PASS
+A plant 10 exact AZ w2 f0 frame 206202: RT OK, planted load 24 (need >= 24), bank max 24 (72 frame(s) at max, planted at max) -> PASS
+A plant 11 exact KA w3 f2 frame 309109: RT OK, planted load 22 (need >= 22), bank max 22 (2 frame(s) at max, planted at max) -> PASS
+A plant 12 1err AZ w1 f2 frame 0: RT OK, planted load 21 (need >= 21), bank max 21 (5 frame(s) at max, planted at max) -> PASS
+A plant 13 1err KA w2 f4 frame 141668: RT OK, planted load 19 (need >= 19), bank max 19 (2 frame(s) at max, planted at max) -> PASS
+A plant 14 1err AZ w3 f4 frame 271075: RT OK, planted load 19 (need >= 19), bank max 19 (2 frame(s) at max, planted at max) -> PASS
+A plant 15 1err KA w1 f0 frame 180645: RT OK, planted load 23 (need >= 23), bank max 23 (2 frame(s) at max, planted at max) -> PASS
+A plant 16 1err AZ w2 f0 frame 208204: RT OK, planted load 23 (need >= 23), bank max 23 (96 frame(s) at max, planted at max) -> PASS
+A plant 17 1err KA w3 f3 frame 165331: RT OK, planted load 21 (need >= 20), bank max 21 (2 frame(s) at max, planted at max) -> PASS
+smoke A plants 18/18
+smoke GB brute -16.7641839584 forward -16.7641839584
+smoke B 2000 uniform texts 1.1 s, mean -53.88
+smoke B plants q .33 mean -53.03, power vs smoke-N0 95% 0.265
+smoke C2 2000 draws 2.2 s
+smoke wall 21.1 s

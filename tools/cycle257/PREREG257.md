@@ -1,0 +1,29 @@
+# PREREG257 — What makes the crib-seat load? Near-identity (sparse) keys (cycle 257, new family, I-462 + I-471)
+
+Written and committed **before** `ld257.py run` is ever executed (the tool has only been run in `smoke` mode, seed 209878, which scores plants, uniform texts and the forward-vs-brute gate, never K4). The only K4 numbers quoted are published ones (case 238 / 240 / 241: 11 of 24 crib seats with CT within ±2 of PT on A–Z, T1 6.2021).
+
+## Why this item
+Cases 238–241 reduced the crib-seat surprise to a *load*: 11 of 24 seats near home (|CT − PT| ≤ 2, A–Z), ordinary for a short-period Vigenère A–Z key (period ≤ 10, strongest ≤ 4) and unusual for every longer one (case 241 R1). Pointer I-473 assigns 257 to the mechanism (I-462) with I-471's ladder as its descriptive part. The new family is the mechanism itself: a key that is **near identity** (|k| ≤ w at most positions, a few free letters), non-periodic, directly and behind the house transposition bank. No earlier case tests a near-identity key as a family (README coverage: periodic, autokey, running keys, feedback keys, all with free key values). Alternatives set aside: I-336, I-387, I-418, I-419, I-431, I-444 (pointer I-466 order; I-462 preferred).
+
+## Model NI(alph, w)
+c = X[(Xi[p] + k_i) mod 26], X the A–Z or the KRYPTOS-keyed (KA) alphabet (Vigenère / Quagmire III form; variant Beaufort is k → −k, same symmetric window, so covered; Beaufort proper is *not* covered). Crib seat offset d = Xi[CT at the seat's carved position] − Xi[PT], signed −13..12; "near" iff |d| ≤ w.
+
+## Parts (all frozen)
+- **A — exact, NI behind frames.** Frames: identity + the 165,065-row bank (`perms97.bin`, sha256 004ffc24…, PT position i carved at S[i]) + its 165,065 row inverses = 330,131 frames. A key in PT order or in carved order gives the same d, so one count covers both layer orders (transposition before or after the key). Load(frame, alph, w) = near seats out of 24; alph ∈ {AZ, KA}, w ∈ {0, 1, 2, 3}. For each cell, K4's bank maximum M gives **`EXACT-EXCL`** of every NI key with at most 23 − M exceptions on the 24 crib seats, behind every frame (within the model: tableau, frame list, cribs at the official seats). Statistical side: 20 shuffled K4 texts (all 97 letters permuted, 209871) through the same frames; label per cell **`NO-SIGNAL`** if K4's M ≤ the null maximum, else **`ABOVE-NULL-RANGE`** (then the frames at M are listed and decrypted with the best near key, descriptive). Independent scalar recount of the load at the argmax frames (≤ 50) and at the identity.
+- **B — statistical, sparse key, direct.** Key k_i uniform on [−2, 2] with probability q, uniform on Z26 otherwise; plaintext an English trigram chain (trigrams marginalised from `data/support/quadgrams.json`); PT clamped to the cribs at the 24 seats (their CT letters are not used, so B is out of sample with respect to the load). Statistic S = ln P(CT at the 73 non-crib seats | model) − 73 ln(1/26), exact forward algorithm. q ∈ {0.2, 0.33, 0.5, 0.7, 0.9}, alph ∈ {AZ, KA}, w = 2 (10 cells). Nulls: **N0** 2,000 iid uniform texts (209872; the exact q = 0 null); **N1** 2,000 shuffles of K4's 73 non-crib letters among the non-crib seats (209873). Power: 200 plants per cell (K1–K3 English window, cribs at the official seats, sparse key at the cell's q, 209874): share with S above N0's 95th percentile; one-error power from 200 plants whose true text differs from the official crib at one seat (209875). **Rule per cell:** power < 0.8 → **`INSUFFICIENT-DISCRIMINATION`**; power ≥ 0.8 and p_N0 ≥ 0.05 and p_N1 ≥ 0.05 → **`NO-SIGNAL`**; power ≥ 0.8 and both p < 0.05 → **`SIGNAL-CANDIDATE`** (Viterbi decode inspected and quadgram-scored; never a solution without 97 coherent letters); mixed → `INSUFFICIENT-DISCRIMINATION`. Reported beside each cell (descriptive): the crib-only binomial P(load ≤ 11 | q) and P(load ≥ 11 | q), the Viterbi decode and its quadgram score per letter.
+- **C — descriptive.** **C1 (I-462 a):** for p 2–26, the number of near seats (w 2) that lie in residue classes mod p whose crib seats are all near; 10,000 shuffled K4 texts (209877), share ≥ K4. **C2 (I-471):** case 238's T1 (fp253.py unchanged) and the load against the case 240 strata S1 VIG-AZ, S2 BEAU-AZ, S3 Q3-KA (cn255.py unchanged) at each single period 1–26, 2,000 draws per cell (209876): p of T1, share with load ≥ 11, p given that load. No labels from C.
+
+## Gates (any FAIL → `INSUFFICIENT-DISCRIMINATION` for the affected part)
+- **A plants:** 18 planted texts (12 exact + 6 with one wrong crib letter; K1–K3 English windows, cribs at the official seats; identity frame twice, other frames random from the 330,131; AZ / KA alternating, w 1–3, 0–4 exceptions on the crib seats; 209870): scalar round trip 97/97, planted frame load ≥ 24 − f (− 1 for one-error plants), scalar recount = vector count, bank max ≥ that. Pass 18 / 18. (Whether the planted frame is the unique maximum is reported, not gated: bank frames share crib images, ties are expected.)
+- **GB:** forward algorithm = brute-force path sum on a 6-letter text with 3 clamped seats (|Δ ln| < 1e-9).
+- **B plants:** the first 12 plants of each cell are listed; power is the gate above (per cell).
+- **A recount:** scalar = vector at every reported maximum.
+
+## Not claimed
+Part A is exact only inside NI(alph, w) on these frames; keys with more exceptions, other tableaux, Beaufort, or other frames are untouched. Part B is direct only (no transposition) and model-dependent (trigram English, uniform free key letters). C is descriptive. No solution can come from A–C without a full coherent 97-letter decryption.
+
+## Run
+`setsid timeout 600 ./run257.sh OUTDIR`, own process group (smoke suggests ≈ 4 min). Only that group may be killed.
+
+## Seeds
+A plants 209870, A nulls 209871, B N0 209872, B N1 209873, B plants 209874, B one-error plants 209875, C2 209876, C1 209877, smoke / GB 209878. Next free seed after this cycle: **209879**.
