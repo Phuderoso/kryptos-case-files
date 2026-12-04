@@ -41,3 +41,6 @@ K4 T1 **6.2021** (brute force identical), load 2 / 5 / 11 / 12 at w 0–3. Gates
 
 ## Run
 `setsid timeout 720 ./run256.sh OUTDIR` in its own process group: 228 s wall (04:29:00–04:32:49 MST). `null256.npz` (sha 22409d1b…e6c1) in the support backup only. Reduced CI: `bash ci/recipes/c256.sh` (~10 s).
+
+## Addendum (cycle 258, case 243): R2 rerun with a correctly sized negative gate
+Rerun in [case 243](243-rerun-leave-one-seat-out-draw-level-gate.md) (PREREG258), with 5,000 per stratum, fresh seeds, and a NEG gate bounded per drop (max over 24 drops of 600 draws ≤ 49) instead of over correlated pairs. All gates pass. Pooled p stays below 0.05 in every drop (0.0096–0.0368), so the result is **`SEAT-ROBUST`**. Per drop, 18 / 24 keep `STRATUM-DEPENDENT`; S1 lies wholly below 0.05 only when seat 63, 64 or 71 is dropped. The frozen R2 label above is not rewritten; it was the right label for the gate as built. The "12 of 24 drops flip" readout above came half from noise at N 2,000.

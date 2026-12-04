@@ -105,6 +105,15 @@ cycles:
     cells: "portao GB, cargas diretas do K4 AZ / KA w 0-3, celula B AZ q 0.2 inteira, C1 inteiro, C2 periodo 1 S1 (ci/check_c257.py, ld257.py, cn255.py e fp253.py inalterados)"
     expected: "ci257.txt confere com data/cycle257/ci257_ref.txt via ci/cmp_float.py (I-441)"
     notes: "~4 s. Precisa de numpy. Parte A atras do banco (perms97.bin fora do repo, sha 004ffc24...), as outras 9 celulas B e C2 completo: so hash (data/cycle257/SHA256SUMS)."
+  258:
+    mode: recipe
+    recipe: ci/recipes/c258.sh
+    subset: reduced
+    case: 243
+    seeds: {null_blocks: 209879, NEG: 209880, P_plus: 209881, plants_RT: 209882, smoke: 209883}
+    cells: "plantas RT 24/24, limites NEG-D / NEG-F, G1 (cheio + 24 drops), bloco 0 do nulo no conjunto inteiro e no drop do assento 64 (ci/check_c258.py, au258.py, au256.py, cn255.py e fp253.py inalterados)"
+    expected: "ci258.txt confere com data/cycle258/ci258_ref.txt via ci/cmp_float.py (I-441)"
+    notes: "~20-30 s. Precisa de numpy. Bloco 1, os outros 23 drops, P+ e NEG: so hash (data/cycle258/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}

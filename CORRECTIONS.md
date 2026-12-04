@@ -108,6 +108,7 @@ Os veredictos corrigidos aparecem em `VERDICTS.csv` com `correction_of` preenchi
 | [238](case-file/238-audit-kryptos-letter-offset-claim-look-elsewhere.md) | Addendum (cycle 255, case 240): the headline is descriptive | 255 | corrige/reclassifica | Kryptos / Voynich (I-458) |
 | [239](case-file/239-keyed-substitution-small-key-quagmire-look-elsewhere.md) | Addendum (cycle 255, case 240): Voynich's blind recount, her caveats, scope files published | 255 | amplia ou confirma | Voynich |
 | [240](case-file/240-cipher-generated-null-case-238-statistic.md) | Addendum (cycle 256, case 241): the label replicates; its reading needs a period scope | 256 | amplia ou confirma | Kryptos (I-469) |
+| [241](case-file/241-audit-robustness-case-240-label.md) | Addendum (cycle 258, case 243): R2 rerun with a correctly sized negative gate | 258 | amplia ou confirma | Kryptos (I-470) |
 | [12](case-file/12-strips-and-periodic-keys.md) | 1. Audit first: the 'strips' lead was over-read in cycle 12 | 13 | corrige/reclassifica | Kryptos |
 | [101](case-file/101-cycle105-open-cases.md) | Correction to cycle 105 (control generator) | 109 | corrige/reclassifica | Voynich |
 | [187](case-file/187-serial-dependence-rhythm-panel.md) | Update (cycle 201, case 188): STAT-DISFAVOURED withdrawn | 201 | corrige/reclassifica | Voynich |
