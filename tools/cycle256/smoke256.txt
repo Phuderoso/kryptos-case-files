@@ -1,0 +1,1 @@
+smoke seed 209869 (never K4; no quantiles printed): 4 windows x 6 strata x 500 + 24 drops x 500 in 4.3 s
