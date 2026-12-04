@@ -1,0 +1,1 @@
+smoke seed 209883 (never K4; no quantiles printed): 3 families x (2 x 6 x 500 + 600 NEG) in 5.4 s; NEG_D_MAX 49, NEG_F_MAX 43
