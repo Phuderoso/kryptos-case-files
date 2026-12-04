@@ -1,0 +1,1 @@
+smoke seed 209860 (never K4; no null quantiles printed): round trip 6/6; 9 strata x 300 reps in 0.8 s
