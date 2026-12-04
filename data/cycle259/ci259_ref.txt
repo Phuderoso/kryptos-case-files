@@ -1,0 +1,25 @@
+RC p_N1 0.323338 0.237881 0.148426 0.078461 0.028986 0.146427 0.089455 0.058471 0.044478 0.036482
+RT 6/6
+A1 z (first 400 refs) 0.566957 0.832314 1.119598 1.474220 1.922888 1.105055 1.423933 1.632383 1.706216 1.699442
+B  238/239 N1 shuffled K4                     D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.70 (x2.34) n 5000 seats
+B      238 N1 (n_S of best set EKRST)         D  11.00 vs  11.00 (ratio 1.000) LOAD-MATCHED  E 10.00 vs  2.45 (x4.09) n 5000 set
+B  238/239 N2 permuted crib letters           D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  5.34 (x2.06) n 5000 seats
+B      238 N2 (n_S of best set EKRST)         D  11.00 vs  11.00 (ratio 1.000) LOAD-MATCHED  E 10.00 vs  3.12 (x3.21) n 5000 set
+B      240 S1 VIG-AZ (stored, N 20000)        D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.57 (x2.41) n 20000 p|load denominator 1390 (K4: 1)
+B      240 S2 BEAU-AZ (stored, N 20000)       D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.61 (x2.38) n 20000 p|load denominator 31 (K4: 1)
+B      240 S3 Q3-KA (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.60 (x2.39) n 20000 p|load denominator 483 (K4: 1)
+B      240 S4 Q3-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.58 (x2.40) n 20000 p|load denominator 570 (K4: 1)
+B      240 S5 Q1-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.65 (x2.36) n 20000 p|load denominator 451 (K4: 1)
+B      240 S6 Q2-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.62 (x2.38) n 20000 p|load denominator 419 (K4: 1)
+B  241/243 drop-one, S1 fresh 2000 (mean over 24) D  23.00 vs  23.00 (ratio 1.000) LOAD-MATCHED  E 10.54 vs  4.48 (x2.35) n 2000 seats
+B    242 A AZ_w2 frame max, 20 shuffles (stored) D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 14.00 vs 14.20 (x0.99) n 20 per frame
+B    242 A KA_w2 frame max, 20 shuffles (stored) D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 14.00 vs 14.25 (x0.98) n 20 per frame
+B    242 B N0 / N1 (73 non-crib letters)      D  73.00 vs  73.00 (ratio 1.000) LOAD-MATCHED  E  0.00 vs  0.00 (xnan) n 2000 likelihood, no event count
+K104 242 A AZ_w0: K4 max 7, null mass at K4's value 0.55, p(>=) 0.952, p(>) 0.429
+K104 242 A AZ_w1: K4 max 11, null mass at K4's value 0.40, p(>=) 1.000, p(>) 0.619
+K104 242 A AZ_w2: K4 max 14, null mass at K4's value 0.80, p(>=) 1.000, p(>) 0.238
+K104 242 A AZ_w3: K4 max 17, null mass at K4's value 0.65, p(>=) 0.810, p(>) 0.190
+K104 242 A KA_w0: K4 max 7, null mass at K4's value 0.55, p(>=) 0.952, p(>) 0.429
+K104 242 A KA_w1: K4 max 11, null mass at K4's value 0.50, p(>=) 1.000, p(>) 0.524
+K104 242 A KA_w2: K4 max 14, null mass at K4's value 0.65, p(>=) 0.952, p(>) 0.333
+K104 242 A KA_w3: K4 max 17, null mass at K4's value 0.35, p(>=) 0.524, p(>) 0.190

@@ -76,3 +76,6 @@ Those journals said "kryptosbot.com/findings still 404". The URL I checked was t
 
 ## Run
 `setsid timeout 600 ./run257.sh OUTDIR` in its own process group: 132 s wall (08:30:12–08:32:24 MST). Reduced CI: `bash ci/recipes/c257.sh` (~4 s, no support bank: GB, direct loads, B cell AZ q 0.2 in full, C1 in full, C2 period 1).
+
+## Addendum (cycle 259, [case 244](244-audit-order-effect-look-elsewhere-load-mismatch.md)): the order effect after one correction
+Part B's line "at high q K4 beats shuffles of its own letters (N1 0.029–0.045 in three cells)" was uncorrected across the ten cells. PREREG259 / case 244 added the correction (Zmax over the ten cells against 1,000 pseudo-K4 shuffles): family p **0.097**. The statistic's power on true near-identity plants at q 0.9 is 0.45 → **`INSUFFICIENT-DISCRIMINATION`**. Against 360 full cipher texts of English (case 240's strata) K4's order score is ordinary (pooled p 0.10, `CIPHER-NULL-EXPLAINS`). The three cells are a 1-in-10 event, not a lead. Part B's frozen label (`INSUFFICIENT-DISCRIMINATION`) is unchanged. K104 readout on part A: up to 80 % of the shuffled frame maxima tie with K4's value, and p stays ≥ 0.19 with ties counted against K4, so `NO-SIGNAL` holds. I-481: part A and B nulls are load-matched (denominator ratio 1.000).

@@ -1,0 +1,50 @@
+# scope: cycle 259 registered run (PREREG259, I-475 + I-481; audit)
+# text: K4 (97 letters) vs shuffles of its 73 non-crib letters and cipher-generated full texts; retro-check of cases 238-243
+# input_sha256: eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab
+# stamp lines added at filing; raw run log sha256 bfcc109950fe3a20734051162d6241d18d5591785b0addee1a66d3a9bb052e2a
+au259.py a51537ae644b14f3 run start (ld257 8b4902da33e9314a)
+RC case 242 B recount (N1 209873): 0.3233 0.2379 0.1484 0.0785 0.0290 0.1464 0.0895 0.0585 0.0445 0.0365 -> PASS
+RT cipher-text decryption 6/6 -> PASS
+[K4] A1 cell p (vs 2000 shuffles): AZ0.2:0.3083 AZ0.33:0.2144 AZ0.5:0.1444 AZ0.7:0.0760 AZ0.9:0.0315 KA0.2:0.1499 KA0.33:0.0935 KA0.5:0.0600 KA0.7:0.0495 KA0.9:0.0450
+[K4] A1 cell z: AZ0.2:+0.49 AZ0.33:+0.77 AZ0.5:+1.07 AZ0.7:+1.45 AZ0.9:+1.94 KA0.2:+1.03 KA0.33:+1.35 KA0.5:+1.59 KA0.7:+1.72 KA0.9:+1.78
+[K4] A1 minp 0.0315 -> family p_fw 0.0949 (cal q05 of minp 0.0185); Zmax 1.937 -> p_fw(Z) 0.0969; NEG 21/500 at p_fw(Z) <= 0.05 (bound 37: PASS)
+[K4] power plants AZ q 0.5: Zmax median 0.76, above cal q95 2.22: 3/20
+[K4] power plants AZ q 0.9: Zmax median 1.92, above cal q95 2.22: 9/20
+[K4] power plants KA q 0.5: Zmax median 1.11, above cal q95 2.22: 2/20
+[K4] power plants KA q 0.9: Zmax median 2.06, above cal q95 2.22: 9/20
+[K4] A1 label (p_fw 0.0969, power q 0.9 min 0.45): INSUFFICIENT-DISCRIMINATION
+[K4] A2 S1 VIG-AZ: Zmax median 0.85 q95 2.20; p 0.0820
+[K4] A2 S2 BEAU-AZ: Zmax median 1.00 q95 2.33; p 0.0984
+[K4] A2 S3 Q3-KA: Zmax median 0.91 q95 2.27; p 0.1639
+[K4] A2 S4 Q3-KW: Zmax median 1.05 q95 2.25; p 0.1311
+[K4] A2 S5 Q1-KW: Zmax median 0.94 q95 2.24; p 0.0820
+[K4] A2 S6 Q2-KW: Zmax median 0.92 q95 2.86; p 0.1311
+[K4] A2 K4 Zmax(100 refs) 2.006; pooled p 0.1025 over 360 cipher texts -> CIPHER-NULL-EXPLAINS; Spearman(load, Zmax) +0.047
+[K4] A3 B0 (0-20) block-shuffle: K4 S - mean -0.03 -0.07 -0.13 -0.13 +0.27 -0.03 -0.11 -0.28 -0.61 -0.89; Zmax vs block 0.23
+[K4] A3 B1 (34-62) block-shuffle: K4 S - mean +0.04 +0.15 +0.41 +1.00 +2.20 +0.11 +0.24 +0.52 +0.98 +1.66; Zmax vs block 1.62
+[K4] A3 B2 (74-96) block-shuffle: K4 S - mean +0.05 +0.16 +0.40 +0.88 +1.80 +0.13 +0.36 +0.82 +1.66 +3.02; Zmax vs block 2.34
+[K4] A3 max_influence_unit=B2; max_influence=3.02 nats (largest per-cell mean drop)
+[K4] A4 doubled letters (non-crib adjacent pairs) 3; shuffles mean 2.84, p 0.5667; p_fw(Z) given doubles >= 3: 0.083 (n 527)
+B  238/239 N1 shuffled K4                     D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.70 (x2.34) n 5000 seats
+B      238 N1 (n_S of best set EKRST)         D  11.00 vs  11.00 (ratio 1.000) LOAD-MATCHED  E 10.00 vs  2.45 (x4.09) n 5000 set
+B  238/239 N2 permuted crib letters           D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  5.34 (x2.06) n 5000 seats
+B      238 N2 (n_S of best set EKRST)         D  11.00 vs  11.00 (ratio 1.000) LOAD-MATCHED  E 10.00 vs  3.12 (x3.21) n 5000 set
+B      240 S1 VIG-AZ (stored, N 20000)        D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.57 (x2.41) n 20000 p|load denominator 1390 (K4: 1)
+B      240 S2 BEAU-AZ (stored, N 20000)       D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.61 (x2.38) n 20000 p|load denominator 31 (K4: 1)
+B      240 S3 Q3-KA (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.60 (x2.39) n 20000 p|load denominator 483 (K4: 1)
+B      240 S4 Q3-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.58 (x2.40) n 20000 p|load denominator 570 (K4: 1)
+B      240 S5 Q1-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.65 (x2.36) n 20000 p|load denominator 451 (K4: 1)
+B      240 S6 Q2-KW (stored, N 20000)         D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 11.00 vs  4.62 (x2.38) n 20000 p|load denominator 419 (K4: 1)
+B  241/243 drop-one, S1 fresh 2000 (mean over 24) D  23.00 vs  23.00 (ratio 1.000) LOAD-MATCHED  E 10.54 vs  4.48 (x2.35) n 2000 seats
+B    242 A AZ_w2 frame max, 20 shuffles (stored) D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 14.00 vs 14.20 (x0.99) n 20 per frame
+B    242 A KA_w2 frame max, 20 shuffles (stored) D  24.00 vs  24.00 (ratio 1.000) LOAD-MATCHED  E 14.00 vs 14.25 (x0.98) n 20 per frame
+B    242 B N0 / N1 (73 non-crib letters)      D  73.00 vs  73.00 (ratio 1.000) LOAD-MATCHED  E  0.00 vs  0.00 (xnan) n 2000 likelihood, no event count
+K104 242 A AZ_w0: K4 max 7, null mass at K4's value 0.55, p(>=) 0.952, p(>) 0.429
+K104 242 A AZ_w1: K4 max 11, null mass at K4's value 0.40, p(>=) 1.000, p(>) 0.619
+K104 242 A AZ_w2: K4 max 14, null mass at K4's value 0.80, p(>=) 1.000, p(>) 0.238
+K104 242 A AZ_w3: K4 max 17, null mass at K4's value 0.65, p(>=) 0.810, p(>) 0.190
+K104 242 A KA_w0: K4 max 7, null mass at K4's value 0.55, p(>=) 0.952, p(>) 0.429
+K104 242 A KA_w1: K4 max 11, null mass at K4's value 0.50, p(>=) 1.000, p(>) 0.524
+K104 242 A KA_w2: K4 max 14, null mass at K4's value 0.65, p(>=) 0.952, p(>) 0.333
+K104 242 A KA_w3: K4 max 17, null mass at K4's value 0.35, p(>=) 0.524, p(>) 0.190
+wall 125.1 s

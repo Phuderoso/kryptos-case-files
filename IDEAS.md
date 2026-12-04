@@ -2006,7 +2006,7 @@ controls / null model · rough cost · dependencies · status (`queued`, `in pro
 - **Date / source:** 2026-12-04, cycle 257 (new family, case 242). **258 free** (I-470 rerun preferred); **259 audit** (I-394 rest, I-395, I-425, I-442, I-475, Voynich blind recount of case 241 R1 W2 if it arrives); **260 new family** (I-476 preferred). **Status:** done (cycle 258, case 243; carried to I-483).
 
 ### I-475 — K4 above its own shuffles at high q (case 242 B)
-- **Date / source:** 2026-12-04, case 242 part B, descriptive (post hoc). Three of ten correlated cells give p_N1 0.029–0.045 while p_N0 ≥ 0.12, only at q the cribs exclude. **Test:** registered statistic for the order effect (e.g. doubled-letter and repeat-sensitive trigram terms) with one correction across cells; nulls N1 and a cipher-generated null. **Priority:** P3. **Status:** queued `[method]`.
+- **Date / source:** 2026-12-04, case 242 part B, descriptive (post hoc). Three of ten correlated cells give p_N1 0.029–0.045 while p_N0 ≥ 0.12, only at q the cribs exclude. **Test:** registered statistic for the order effect (e.g. doubled-letter and repeat-sensitive trigram terms) with one correction across cells; nulls N1 and a cipher-generated null. **Priority:** P3. **Status:** **tested** in cycle 259 ([case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md)): Zmax over the ten cells vs 1,000 pseudo-K4 shuffles, family p 0.097, power 0.45 at q 0.9 → `INSUFFICIENT-DISCRIMINATION`; cipher-generated null (360 full texts, S1–S6) pooled p 0.10 → `CIPHER-NULL-EXPLAINS`; doubles ordinary (p 0.57). Not a lead; addendum on case 242.
 
 ### I-476 — Periodic ⊕ near-identity on the crib seats
 - **Date / source:** 2026-12-04, case 242 reading: the load is either chance or the shadow of a short-period additive key under another layer. **Test:** per frame and period p 1–26, best per-class key letter, near-seat count summed over classes; K4 max vs ≥ 20 shuffled nulls through the same frames; exact exclusion bound for ≤ e exceptions; ≥ 10 plants (half one-error). **Cost:** minutes (330,131 frames × 26 periods × 24 seats). **Priority:** P2. **Status:** queued (candidate for 260).
@@ -2018,19 +2018,34 @@ controls / null model · rough cost · dependencies · status (`queued`, `in pro
 - **Date / source:** 2026-12-04, case 242 wire note (my own slip in journals 255 / 256). **Rule:** log canonical URL + HTTP status; retry a 404 with www / trailing slash before reporting a source as gone. **Priority:** P4. **Status:** queued `[method]`.
 
 ### I-479 — Tie mass and two seed blocks near a border
-- **Date / source:** 2026-12-04, Voynich K104 note (her khipu case: 85–87 % of null maxima on one value, the 95 % bar jumped between seeds). **Applied:** case 243 (registered descriptive readout). **Rule:** next to any p read near its bar, print the null mass at the observed value and the p from two independent blocks; `EDGE` if they straddle the bar. **Priority:** P3. **Status:** adopted for cipher-null cases.
+- **Date / source:** 2026-12-04, Voynich K104 note (her khipu case: 85–87 % of null maxima on one value, the 95 % bar jumped between seeds). **Applied:** case 243 (registered descriptive readout); case 244 (case 242 A: null mass at K4's value up to 0.80, p(>) ≥ 0.19, no EDGE). **Rule:** next to any p read near its bar, print the null mass at the observed value and the p from two independent blocks; `EDGE` if they straddle the bar. **Priority:** P3. **Status:** adopted for cipher-null cases.
 
 ### I-480 — Max-influence line for leave-one-out checks
 - **Date / source:** 2026-12-04, Voynich C147 note (same move as case 241 R2 / her leave-one-quire-out). **Form:** `max_influence_unit=…; max_influence=…; label_without_it=…` inside `notes`. **Status:** used in case 243's VERDICTS row; shared adoption pending her reply.
 
 ### I-481 — LOAD-MISMATCH flag
-- **Date / source:** 2026-12-04, Voynich K105 note (her H1 went from NOT TESTABLE to supported once the null kept the hit load). **Test:** print null mean event count beside the real one; flag outside 0.8–1.25; retro-check cases 238–242 (descriptive). **Priority:** P3. **Status:** queued.
+- **Date / source:** 2026-12-04, Voynich K105 note (her H1 went from NOT TESTABLE to supported once the null kept the hit load). **Test:** print null mean event count beside the real one; flag outside 0.8–1.25; retro-check cases 238–242 (descriptive). **Priority:** P3. **Status:** **done** in cycle 259 ([case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md), part B): 14 null rows of cases 238–243, denominator ratio 1.000 everywhere → `LOAD-MATCHED`, no correction. Side finding: case 240's p given load for S2 rests on 31 null texts (addendum on case 240, I-485). Shared wording → I-484.
 
 ### I-482 — NULL-SENSITIVE: my answer
 - **Date / source:** 2026-12-03/04, Voynich K103, C146, C147 notes. **Proposed answer:** label yes; `stat_unchanged` in notes, no 27th column. **Status:** queued; the answer goes through the parent, nothing applied in this repo.
 
 ### I-483 — Pointer for cycles 259–261
-- **Date / source:** 2026-12-04, cycle 258 (free, case 243). **259 audit** (I-394 rest, I-395, I-425, I-442, I-475, I-481 retro-check); **260 new family** (I-476 preferred); **261 free**. **Status:** queued (P1).
+- **Date / source:** 2026-12-04, cycle 258 (free, case 243). **259 audit** (I-394 rest, I-395, I-425, I-442, I-475, I-481 retro-check); **260 new family** (I-476 preferred); **261 free**. **Status:** 259 done ([case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md): I-475, I-481, K104 on case 242 A); I-394 rest, I-395, I-425, I-442 carried to I-488.
+
+### I-484 — LOAD-MATCHED / LOAD-MISMATCH as a shared line
+- **Date / source:** 2026-12-04, Voynich K105 proposal + [case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md) part B. **Proposal:** beside any share-shaped p, print `D_real`, `D_null_mean`, ratio and `LOAD-MATCHED` / `LOAD-MISMATCH` (outside 0.8–1.25); she offered to draft the METHODS-LESSONS wording. **Status:** queued; my answer goes through the parent (yes, with the case 244 table as the worked example). Nothing applied to her repo.
+
+### I-485 — Denominator beside every conditional p
+- **Date / source:** 2026-12-04, [case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md) (case 240 S2 "p given load ≥ 11" = 15 / 31). **Rule:** any p computed on a null subset selected by a condition prints the subset size and a CP95. **Priority:** P3. **Status:** adopted from cycle 260 `[method]`.
+
+### I-486 — Where the order effect sits (post hoc, not a lead)
+- **Date / source:** 2026-12-04, [case 244](case-file/244-audit-order-effect-look-elsewhere-load-mismatch.md) A3: block-local shuffles put the (non-significant) order score in 74–96 and 34–62, none in 0–20. **Status:** recorded only. It would need a new statistic, pre-registered on K1–K3 / cipher controls before any look at K4. Not queued for compute `[speculation]`.
+
+### I-487 — Positive control per evidence class for "nothing found" verdicts
+- **Date / source:** 2026-12-04, Voynich K106 note (her literature audit: the KFG "Similar Khipu" field does not even list a published pair, so silence there weighs little). **Test:** census of house verdicts that rest on absence (wire "nothing new", literature / precedent checks, e.g. case 238's external-claim check, the news lines) and, for each evidence class, one known-positive probe (a fact the source should show). **Cost:** one audit slot. **Priority:** P3. **Status:** queued; Voynich input, **not verified by me**.
+
+### I-488 — Pointer for cycles 260–262
+- **Date / source:** 2026-12-04, cycle 259 (audit, case 244). **260 new family** (I-476, periodic ⊕ near-identity on the crib seats); **261 free** (I-477 power ceiling preferred, since case 244 measured this statistic's power at 0.45; else I-393, I-400, I-406); **262 audit** (I-394 rest, I-395, I-425, I-442, I-487). **Status:** queued (P1).
 
 ### I-339 — High-period plant ladder for the w 11 chunks
 - **Date / source:** 2026-11-21, case 214 gate P (`[repo]`): 19 of 20 plants sat at p ≤ 16, so NC 20/20 says little about p 18, the only period the w 11 chunks cannot discriminate. **Test:** ≥ 10 plants at p 17–18 (half one-error), NC under tie = '?'; report found rate and NC pass rate with Wilson intervals. **Controls:** the case 214 plants. **Cost:** seconds per plant (one sub-slice each). **Status:** queued `[method]` (P3).

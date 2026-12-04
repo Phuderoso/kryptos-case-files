@@ -5,3 +5,5 @@ b70e9e866b70dd600d8063b88b2a49de680168745dc50df5f1ccef477de7bd4c  run259.sh
 29e179997dfcfe38130545df87cb38851ba52f9fa69ba8663d765d29e29aac82  ../cycle253/fp253.py
 b81e8e7bd91e55e060e7c0be69d445ce97017d42b115501e90f389deb65d2615  ../cycle232/k123_eng.txt
 70c628cf1420cc6f6bae03450c068e2be9a53fe6e737c1e647b9e5bb2e99ee1c  ../../data/support/quadgrams.json
+# post-registration (CI, not part of PREREG259): ../../ci/check_c259.py
+dde716ed79b6c0aae1b96bf1cf80ff441830c283ea2b8204cb264cfedc317944  ../../ci/check_c259.py
