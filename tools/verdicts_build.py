@@ -39,6 +39,7 @@ CORR_TARGET = [
     ("222", "Addendum (cycle 249", "222"),
     ("223", "Addendum (cycle 249", "223"),
     ("224", "Addendum (cycle 249", "224"),
+    ("238", "Addendum (cycle 255", "238"),
 ]
 HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
 
@@ -64,6 +65,7 @@ MANUAL = [
     ("237", "headline", None, dict(plants_hit="20", plants_total="20", nulls_hit="0", nulls_total="6", seeds="209836-209843"), "caso 237: 'Gate P (seed 209837): 20 / 20'; gate E 20 / 20; seis nulos 209838-209843, 0 hits; smoke 209836"),
     ("238", "headline", None, dict(plants_hit="10", plants_total="10", nulls_hit="98", nulls_total="100000", statistic="T1 (max -log10 binomial tail, F1)", value="6.2021", p_rank="0.00099", seeds="209844-209849"), "caso 238: gate P 10/10 positivos (0/10 negativos sinalizados); N1 100.000 embaralhados, 98 com T1 >= K4, p_fw 0.00099; N2 p_fw 0.0018; LOO <= 0.0037; N3 post hoc 209849"),
     ("239", "headline", None, dict(plants_hit="20", plants_total="20", nulls_hit="1118", nulls_total="5000", statistic="T (max -log10 binomial tail over Quagmire I-IV cells)", value="7.3309", p_rank="0.224", seeds="209850-209855"), "caso 239: gate P 20/20, gate E (um erro) 10/10; N1 5.000 embaralhados, 1.118 com T >= K4, p_fw 0.224; N2 p_fw 0.228; nenhuma celula com h >= 23 (max 8/14/17/19 em w 0-3); calibracao 14/200"),
+    ("240", "headline", None, dict(plants_hit="20", plants_total="20", nulls_total="120000", nulls_hit="2975", statistic="T1 of case 238 (max -log10 binomial tail over letter sets x w 0-3) vs cipher-generated null", value="6.2021", p_rank="0.0248", seeds="209856-209860"), "caso 240: gate RT 20/20 (209856); 6 estratos primarios x 20.000 (209857), 2.975 com T1 >= K4, p agregado 0.0248; por estrato 0.058/0.0029/0.029/0.032/0.0145/0.0119; rotulo congelado STRATUM-DEPENDENT (fora do vocabulario, label vazio); dado a carga p 0.32-0.65"),
     ("188", "headline", "LOW-POWER", dict(correction_of="kryptos-case-files:187:*"),
      "caso 188 (ciclo 201): retira STAT-DISFAVOURED de P 8, 13, 23 no caso 187 para LOW-POWER (model-sensitive); q_rev 0.090/0.081/0.096"),
     ("215", "V geo a bank p 19", None, dict(correction_of="kryptos-case-files:213:V / geo a"),

@@ -117,16 +117,20 @@ def pval(x, D):
 
 
 def cp95(k, n):
-    from math import comb
-    def cdf(kk, nn, pp): return sum(comb(nn, j) * pp ** j * (1 - pp) ** (nn - j) for j in range(kk + 1))
+    """Clopper-Pearson 95 % interval for k successes in n (log-space binomial cdf; cycle 255 fix, see case 240)."""
+    LG = np.array([math.lgamma(i + 1) for i in range(n + 1)])
+    def cdf(kk, pp):
+        j = np.arange(kk + 1)
+        lp = LG[n] - LG[j] - LG[n - j] + j * math.log(pp) + (n - j) * math.log1p(-pp)
+        m = lp.max(); return float(math.exp(m) * np.exp(lp - m).sum())
     def solve(f, lo=0.0, hi=1.0):
         for _ in range(60):
             m = (lo + hi) / 2
             if f(m): hi = m
             else: lo = m
         return (lo + hi) / 2
-    lo = 0.0 if k == 0 else solve(lambda q: 1 - cdf(k - 1, n, q) >= 0.025)
-    hi = 1.0 if k == n else solve(lambda q: cdf(k, n, q) <= 0.025)
+    lo = 0.0 if k == 0 else solve(lambda q: 1 - cdf(k - 1, q) >= 0.025)
+    hi = 1.0 if k == n else solve(lambda q: cdf(k, q) <= 0.025)
     return lo, hi
 
 

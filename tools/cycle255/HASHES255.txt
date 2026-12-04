@@ -2,3 +2,7 @@ b2a0ff47a41bbf35d582034dea679e55b9dee3ca5cd48d3d053d16906dc7ae2f  cn255.py
 891e12490147e6a89daedd72a400643d5f7a049d30d0cea8ff06275499acfd1b  run255.sh
 29e179997dfcfe38130545df87cb38851ba52f9fa69ba8663d765d29e29aac82  ../cycle253/fp253.py
 b81e8e7bd91e55e060e7c0be69d445ce97017d42b115501e90f389deb65d2615  ../cycle232/k123_eng.txt
+
+# after PREREG255 (declared in case 240): cp95() helper fixed (OverflowError in the first registered run, before any stratum result); registered run used:
+6b432e482add69c22c7ae60ef5ee7e9f01cb295932d59f06ad76dda30c6098d9  cn255.py
+ae36af28736d6cbdc3f3eae3b077b4cbc2dd81e0bd60f88577fc7fba4cd51e1a  posthoc255.py (post hoc, descriptive)

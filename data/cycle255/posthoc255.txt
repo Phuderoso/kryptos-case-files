@@ -1,0 +1,2 @@
+N1 fresh (209859, regenerated): K4 p 0.00260; share h_all(w2) >= 11: 0.0038 (n 19); p | load 0.3157894736842105; mean h_all w0..3 [1.035, 3.098, 4.757, 6.706]
+iid-uniform reference: P(Bin(24, 5/26) >= 11) = 0.00274

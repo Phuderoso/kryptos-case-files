@@ -78,6 +78,15 @@ cycles:
     cells: "banco SINTETICO de 86.731 alfabetos + themed144 real: K4, recontagem independente em Python, plantas P0 / E0, primeiras 20 replicas de N1 e N2 (ci/check_c254.py, sw254.c inalterado)"
     expected: "ci254.txt confere com data/cycle254/ci254_ref.txt via ci/cmp_float.py (I-441)"
     notes: "~8 s. Precisa de gcc e python3. Numeros registrados (T 7,330933, p_fw 0,224 / 0,228, 5.000 + 5.000 replicas, portoes): exigem o alpha.bin real (2b4ffb69..., fora do repo), so hash (data/cycle254/SHA256SUMS)."
+  255:
+    mode: recipe
+    recipe: ci/recipes/c255.sh
+    subset: reduced
+    case: 240
+    seeds: {plants_RT: 209856, strata: 209857, calibration: 209858, null_N1: 209859, smoke: 209860}
+    cells: "plantas RT 0-5, K4 T1 + forca bruta + carga, primeiras 2.000 replicas de S1-S9 e do portao M, sha do alpha.bin publicado (ci/check_c255.py, cn255.py e fp253.py inalterados)"
+    expected: "ci255.txt confere com data/cycle255/ci255_ref.txt via ci/cmp_float.py (I-441)"
+    notes: "~10 s. Precisa de numpy. 20.000 replicas por estrato, calibracao e N1 novo: so hash (data/cycle255/SHA256SUMS; null255.npz fora do repo)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
