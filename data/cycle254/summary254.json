@@ -1,0 +1,383 @@
+{
+ "k4": {
+  "T": 7.330932549,
+  "w": [
+   {
+    "maxh": 8,
+    "id": 11446,
+    "map": 4,
+    "k": 22,
+    "tail": 5.694101944
+   },
+   {
+    "maxh": 14,
+    "id": 19354,
+    "map": 8,
+    "k": 1,
+    "tail": 7.330932549
+   },
+   {
+    "maxh": 17,
+    "id": 40786,
+    "map": 2,
+    "k": 13,
+    "tail": 7.240740548
+   },
+   {
+    "maxh": 19,
+    "id": 2844,
+    "map": 2,
+    "k": 10,
+    "tail": 6.839339999
+   }
+  ],
+  "mapT": [
+   6.334367387,
+   7.240740548,
+   5.406565762,
+   6.334367387,
+   5.893790399,
+   6.839339999,
+   5.694101944,
+   7.330932549
+  ]
+ },
+ "n": {
+  "N1": 5000,
+  "N2": 5000,
+  "cal": 200
+ },
+ "p_fw": {
+  "N1": 0.22375524895020996,
+  "N2": 0.22775444911017798
+ },
+ "null_max": {
+  "N1": 10.754617092,
+  "N2": 10.735802967
+ },
+ "null_mean": {
+  "N1": 6.7772103217878,
+  "N2": 6.7721670963245995
+ },
+ "null_q95": {
+  "N1": 8.073155409,
+  "N2": 8.073155409
+ },
+ "per_w_p": [
+  {
+   "w": 0,
+   "K4_maxh": 8,
+   "p_N1": 0.9568086382723455,
+   "p_N2": 0.9436112777444511
+  },
+  {
+   "w": 1,
+   "K4_maxh": 14,
+   "p_N1": 0.17436512697460507,
+   "p_N2": 0.17976404719056188
+  },
+  {
+   "w": 2,
+   "K4_maxh": 17,
+   "p_N1": 0.1765646870625875,
+   "p_N2": 0.19876024795040992
+  },
+  {
+   "w": 3,
+   "K4_maxh": 19,
+   "p_N1": 0.3209358128374325,
+   "p_N2": 0.3359328134373125
+  }
+ ],
+ "cal_p_le_05": 14,
+ "G1": {
+  "argmax_mismatch": 0,
+  "sampled_cells_above_C_max": 0
+ },
+ "gateP": {
+  "pass_": 20,
+  "of": 20,
+  "rows": [
+   {
+    "name": "P0",
+    "map": 1,
+    "wp": 0,
+    "planted_h": 24,
+    "planted_T": 33.9594,
+    "found_T": 33.959360351,
+    "ok": true
+   },
+   {
+    "name": "P1",
+    "map": 2,
+    "wp": 1,
+    "planted_h": 24,
+    "planted_T": 22.5085,
+    "found_T": 22.508450238,
+    "ok": true
+   },
+   {
+    "name": "P2",
+    "map": 3,
+    "wp": 2,
+    "planted_h": 24,
+    "planted_T": 17.1841,
+    "found_T": 17.184080247,
+    "ok": true
+   },
+   {
+    "name": "P3",
+    "map": 4,
+    "wp": 3,
+    "planted_h": 24,
+    "planted_T": 13.677,
+    "found_T": 13.677007391,
+    "ok": true
+   },
+   {
+    "name": "P4",
+    "map": 5,
+    "wp": 0,
+    "planted_h": 24,
+    "planted_T": 33.9594,
+    "found_T": 33.959360351,
+    "ok": true
+   },
+   {
+    "name": "P5",
+    "map": 6,
+    "wp": 1,
+    "planted_h": 24,
+    "planted_T": 22.5085,
+    "found_T": 22.508450238,
+    "ok": true
+   },
+   {
+    "name": "P6",
+    "map": 7,
+    "wp": 2,
+    "planted_h": 24,
+    "planted_T": 17.1841,
+    "found_T": 17.184080247,
+    "ok": true
+   },
+   {
+    "name": "P7",
+    "map": 8,
+    "wp": 3,
+    "planted_h": 24,
+    "planted_T": 13.677,
+    "found_T": 13.677007391,
+    "ok": true
+   },
+   {
+    "name": "P8",
+    "map": 1,
+    "wp": 0,
+    "planted_h": 24,
+    "planted_T": 33.9594,
+    "found_T": 33.959360351,
+    "ok": true
+   },
+   {
+    "name": "P9",
+    "map": 2,
+    "wp": 1,
+    "planted_h": 24,
+    "planted_T": 22.5085,
+    "found_T": 22.508450238,
+    "ok": true
+   },
+   {
+    "name": "P10",
+    "map": 3,
+    "wp": 2,
+    "planted_h": 24,
+    "planted_T": 17.1841,
+    "found_T": 17.184080247,
+    "ok": true
+   },
+   {
+    "name": "P11",
+    "map": 4,
+    "wp": 3,
+    "planted_h": 24,
+    "planted_T": 13.677,
+    "found_T": 13.677007391,
+    "ok": true
+   },
+   {
+    "name": "P12",
+    "map": 5,
+    "wp": 0,
+    "planted_h": 24,
+    "planted_T": 33.9594,
+    "found_T": 33.959360351,
+    "ok": true
+   },
+   {
+    "name": "P13",
+    "map": 6,
+    "wp": 1,
+    "planted_h": 24,
+    "planted_T": 22.5085,
+    "found_T": 22.508450238,
+    "ok": true
+   },
+   {
+    "name": "P14",
+    "map": 7,
+    "wp": 2,
+    "planted_h": 24,
+    "planted_T": 17.1841,
+    "found_T": 17.184080247,
+    "ok": true
+   },
+   {
+    "name": "P15",
+    "map": 8,
+    "wp": 3,
+    "planted_h": 24,
+    "planted_T": 13.677,
+    "found_T": 13.677007391,
+    "ok": true
+   },
+   {
+    "name": "P16",
+    "map": 1,
+    "wp": 0,
+    "planted_h": 24,
+    "planted_T": 33.9594,
+    "found_T": 33.959360351,
+    "ok": true
+   },
+   {
+    "name": "P17",
+    "map": 2,
+    "wp": 1,
+    "planted_h": 24,
+    "planted_T": 22.5085,
+    "found_T": 22.508450238,
+    "ok": true
+   },
+   {
+    "name": "P18",
+    "map": 3,
+    "wp": 2,
+    "planted_h": 24,
+    "planted_T": 17.1841,
+    "found_T": 17.184080247,
+    "ok": true
+   },
+   {
+    "name": "P19",
+    "map": 4,
+    "wp": 3,
+    "planted_h": 24,
+    "planted_T": 13.677,
+    "found_T": 13.677007391,
+    "ok": true
+   }
+  ]
+ },
+ "gateE": {
+  "pass_": 10,
+  "of": 10,
+  "rows": [
+   {
+    "name": "E0",
+    "map": 1,
+    "wp": 0,
+    "planted_h": 23,
+    "planted_T": 31.1805,
+    "found_T": 31.180485879,
+    "ok": true
+   },
+   {
+    "name": "E1",
+    "map": 4,
+    "wp": 1,
+    "planted_h": 23,
+    "planted_T": 20.2413,
+    "found_T": 20.24127851,
+    "ok": true
+   },
+   {
+    "name": "E2",
+    "map": 7,
+    "wp": 0,
+    "planted_h": 23,
+    "planted_T": 31.1805,
+    "found_T": 31.180485879,
+    "ok": true
+   },
+   {
+    "name": "E3",
+    "map": 2,
+    "wp": 1,
+    "planted_h": 23,
+    "planted_T": 20.2413,
+    "found_T": 20.24127851,
+    "ok": true
+   },
+   {
+    "name": "E4",
+    "map": 5,
+    "wp": 0,
+    "planted_h": 23,
+    "planted_T": 31.1805,
+    "found_T": 31.180485879,
+    "ok": true
+   },
+   {
+    "name": "E5",
+    "map": 8,
+    "wp": 1,
+    "planted_h": 23,
+    "planted_T": 20.2413,
+    "found_T": 20.24127851,
+    "ok": true
+   },
+   {
+    "name": "E6",
+    "map": 3,
+    "wp": 0,
+    "planted_h": 23,
+    "planted_T": 31.1805,
+    "found_T": 31.180485879,
+    "ok": true
+   },
+   {
+    "name": "E7",
+    "map": 6,
+    "wp": 1,
+    "planted_h": 23,
+    "planted_T": 20.2413,
+    "found_T": 20.24127851,
+    "ok": true
+   },
+   {
+    "name": "E8",
+    "map": 1,
+    "wp": 0,
+    "planted_h": 23,
+    "planted_T": 31.1805,
+    "found_T": 31.180485879,
+    "ok": true
+   },
+   {
+    "name": "E9",
+    "map": 4,
+    "wp": 1,
+    "planted_h": 23,
+    "planted_T": 20.2413,
+    "found_T": 20.24127851,
+    "ok": true
+   }
+  ]
+ },
+ "gates_ok": true,
+ "excl_strict": true,
+ "stat_label": "NO-SIGNAL",
+ "label": "EXACT-EXCL (strict, <=1 error) + NO-SIGNAL"
+}
