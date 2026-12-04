@@ -1,0 +1,89 @@
+# scope: cycle 256 registered run (PREREG256, I-469)
+# text: K4 (97 letters) vs cipher-generated nulls
+# input_sha256: eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab
+# tool_sha256: a0be5a9762a9900c339163919e3a960cf94501ff823e37c67b3b5cf8cf9568c5
+# cn255_sha256: 6b432e482add69c22c7ae60ef5ee7e9f01cb295932d59f06ad76dda30c6098d9
+# fp253_sha256: 29e179997dfcfe38130545df87cb38851ba52f9fa69ba8663d765d29e29aac82
+plant  0 W0 S1 period 8: round trip 97/97, seat path =, T1 0.607222 brute 0.607222 -> PASS
+plant  1 W0 S2 period 6: round trip 97/97, seat path =, T1 0.836379 brute 0.836379 -> PASS
+plant  2 W0 S3 period 5: round trip 97/97, seat path =, T1 2.199167 brute 2.199167 -> PASS
+plant  3 W0 S4 period 9: round trip 97/97, seat path =, T1 2.659253 brute 2.659253 -> PASS
+plant  4 W0 S5 period 7: round trip 97/97, seat path =, T1 3.918688 brute 3.918688 -> PASS
+plant  5 W0 S6 period 8: round trip 97/97, seat path =, T1 0.487127 brute 0.487127 -> PASS
+plant  6 W1 S1 period 1: round trip 97/97, seat path =, T1 0.000000 brute 0.000000 -> PASS
+plant  7 W1 S2 period 1: round trip 97/97, seat path =, T1 5.128878 brute 5.128878 -> PASS
+plant  8 W1 S3 period 2: round trip 97/97, seat path =, T1 3.896462 brute 3.896462 -> PASS
+plant  9 W1 S4 period 4: round trip 97/97, seat path =, T1 6.473160 brute 6.473160 -> PASS
+plant 10 W1 S5 period 3: round trip 97/97, seat path =, T1 4.974496 brute 4.974496 -> PASS
+plant 11 W1 S6 period 4: round trip 97/97, seat path =, T1 0.101495 brute 0.101495 -> PASS
+plant 12 W2 S1 period 13: round trip 97/97, seat path =, T1 3.270318 brute 3.270318 -> PASS
+plant 13 W2 S2 period 13: round trip 97/97, seat path =, T1 2.058018 brute 2.058018 -> PASS
+plant 14 W2 S3 period 13: round trip 97/97, seat path =, T1 1.312735 brute 1.312735 -> PASS
+plant 15 W2 S4 period 15: round trip 97/97, seat path =, T1 1.863677 brute 1.863677 -> PASS
+plant 16 W2 S5 period 15: round trip 97/97, seat path =, T1 2.849377 brute 2.849377 -> PASS
+plant 17 W2 S6 period 15: round trip 97/97, seat path =, T1 0.903687 brute 0.903687 -> PASS
+plant 18 W3 S1 period 22: round trip 97/97, seat path =, T1 0.431946 brute 0.431946 -> PASS
+plant 19 W3 S2 period 19: round trip 97/97, seat path =, T1 2.605355 brute 2.605355 -> PASS
+plant 20 W3 S3 period 25: round trip 97/97, seat path =, T1 1.425149 brute 1.425149 -> PASS
+plant 21 W3 S4 period 19: round trip 97/97, seat path =, T1 2.284550 brute 2.284550 -> PASS
+plant 22 W3 S5 period 26: round trip 97/97, seat path =, T1 1.933226 brute 1.933226 -> PASS
+plant 23 W3 S6 period 21: round trip 97/97, seat path =, T1 2.199167 brute 2.199167 -> PASS
+gate RT: 24/24 (PASS iff 24/24)
+K4 T1 6.202095 brute 6.202095 G1 PASS; load [2, 5, 11, 12]
+R3 S1 VIG-AZ   N 20000: K4 p 0.06070 (k 1213); calib 0.041 (PASS)  [9.3 s]
+R3 S2 BEAU-AZ  N 20000: K4 p 0.00250 (k 49); calib 0.049 (PASS)  [8.5 s]
+R3 S3 Q3-KA    N 20000: K4 p 0.03050 (k 609); calib 0.053 (PASS)  [9.8 s]
+R3 S4 Q3-KW    N 20000: K4 p 0.03355 (k 670); calib 0.059 (PASS)  [9.4 s]
+R3 S5 Q1-KW    N 20000: K4 p 0.01300 (k 259); calib 0.041 (PASS)  [11.2 s]
+R3 S6 Q2-KW    N 20000: K4 p 0.01285 (k 256); calib 0.048 (PASS)  [9.0 s]
+R3 pooled p 0.02547, max 0.06070, strata p>=0.05 ['S1'] -> label STRATUM-DEPENDENT -> REPLICATED
+R1 W1 (1, 4) S1 VIG-AZ   N 10000: K4 p 0.20128 (k 2012); share load>=11 0.1911, p|load 0.7100994243851386; calib 0.052 (PASS)  [5.1 s]
+R1 W1 (1, 4) S2 BEAU-AZ  N 10000: K4 p 0.06559 (k 655); share load>=11 0.0017, p|load 0.4117647058823529; calib 0.052 (PASS)  [4.9 s]
+R1 W1 (1, 4) S3 Q3-KA    N 10000: K4 p 0.13559 (k 1355); share load>=11 0.1106, p|load 0.9367088607594937; calib 0.032 (PASS)  [4.2 s]
+R1 W1 (1, 4) S4 Q3-KW    N 10000: K4 p 0.14239 (k 1423); share load>=11 0.1095, p|load 0.8228310502283105; calib 0.042 (PASS)  [4.6 s]
+R1 W1 (1, 4) S5 Q1-KW    N 10000: K4 p 0.13139 (k 1313); share load>=11 0.0956, p|load 0.8274058577405857; calib 0.060 (PASS)  [4.7 s]
+R1 W1 (1, 4) S6 Q2-KW    N 10000: K4 p 0.12459 (k 1245); share load>=11 0.0910, p|load 0.8252747252747252; calib 0.044 (PASS)  [4.5 s]
+R1 W1 pooled p 0.13340, max 0.20128, strata p>=0.05 ['S1', 'S2', 'S3', 'S4', 'S5', 'S6'] -> label CIPHER-NULL-EXPLAINS
+R1 W2 (11, 16) S1 VIG-AZ   N 10000: K4 p 0.01180 (k 117); share load>=11 0.0235, p|load 0.2680851063829787; calib 0.040 (PASS)  [4.6 s]
+R1 W2 (11, 16) S2 BEAU-AZ  N 10000: K4 p 0.00060 (k 5); share load>=11 0.0012, p|load 0.16666666666666666; calib 0.054 (PASS)  [4.4 s]
+R1 W2 (11, 16) S3 Q3-KA    N 10000: K4 p 0.00660 (k 65); share load>=11 0.0094, p|load 0.19148936170212766; calib 0.050 (PASS)  [4.3 s]
+R1 W2 (11, 16) S4 Q3-KW    N 10000: K4 p 0.00740 (k 73); share load>=11 0.0111, p|load 0.27927927927927926; calib 0.044 (PASS)  [4.4 s]
+R1 W2 (11, 16) S5 Q1-KW    N 10000: K4 p 0.00340 (k 33); share load>=11 0.0083, p|load 0.1927710843373494; calib 0.034 (PASS)  [4.6 s]
+R1 W2 (11, 16) S6 Q2-KW    N 10000: K4 p 0.00220 (k 21); share load>=11 0.0076, p|load 0.19736842105263158; calib 0.042 (PASS)  [4.5 s]
+R1 W2 pooled p 0.00525, max 0.01180, strata p>=0.05 [] -> label SURVIVES-CIPHER-NULL
+R1 W3 (17, 26) S1 VIG-AZ   N 10000: K4 p 0.00570 (k 56); share load>=11 0.0129, p|load 0.2248062015503876; calib 0.052 (PASS)  [4.6 s]
+R1 W3 (17, 26) S2 BEAU-AZ  N 10000: K4 p 0.00070 (k 6); share load>=11 0.0025, p|load 0.16; calib 0.064 (PASS)  [4.4 s]
+R1 W3 (17, 26) S3 Q3-KA    N 10000: K4 p 0.00410 (k 40); share load>=11 0.0051, p|load 0.27450980392156865; calib 0.048 (PASS)  [4.4 s]
+R1 W3 (17, 26) S4 Q3-KW    N 10000: K4 p 0.00450 (k 44); share load>=11 0.0071, p|load 0.2535211267605634; calib 0.034 (PASS)  [4.6 s]
+R1 W3 (17, 26) S5 Q1-KW    N 10000: K4 p 0.00240 (k 23); share load>=11 0.0062, p|load 0.16129032258064516; calib 0.060 (PASS)  [4.6 s]
+R1 W3 (17, 26) S6 Q2-KW    N 10000: K4 p 0.00110 (k 10); share load>=11 0.0054, p|load 0.1111111111111111; calib 0.042 (PASS)  [4.7 s]
+R1 W3 pooled p 0.00300, max 0.00570, strata p>=0.05 [] -> label SURVIVES-CIPHER-NULL
+R1 summary (frozen): PERIOD-DEPENDENT ['CIPHER-NULL-EXPLAINS', 'SURVIVES-CIPHER-NULL', 'SURVIVES-CIPHER-NULL']
+R2 drop seat 21 (E/F): T1 5.728027 brute =, load 10/23; p S1..S6 0.0575 0.0035 0.0330 0.0400 0.0190 0.0195; pooled 0.02833 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [6.1 s]
+R2 drop seat 22 (A/L): T1 6.202095 brute =, load 11/23; p S1..S6 0.0490 0.0010 0.0260 0.0300 0.0095 0.0160; pooled 0.02150 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [5.5 s]
+R2 drop seat 23 (S/R): T1 5.526565 brute =, load 10/23; p S1..S6 0.0680 0.0070 0.0390 0.0440 0.0240 0.0280; pooled 0.03458 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [5.3 s]
+R2 drop seat 24 (T/V): T1 5.526565 brute =, load 10/23; p S1..S6 0.0690 0.0070 0.0355 0.0455 0.0245 0.0270; pooled 0.03433 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [5.2 s]
+R2 drop seat 25 (N/Q): T1 6.202095 brute =, load 11/23; p S1..S6 0.0525 0.0025 0.0275 0.0315 0.0130 0.0160; pooled 0.02341 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [5.7 s]
+R2 drop seat 26 (O/Q): T1 6.202095 brute =, load 10/23; p S1..S6 0.0470 0.0015 0.0270 0.0340 0.0095 0.0135; pooled 0.02166 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [4.1 s]
+R2 drop seat 27 (R/P): T1 5.526565 brute =, load 10/23; p S1..S6 0.0740 0.0095 0.0385 0.0475 0.0250 0.0340; pooled 0.03766 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [4.4 s]
+R2 drop seat 28 (T/R): T1 5.526565 brute =, load 10/23; p S1..S6 0.0640 0.0085 0.0315 0.0410 0.0245 0.0275; pooled 0.03241 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.8 s]
+R2 drop seat 29 (H/N): T1 6.202095 brute =, load 11/23; p S1..S6 0.0405 0.0020 0.0275 0.0305 0.0105 0.0135; pooled 0.02033 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [0.9 s]
+R2 drop seat 30 (E/G): T1 5.728027 brute =, load 10/23; p S1..S6 0.0645 0.0025 0.0320 0.0415 0.0175 0.0220; pooled 0.02958 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.8 s]
+R2 drop seat 31 (A/K): T1 6.202095 brute =, load 11/23; p S1..S6 0.0455 0.0010 0.0275 0.0315 0.0100 0.0165; pooled 0.02158 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.5 s]
+R2 drop seat 32 (S/S): T1 5.526565 brute =, load 10/23; p S1..S6 0.0685 0.0060 0.0365 0.0405 0.0215 0.0290; pooled 0.03325 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.4 s]
+R2 drop seat 33 (T/S): T1 5.526565 brute =, load 10/23; p S1..S6 0.0565 0.0065 0.0290 0.0380 0.0240 0.0250; pooled 0.02941 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.7 s]
+R2 drop seat 63 (B/N): T1 6.202095 brute =, load 11/23; p S1..S6 0.0375 0.0015 0.0195 0.0210 0.0100 0.0125; pooled 0.01658 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [0.9 s]
+R2 drop seat 64 (E/Y): T1 7.160033 brute =, load 11/23; p S1..S6 0.0210 0.0015 0.0100 0.0125 0.0055 0.0060; pooled 0.00900 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.9 s]
+R2 drop seat 65 (R/P): T1 5.526565 brute =, load 10/23; p S1..S6 0.0755 0.0085 0.0395 0.0465 0.0245 0.0305; pooled 0.03708 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.5 s]
+R2 drop seat 66 (L/V): T1 6.202095 brute =, load 11/23; p S1..S6 0.0485 0.0040 0.0305 0.0330 0.0135 0.0175; pooled 0.02408 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.6 s]
+R2 drop seat 67 (I/T): T1 6.202095 brute =, load 11/23; p S1..S6 0.0415 0.0025 0.0245 0.0300 0.0095 0.0135; pooled 0.01983 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [0.8 s]
+R2 drop seat 68 (N/T): T1 6.202095 brute =, load 11/23; p S1..S6 0.0455 0.0030 0.0235 0.0295 0.0140 0.0160; pooled 0.02150 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.3 s]
+R2 drop seat 69 (C/M): T1 6.202095 brute =, load 11/23; p S1..S6 0.0490 0.0035 0.0305 0.0320 0.0115 0.0170; pooled 0.02350 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.5 s]
+R2 drop seat 70 (L/Z): T1 6.202095 brute =, load 11/23; p S1..S6 0.0540 0.0025 0.0290 0.0315 0.0135 0.0160; pooled 0.02400 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [3.4 s]
+R2 drop seat 71 (O/F): T1 6.881077 brute =, load 11/23; p S1..S6 0.0250 0.0005 0.0120 0.0155 0.0040 0.0070; pooled 0.01025 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.4 s]
+R2 drop seat 72 (C/P): T1 6.202095 brute =, load 11/23; p S1..S6 0.0490 0.0030 0.0275 0.0310 0.0125 0.0145; pooled 0.02250 -> SURVIVES-CIPHER-NULL; P+ pooled 0.00008  [3.6 s]
+R2 drop seat 73 (K/K): T1 5.526565 brute =, load 10/23; p S1..S6 0.0540 0.0065 0.0275 0.0340 0.0185 0.0240; pooled 0.02700 -> STRATUM-DEPENDENT; P+ pooled 0.00008  [1.2 s]
+gate G1 per drop: PASS; gate P+ (pooled <= 0.01 in all 24 drops): PASS; gate NEG (120 draws x 24 drops, share pooled p <= 0.05 = 0.0809 <= 0.08): FAIL
+R2 pooled p range 0.00900-0.03766; seats with pooled p >= 0.05: []; drops whose per-drop label differs from STRATUM-DEPENDENT (descriptive, N 2000/stratum): 12/24
+R2 summary (frozen): INSUFFICIENT-DISCRIMINATION
+wall 228.3 s

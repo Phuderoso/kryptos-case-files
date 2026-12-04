@@ -66,3 +66,7 @@ K4: T1 **6.2021** (w 2, set E K R S T, n 11, h 10; brute force identical); load 
 Registered run 87 s wall (00:33:29–00:34:56 MST, 333 s user; the crashed first run took 17 s); post hoc ≈ 2 s + 30 s for the case 238 stream regeneration; smoke ≈ 1 s. CI recipe `ci/recipes/c255.sh` (reduced, ~10 s: plants RT 0–5, K4, first 2,000 replicates of S1–S9 and M, alpha.bin sha).
 
 Seeds 209856 (plants RT), 209857 (strata, spawn 10), 209858 (calibration, spawn 6), 209859 (fresh N1), 209860 (smoke). **Next free seed 209861.**
+
+## Addendum (cycle 256, case 241): the label replicates; its reading needs a period scope
+Audited in [case 241](241-audit-robustness-case-240-label.md) (PREREG256). A fresh-seed rerun gives the same label (pooled 0.0255, S1 0.061: REPLICATED). The period window matters: at periods 1–4 every stratum explains K4 (pooled 0.133), at 11–16 and 17–26 none does (pooled 0.005 / 0.003, `SURVIVES-CIPHER-NULL` in both). So "short-key classical ciphers explain it" should read "ciphers with a key of period ≤ 10 (strongest ≤ 4)". Leaving one seat out never pushes the pooled p to 0.05 (0.009–0.038), but S1 crosses 0.05 in half the drops, so `STRATUM-DEPENDENT` vs `SURVIVES-CIPHER-NULL` is a border call (the leave-one-out part is formally INSUFFICIENT-DISCRIMINATION: a mis-sized negative-control gate, declared there). The load reading stands in every window. No label change here.
+

@@ -1,0 +1,2 @@
+NEG post hoc: share of pairs 0.0809; draws with >= 1 drop p <= 0.05: 14/120; draws with >= 12 drops: 11/120; draws with all 24: 6/120; histogram of counts [106, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0, 6]
+binomial(120, 0.05) P(X >= 10) = 0.0786
