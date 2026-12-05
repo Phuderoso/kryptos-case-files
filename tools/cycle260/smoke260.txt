@@ -1,0 +1,17 @@
+pn260 smoke (seed 209894; K4 never scored)  tool sha 4cfb51c49b5a1250a0ff12d27ae4cbf894b0fe62984e2c4d5e4729d2fc2b14cf
+smoke scalar = C: 768/768
+smoke one full scan (random text): 12.5s; max loads w2 p1..8 AZ-V-PT [15, 18, 17, 19, 19, 21, 21, 21]
+plant  0 exact KA B carved p 5 w2 e3 frame 0: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant  1 exact KA V carved p11 w1 e3 frame 199007: RT OK, load 22 (scalar 22, need >= 21), bank max 22 -> PASS
+plant  2 exact KA B carved p11 w2 e3 frame 119051: RT OK, load 21 (scalar 21, need >= 21), bank max 23 -> PASS
+plant  3 exact KA V PT     p 3 w1 e3 frame 76072: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant  4 exact KA B PT     p 3 w3 e0 frame 231710: RT OK, load 24 (scalar 24, need >= 24), bank max 24 -> PASS
+plant  5 exact KA B carved p 2 w1 e2 frame 66689: RT OK, load 22 (scalar 22, need >= 22), bank max 22 -> PASS
+plant  6 1err  KA V PT     p 3 w1 e0 frame 0: RT OK, load 23 (scalar 23, need >= 23), bank max 23 -> PASS
+plant  7 1err  KA B carved p11 w2 e3 frame 206755: RT OK, load 22 (scalar 22, need >= 20), bank max 23 -> PASS
+plant  8 1err  AZ V carved p 4 w2 e1 frame 91863: RT OK, load 22 (scalar 22, need >= 22), bank max 22 -> PASS
+plant  9 1err  KA B PT     p 5 w1 e2 frame 292084: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant 10 1err  KA B PT     p 6 w1 e3 frame 250872: RT OK, load 20 (scalar 20, need >= 20), bank max 21 -> PASS
+plant 11 1err  AZ V PT     p 4 w2 e3 frame 13486: RT OK, load 20 (scalar 20, need >= 20), bank max 20 -> PASS
+smoke plants 12/12 (bank max over 20,000 random frames + planted frame)
+smoke wall 18s
