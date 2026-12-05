@@ -1,0 +1,22 @@
+cycle 262 au262.py smoke; sha au262 0e0b6a955dea0bd3 ex262.c d3e477d00ecdd1b3 fp253 29e179997dfcfe38 cn255 6b432e482add69c2; OMP 3
+stand-in T1 3.418834950; load w0..3 [4, 6, 8, 8]
+fixed keyword alphabets (209902): ['WAMGSBEQCDFHIJKLNOPRTUVXYZ', 'UIRDKSYFABCEGHJLMNOPQTVWXZ', 'UIOEHLPYDABCFGJKMNQRSTVWXZ']
+gate G-DP (DP == enumeration, 6 form/alphabet pairs x p 2,3): PASS
+gate G-T1 (C T1 == fp253 T1 and C load == cn255 load on 300 draws per stratum S1-S6): max |dT| 4.98e-10 -> PASS
+gate R (null255.npz sha 378f50754a83dd9a): PASS
+A1 S1 VIG-AZ p 5: exact P(T1>=TK) 0.359785 (states 3125, 0.0 s); case 240 MC 1094/3249 = 0.3367 CP99 0.3155-0.3585 -> DISAGREE; exact P(load>=11) 0.09116, P(T1>=TK | load>=11) 1.0000
+A1 S1 VIG-AZ p 6: exact P(T1>=TK) 0.312892 (states 15625, 0.0 s); case 240 MC 1059/3368 = 0.3144 CP99 0.2939-0.3354 -> AGREE; exact P(load>=11) 0.08966, P(T1>=TK | load>=11) 1.0000
+A1 S1 VIG-AZ p 7: exact P(T1>=TK) 0.291595 (states 78125, 0.1 s); case 240 MC 919/3288 = 0.2795 CP99 0.2595-0.3001 -> AGREE; exact P(load>=11) 0.07755, P(T1>=TK | load>=11) 0.9889
+A1 S1 VIG-AZ p 8: exact P(T1>=TK) 0.264818 (states 390625, 0.5 s); case 240 MC 925/3424 = 0.2702 CP99 0.2508-0.2902 -> AGREE; exact P(load>=11) 0.06195, P(T1>=TK | load>=11) 0.9847
+A1 S1 VIG-AZ p 9: exact P(T1>=TK) 0.373225 (states 1953125, 2.3 s); case 240 MC 1281/3326 = 0.3851 CP99 0.3634-0.4072 -> AGREE; exact P(load>=11) 0.05184, P(T1>=TK | load>=11) 1.0000
+A1 S1 VIG-AZ p 10: exact P(T1>=TK) 0.218462 (states 9765625, 12.0 s); case 240 MC 711/3345 = 0.2126 CP99 0.1946-0.2313 -> AGREE; exact P(load>=11) 0.04468, P(T1>=TK | load>=11) 0.9941
+A1 S1 full stratum (p 5..10 equal weight): exact 0.303463 vs case 240 MC 5989/20000 = 0.29945 CP99 0.29113-0.30786 -> AGREE; exact P(load>=11) 0.06947 (MC 0.06950); exact P(T1>=TK | load>=11) 0.9950 (MC 1384/1390)
+A2 S2 BEAU-AZ p 5: exact 0.158999 (4.0 s, all 11881376 keys); case 240 MC 538/3332 = 0.1615 CP99 0.1454-0.1785 -> AGREE; exact P(load>=11) 0.00114, P(T1>=TK | load>=11) 1.0000 (MC 3/3)
+A2 S3 Q3-KA p 5: exact 0.275189 (4.0 s, all 11881376 keys); case 240 MC 869/3240 = 0.2682 CP99 0.2484-0.2887 -> AGREE; exact P(load>=11) 0.03800, P(T1>=TK | load>=11) 1.0000 (MC 127/127)
+follow-up S1_p5: fresh MC 709/2000 = 0.35450 CP99 0.32707-0.38263 vs exact 0.359785 -> MC-FLUCTUATION
+A1 per-period cells: 5 AGREE / 1 DISAGREE of 6 (CP99 per cell: about 1 % of cells disagree by chance)
+A summary: 12 AGREE / 0 DISAGREE of 12 cells
+B1 F0 (KRYPTOS, w 2, n 10): binomial tail of h 9 = 2.975e-06 (case 238's 'exact' cell); post-filter hypergeometric (24 seats, load 8) = 0.00000; nominal alpha 0.05 test rejects at h >= 5: exact size under the load-preserving null 0.1530 -> G-SIZE FAIL
+B2 post-filter null (2000 permutations of K4's 24 seat offsets, 209904): K4 T1 p 1.0000; null median 3.869 q95 4.974; G-SIZE of case 238's family decision (T1 >= 3.92, its N1 q95) 0.4710 CP95 0.4489-0.4932 -> FAIL; share with best binomial cell <= 0.05: 1.0000
+B controls: positives (load 8 concentrated on a letter set with n_S 8) 5/5 at p <= 0.05 -> PASS; negatives (fresh permutations of K4's offsets) 0/5 flagged -> PASS
+wall 62.2 s
