@@ -1,0 +1,21 @@
+pc261.py smoke tool 9aa821ca3669a82d pc261.c b9b5842523702b82 seeds {'N0': 209896, 'N1': 209897, 'M': 209898, 'E': 209899, 'PC': 209900, 'smoke': 209901} sizes {'N0': 200, 'N1': 0, 'M': 40, 'E': 40, 'PC': 10}
+G1 forward vs brute force (4 free seats, 26^4 paths): brute -462.933279303912 C -462.933279303912 -> PASS
+G2 S4 at q = 0 is text-independent: [-53.171531434, -53.171531434, -53.171531434, -53.171531434] (ln P(cribs) under the chain) -> PASS
+G3 FFBS samples keep the 24 crib letters: PASS; sample 1: OMYBEANROPPEASEITWASCEASTNORTHEASTARBARKEDWITHWHOMENTHENIESFROMBERLINCLOCKHAMWOULDHEWONDINTHEHEAD
+M plaintexts: 40 FFBS draws; E plaintexts: 40 K1-K3 windows; 1.8s
+G5 positive control AZ: 9/10 q=1 plants above N0 95th pct (-54.01); plant S4 min -54.61, N0 max -50.96
+G5 positive control KA: 10/10 q=1 plants above N0 95th pct (-57.54); plant S4 min -52.30, N0 max -49.60
+GATES ALL PASS
+[AZ q 0.2] S4: thr -52.358  ceiling power_M 0.175 [0.087, 0.320]  power_E 0.150 [0.071, 0.291] | S3: power_M 0.125 power_E 0.075 | mean S4 N0 -53.386 M -52.989 E -53.059 | D<= 5.23 nats, any-test power <= 1.000 | 0.5s
+[AZ q 0.33] S4: thr -52.027  ceiling power_M 0.425 [0.285, 0.578]  power_E 0.200 [0.105, 0.348] | S3: power_M 0.325 power_E 0.275 | mean S4 N0 -53.770 M -52.300 E -52.975 | D<= 13.31 nats, any-test power <= 1.000 | 0.5s
+[AZ q 0.5] S4: thr -51.865  ceiling power_M 0.575 [0.422, 0.715]  power_E 0.275 [0.161, 0.428] | S3: power_M 0.450 power_E 0.350 | mean S4 N0 -54.662 M -51.648 E -52.813 | D<= 28.80 nats, any-test power <= 1.000 | 0.6s
+[AZ q 0.7] S4: thr -52.127  ceiling power_M 0.800 [0.652, 0.895]  power_E 0.625 [0.470, 0.758] | S3: power_M 0.850 power_E 0.725 | mean S4 N0 -56.666 M -48.715 E -51.109 | D<= 54.55 nats, any-test power <= 1.000 | 0.6s
+[AZ q 0.9] S4: thr -54.005  ceiling power_M 1.000 [0.912, 1.000]  power_E 0.875 [0.739, 0.945] | S3: power_M 1.000 power_E 0.850 | mean S4 N0 -61.377 M -42.974 E -49.694 | D<= 91.40 nats, any-test power <= 1.000 | 0.5s
+[KA q 0.2] S4: thr -52.055  ceiling power_M 0.225 [0.123, 0.375]  power_E 0.175 [0.087, 0.320] | S3: power_M 0.175 power_E 0.200 | mean S4 N0 -53.435 M -52.822 E -52.826 | D<= 5.23 nats, any-test power <= 1.000 | 0.5s
+[KA q 0.33] S4: thr -51.612  ceiling power_M 0.325 [0.201, 0.480]  power_E 0.150 [0.071, 0.291] | S3: power_M 0.225 power_E 0.250 | mean S4 N0 -54.005 M -51.984 E -52.716 | D<= 13.31 nats, any-test power <= 1.000 | 0.6s
+[KA q 0.5] S4: thr -51.807  ceiling power_M 0.725 [0.572, 0.839]  power_E 0.400 [0.263, 0.554] | S3: power_M 0.650 power_E 0.375 | mean S4 N0 -55.373 M -50.582 E -52.324 | D<= 28.80 nats, any-test power <= 1.000 | 0.5s
+[KA q 0.7] S4: thr -53.161  ceiling power_M 1.000 [0.912, 1.000]  power_E 0.875 [0.739, 0.945] | S3: power_M 0.950 power_E 0.775 | mean S4 N0 -58.442 M -47.312 E -50.365 | D<= 54.55 nats, any-test power <= 1.000 | 0.5s
+[KA q 0.9] S4: thr -57.542  ceiling power_M 1.000 [0.912, 1.000]  power_E 0.975 [0.871, 0.996] | S3: power_M 1.000 power_E 0.975 | mean S4 N0 -65.381 M -42.084 E -49.254 | D<= 91.40 nats, any-test power <= 1.000 | 0.5s
+analytic PT-law-free bound (73 letters, w 2): q 0.05: D<= 0.36, power<= 0.319; q 0.1: D<= 1.40, power<= 0.673; q 0.15: D<= 3.04, power<= 1.000; q 0.2: D<= 5.23, power<= 1.000; q 0.25: D<= 7.94, power<= 1.000; q 0.33: D<= 13.31, power<= 1.000; q 0.5: D<= 28.80, power<= 1.000
+wall 7.8s
+summary written
