@@ -1,0 +1,32 @@
+pc261.py run tool 9aa821ca3669a82d pc261.c b9b5842523702b82 seeds {'N0': 209896, 'N1': 209897, 'M': 209898, 'E': 209899, 'PC': 209900, 'smoke': 209901} sizes {'N0': 5000, 'N1': 2000, 'M': 1000, 'E': 500, 'PC': 20}
+G1 forward vs brute force (4 free seats, 26^4 paths): brute -462.933279303912 C -462.933279303912 -> PASS
+G2 S4 at q = 0 is text-independent: [-53.171531434, -53.171531434, -53.171531434, -53.171531434] (ln P(cribs) under the chain) -> PASS
+G3 FFBS samples keep the 24 crib letters: PASS; sample 1: OMYBEANROPPEASEITWASCEASTNORTHEASTARBARKEDWITHWHOMENTHENIESFROMBERLINCLOCKHAMWOULDHEWONDINTHEHEAD
+M plaintexts: 1000 FFBS draws; E plaintexts: 500 K1-K3 windows; 3.2s
+G5 positive control AZ: 20/20 q=1 plants above N0 95th pct (-54.71); plant S4 min -54.29, N0 max -48.34
+G5 positive control KA: 20/20 q=1 plants above N0 95th pct (-56.81); plant S4 min -56.17, N0 max -46.41
+GATES ALL PASS
+[AZ q 0.2] S4: thr -52.322  ceiling power_M 0.170 [0.148, 0.195]  power_E 0.132 [0.105, 0.164] | S3: power_M 0.137 power_E 0.138 | mean S4 N0 -53.395 M -52.990 E -53.081 | D<= 5.23 nats, any-test power <= 1.000 | 11.9s
+   K4: S4 -53.964 (p N0 0.8182, p N1 0.6782); S3 -53.870 (case 242 anchor) -> NOT TESTABLE
+[AZ q 0.33] S4: thr -52.012  ceiling power_M 0.296 [0.269, 0.325]  power_E 0.192 [0.160, 0.229] | S3: power_M 0.261 power_E 0.234 | mean S4 N0 -53.784 M -52.572 E -52.917 | D<= 13.31 nats, any-test power <= 1.000 | 12.1s
+   K4: S4 -54.640 (p N0 0.7874, p N1 0.6222); S3 -54.254 (case 242 anchor) -> NOT TESTABLE
+[AZ q 0.5] S4: thr -51.849  ceiling power_M 0.537 [0.506, 0.568]  power_E 0.338 [0.298, 0.381] | S3: power_M 0.470 power_E 0.396 | mean S4 N0 -54.681 M -51.638 E -52.536 | D<= 28.80 nats, any-test power <= 1.000 | 12.1s
+   K4: S4 -55.818 (p N0 0.7463, p N1 0.5562); S3 -54.865 (case 242 anchor) -> NOT TESTABLE
+[AZ q 0.7] S4: thr -52.383  ceiling power_M 0.869 [0.847, 0.889]  power_E 0.608 [0.565, 0.650] | S3: power_M 0.785 power_E 0.684 | mean S4 N0 -56.697 M -49.396 E -51.513 | D<= 54.55 nats, any-test power <= 1.000 | 12.3s
+   K4: S4 -57.972 (p N0 0.6843, p N1 0.4768); S3 -55.788 (case 242 anchor) -> INSUFFICIENT-DISCRIMINATION
+[AZ q 0.9] S4: thr -54.705  ceiling power_M 0.996 [0.990, 0.998]  power_E 0.886 [0.855, 0.911] | S3: power_M 0.966 power_E 0.894 | mean S4 N0 -61.433 M -45.005 E -49.843 | D<= 91.40 nats, any-test power <= 1.000 | 12.1s
+   K4: S4 -61.997 (p N0 0.5515, p N1 0.3223); S3 -57.075 (case 242 anchor) -> NO-SIGNAL
+[KA q 0.2] S4: thr -52.162  ceiling power_M 0.202 [0.178, 0.228]  power_E 0.140 [0.112, 0.173] | S3: power_M 0.183 power_E 0.168 | mean S4 N0 -53.517 M -52.845 E -53.006 | D<= 5.23 nats, any-test power <= 1.000 | 13.5s
+   K4: S4 -53.419 (p N0 0.4495, p N1 0.7091); S3 -53.158 (case 242 anchor) -> NOT TESTABLE
+[KA q 0.33] S4: thr -51.861  ceiling power_M 0.419 [0.389, 0.450]  power_E 0.264 [0.227, 0.304] | S3: power_M 0.374 power_E 0.290 | mean S4 N0 -54.134 M -52.179 E -52.701 | D<= 13.31 nats, any-test power <= 1.000 | 12.5s
+   K4: S4 -53.834 (p N0 0.4103, p N1 0.5992); S3 -53.202 (case 242 anchor) -> NOT TESTABLE
+[KA q 0.5] S4: thr -51.939  ceiling power_M 0.708 [0.679, 0.735]  power_E 0.490 [0.446, 0.534] | S3: power_M 0.650 power_E 0.532 | mean S4 N0 -55.552 M -50.790 E -52.015 | D<= 28.80 nats, any-test power <= 1.000 | 11.7s
+   K4: S4 -54.815 (p N0 0.3633, p N1 0.4733); S3 -53.600 (case 242 anchor) -> NOT TESTABLE
+[KA q 0.7] S4: thr -53.026  ceiling power_M 0.953 [0.938, 0.964]  power_E 0.758 [0.719, 0.793] | S3: power_M 0.926 power_E 0.798 | mean S4 N0 -58.646 M -48.039 E -50.403 | D<= 54.55 nats, any-test power <= 1.000 | 11.9s
+   K4: S4 -57.002 (p N0 0.3159, p N1 0.3568); S3 -54.892 (case 242 anchor) -> INSUFFICIENT-DISCRIMINATION
+[KA q 0.9] S4: thr -56.808  ceiling power_M 0.999 [0.994, 1.000]  power_E 0.968 [0.949, 0.980] | S3: power_M 0.998 power_E 0.966 | mean S4 N0 -65.496 M -42.566 E -47.967 | D<= 91.40 nats, any-test power <= 1.000 | 12.0s
+   K4: S4 -61.771 (p N0 0.2308, p N1 0.2209); S3 -58.114 (case 242 anchor) -> NO-SIGNAL
+analytic PT-law-free bound (73 letters, w 2): q 0.05: D<= 0.36, power<= 0.319; q 0.1: D<= 1.40, power<= 0.673; q 0.15: D<= 3.04, power<= 1.000; q 0.2: D<= 5.23, power<= 1.000; q 0.25: D<= 7.94, power<= 1.000; q 0.33: D<= 13.31, power<= 1.000; q 0.5: D<= 28.80, power<= 1.000
+E (descriptive) Viterbi of K4 at its highest-S4 cell KA q 0.2: ATIONOFTHEWITHOULDHAVEASTNORTHEASTHEWOULDNOTFROMTHEPROJECTGUTENBERLINCLOCKEDFROMTHEWHICHIHAVEBEEN  quadgram/letter -3.623
+wall 169.8s
+summary written
