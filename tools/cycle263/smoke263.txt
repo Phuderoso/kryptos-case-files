@@ -1,0 +1,18 @@
+pn263 smoke (seed 209910; K4 never scored)  tool sha 4cdcf9058b3c6b71bd50449b968c7c27267de4dae3ec2c7d08ed526c158dc8a2
+smoke scalar = C: 9216/9216
+smoke one full scan (random text, 12 pairs): 52.9s; max loads w2 p1..8 QI KA/AZ V PT [17, 18, 18, 20, 19, 21, 21, 21]
+smoke regression vs pn260 kernel (same-alphabet pairs, all cells, random texts/frames): 4992/4992
+plant  0 exact QII P=AZ C=KA B PT     p 6 w3 e0 frame 0: RT OK, load 24 (scalar 24, need >= 24), bank max 24 -> PASS
+plant  1 exact QII P=AZ C=PA B carved p 4 w0 e0 frame 140814: RT OK, load 24 (scalar 24, need >= 24), bank max 24 -> PASS
+plant  2 exact QIV P=KA C=AB V carved p11 w0 e2 frame 24818: RT OK, load 22 (scalar 22, need >= 22), bank max 22 -> PASS
+plant  3 exact QIV P=KA C=PA V PT     p 1 w1 e3 frame 129996: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant  4 exact QIV P=KA C=AB V carved p 8 w2 e3 frame 79970: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant  5 exact QI P=KA C=AZ V PT     p 8 w1 e1 frame 184374: RT OK, load 23 (scalar 23, need >= 23), bank max 23 -> PASS
+plant  6 1err  QII P=AZ C=AB V PT     p10 w2 e2 frame 0: RT OK, load 22 (scalar 22, need >= 21), bank max 22 -> PASS
+plant  7 1err  QI P=AB C=AZ V PT     p 1 w0 e3 frame 155791: RT OK, load 20 (scalar 20, need >= 20), bank max 20 -> PASS
+plant  8 1err  QIV P=KA C=PA B PT     p 3 w0 e2 frame 210186: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+plant  9 1err  QII P=AZ C=AB B carved p 7 w1 e1 frame 318626: RT OK, load 22 (scalar 22, need >= 22), bank max 22 -> PASS
+plant 10 1err  QII P=AZ C=KA B carved p 7 w1 e0 frame 140839: RT OK, load 23 (scalar 23, need >= 23), bank max 23 -> PASS
+plant 11 1err  QIV P=PA C=AB V carved p 6 w2 e2 frame 37180: RT OK, load 21 (scalar 21, need >= 21), bank max 21 -> PASS
+smoke plants 12/12
+smoke wall 59s
