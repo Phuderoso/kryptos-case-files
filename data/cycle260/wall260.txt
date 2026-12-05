@@ -1,0 +1,2 @@
+start 2026-12-04T20:28:39-07:00 load 3.50 2.84 2.13
+end (run260.sh did not reach its last line: pn260.py stopped at json.dump after writing every result line to run260.log; see case 245 Deviations)

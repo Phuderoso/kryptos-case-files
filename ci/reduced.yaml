@@ -123,6 +123,15 @@ cycles:
     cells: "portao RC (N1 do caso 242, 209873), RT 6/6, z das 10 celulas do K4 contra 400 refs, parte B (I-481) e K104 do caso 242 A (ci/check_c259.py, au259.py, ld257.py, cn255.py e fp253.py inalterados)"
     expected: "ci259.txt confere com data/cycle259/ci259_ref.txt via ci/cmp_float.py (I-441)"
     notes: "~15-30 s. Precisa de numpy. Calibracao A1 (209886), poder (209889), A2 (209887/209888) e A3 (209891): so hash (data/cycle259/SHA256SUMS)."
+  260:
+    mode: recipe
+    recipe: ci/recipes/c260.sh
+    subset: reduced
+    case: 245
+    seeds: {D: 209895}
+    cells: "cargas diretas do K4 nas 832 celulas, recontagem por forca bruta 832/832 e parte D inteira (10.000 embaralhamentos) (ci/check_c260.py, pn260.py e pn260.c inalterados)"
+    expected: "ci260.txt confere com data/cycle260/ci260_ref.txt via ci/cmp_float.py (I-441)"
+    notes: "~5 s. Precisa de numpy e gcc com OpenMP. Parte A atras do banco (209892), plantas (209893) e E: so hash (data/cycle260/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}

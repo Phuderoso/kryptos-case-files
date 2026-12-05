@@ -3,3 +3,7 @@
 8fc5bbf04287e468accbab1c5ae2e9a0c97ef80c120bfa87812628f1f8793e0e  run260.sh
 70c628cf1420cc6f6bae03450c068e2be9a53fe6e737c1e647b9e5bb2e99ee1c  ../../data/support/quadgrams.json
 b81e8e7bd91e55e060e7c0be69d445ce97017d42b115501e90f389deb65d2615  ../cycle232/k123_eng.txt
+# post-run (declared deviation, case 245): summ260.py parses run260.log into summary260.json
+1d23c69e6ae474730550f13b7536cdc58e659b5c0693ccb3f34eeb92f3af5d8a  summ260.py
+# post-registration (CI, not part of PREREG260): ../../ci/check_c260.py
+847aa54c79317f3c10f1c03506d3acf13a607d081d035287d1ae6b4927daa8e7  ../../ci/check_c260.py
