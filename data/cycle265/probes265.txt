@@ -1,0 +1,6 @@
+# Cycle 265 Part C probes (PREREG265), run 2026-12-05 ~16:45-16:50 MST. No seed. Fixed known positives were set in PREREG265.
+I-506 route 1 generic web search | query "KRYPTOS letters encrypt to within ±2 of themselves K4 github" | result 1 = github.com/scott-dunphy/kryptos-k4 (README quotes "9 of 10 known cases; shuffled-ciphertext null 0/5000") | PROBE-OK
+I-506 route 2 GitHub repository search API (unauthenticated) | GET api.github.com/search/repositories?q=kryptos+k4&per_page=100 | total_count 67; scott-dunphy/kryptos-k4 at rank 19 of 67 | PROBE-OK
+I-506 route 3 Semantic Scholar relevance search | "Kryptos sculpture cipher" | connector timed out twice (MCP -32001); public API api.semanticscholar.org answered 429 Too Many Requests twice (20 s apart) | PROBE-FAIL (route unavailable; not a negative)
+I-510 page probe | GET https://www.kryptosbot.com/findings/ | HTTP 200; "Status as of September 29, 2026"; the "only partly tested" sentence unchanged (two keyword-mixed alphabets, Gromark keyed on both sides, Trifid)
+K2 external check (Part A source) | en.wikipedia.org Kryptos (raw wikitext) | "...SECONDS NORTH SEVENTY SEVEN DEGREES EIGHT MINUTES FORTY..." (agrees with case 02 and the machine decryption; keys233.py has SEVEN SEVEN)

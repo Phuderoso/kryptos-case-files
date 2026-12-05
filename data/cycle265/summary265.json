@@ -1,0 +1,81 @@
+{
+ "keys234": {
+  "rows": 20860,
+  "mismatch": 2520,
+  "by_family": {
+   "S18_lookandsay": 800,
+   "W2_K2": 750,
+   "W4_K123": 970
+  },
+  "control": [
+   40,
+   40
+  ],
+  "bad_rows": 2520,
+  "rebuild_sha256": "2100b65d48dbd62b8f99f1f9cb8afb37d5eb63b4200c1277a15e7509e7ed8bdf",
+  "classes": {
+   "S18-TRUNCATION": 800,
+   "K2-SEVEN-SEVEN": 1720
+  }
+ },
+ "keys236": {
+  "rows": 8792,
+  "mismatch": 0,
+  "by_family": {},
+  "control": [
+   40,
+   40
+  ],
+  "bad_rows": 0,
+  "rebuild_sha256": "6707dda27020d88ef99ee62f721ad49f3b93f70b99f04d4df6acdc18f24946cc"
+ },
+ "keys239": {
+  "rows": 6810,
+  "mismatch": 0,
+  "by_family": {},
+  "control": [
+   40,
+   40
+  ],
+  "bad_rows": 0,
+  "rebuild_sha256": "4bcec305f6e48d5e35c3f3e3480240be2a9ae1539d825e539305871fc22d00ae"
+ },
+ "keys233W": {
+  "rows": 652,
+  "mismatch": 344,
+  "by_family": {
+   "W2_K2": 150,
+   "W4_K123": 194
+  },
+  "control": [
+   40,
+   40
+  ],
+  "bad_rows": 344,
+  "classes": {
+   "K2-SEVEN-SEVEN": 344
+  }
+ },
+ "K2_diff": [
+  [
+   "replace",
+   [
+    "SEVEN"
+   ],
+   [
+    "SEVENTY"
+   ]
+  ]
+ ],
+ "coverage": {
+  "233W2:False": 150,
+  "233W4:False": 194,
+  "S18:True": 800,
+  "W2_:False": 750,
+  "W4_:False": 970
+ },
+ "chains": 4,
+ "z_match": [
+  0
+ ]
+}

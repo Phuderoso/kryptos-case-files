@@ -42,6 +42,8 @@ CORR_TARGET = [
     ("224", "Addendum (cycle 249", "224"),
     ("238", "Addendum (cycle 255", "238"),
     ("238", "Addendum (cycle 262", "238"),
+    ("219", "Addendum (cycle 265", "219"),
+    ("220", "Addendum (cycle 265", "220"),
 ]
 HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
 
@@ -93,6 +95,10 @@ MANUAL = [
     ("247", "Case 238 binomial cell", None, dict(plants_hit="20", plants_total="20", nulls_hit="16198", nulls_total="20000", statistic="size of case 238's nominal tests under the post-filter null (K4's 24 offsets permuted, load kept)", value="0.810", p_rank="0.0339", seeds="209904-209906", correction_of="kryptos-case-files:238:*"), "caso 247: G-SIZE FAIL; F0 binomial 2.98e-6 -> hipergeometrica 3.70e-4, tamanho exato 0.527; familia T1 >= 3.92 tamanho 0.810; p da familia 0.0339 (assentos trocaveis) vs 0.18-0.37 nos estratos cifrados (post hoc) -> descritivo; controles 20/20 e 0/20"),
     ("238", "Addendum (cycle 262", None, dict(), "adendo do ciclo 262 (caso 247): caudas binomiais exatas so para deslocamentos iid; sob o nulo pos-filtro (carga 11 mantida) KRYPTOS 3.7e-4, tamanho 0.53 / 0.81, p da familia 0.034; sem mudanca de rotulo"),
     ("240", "Addendum (cycle 262", None, dict(), "adendo do ciclo 262 (caso 247): contagens exatas concordam (13/13); S1 exato 0.057713; p dado carga exatamente 11: 0.18-0.37; sem mudanca de rotulo"),
+    ("250", "headline", "VERIFIED", dict(plants_hit="80", plants_total="80", statistic="independent value rebuild (val265.py) of keys236 (case 222) and keys239 (case 225) vs the frozen bins, per-row digests", value="15602", seeds="209939-209940"), "caso 250: keys236 8792/8792 e keys239 6810/6810 identicos (sha256 da reconstrucao = publicado); controles 40/40 x2; numeracao ELEMZ CONSISTENT (regra da cadeia deixa 4 cadeias, a tabela e uma)"),
+    ("250", "keys234 and keys233 word-length rows", "VERIFIED", dict(plants_hit="80", plants_total="80", statistic="independent value rebuild (val265.py) of keys234 (case 220) and the keys233 word-length rows (case 219) vs the frozen bins", value="18648", seeds="209938"), "caso 250: VERIFIED-EXCEPT-KNOWN; keys234 18340/20860 identicos, 800 S18-TRUNCATION (janela corrigida ja testada 800/800), 1720 K2-SEVEN-SEVEN; keys233 W 308/652, 344 K2-SEVEN-SEVEN; 0 inexplicados; 2064 janelas corrigidas nao testadas (I-521)"),
+    ("219", "Addendum (cycle 265", None, dict(), "adendo do ciclo 265 (caso 250): K2 de keys233.py com SEVEN SEVEN por SEVENTY SEVEN; 344 janelas W2/W4 testaram fluxo com um termo errado; afirmacao sobre o ritmo do K2 retirada ate I-521; W1/W3 e sequencias inalterados"),
+    ("220", "Addendum (cycle 265", None, dict(), "adendo do ciclo 265 (caso 250): mesmo erro do K2 em 1720 janelas multiplicadas W2/W4; S18 reparo do caso 223 completo linha a linha; afirmacao sobre o ritmo do K2 retirada ate I-521"),
     ("188", "headline", "LOW-POWER", dict(correction_of="kryptos-case-files:187:*"),
      "caso 188 (ciclo 201): retira STAT-DISFAVOURED de P 8, 13, 23 no caso 187 para LOW-POWER (model-sensitive); q_rev 0.090/0.081/0.096"),
     ("215", "V geo a bank p 19", None, dict(correction_of="kryptos-case-files:213:V / geo a"),

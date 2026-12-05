@@ -1,0 +1,14 @@
+LAS elements derived 92 chains under the decay-chain rule 4
+frozen Z table parsed 92 entries; chain candidates equal to it: [0]
+keys234 frozen bin sha256 369313455222b5cd4b1f581575d5757288a6e519cbad482dfbd282bd88f3e365
+keys234: rows 20860 mismatching 2520 by family {'S18_lookandsay': 800, 'W2_K2': 750, 'W4_K123': 970}; planted wrong-term control 40/40
+keys236 frozen bin sha256 6707dda27020d88ef99ee62f721ad49f3b93f70b99f04d4df6acdc18f24946cc
+keys236: rows 8792 mismatching 0 by family {}; planted wrong-term control 40/40
+keys239 frozen bin sha256 4bcec305f6e48d5e35c3f3e3480240be2a9ae1539d825e539305871fc22d00ae
+keys239: rows 6810 mismatching 0 by family {}; planted wrong-term control 40/40
+keys233W frozen bin sha256 4d03ca5b3741857462b076304dea3ab29ae6aac530a5abc8209bf6ff6711a33e
+keys233W: rows 652 mismatching 344 by family {'W2_K2': 150, 'W4_K123': 194}; planted wrong-term control 40/40
+K2 words: frozen keys233.py vs case 02 / machine decryption, differences: [('replace', ['SEVEN'], ['SEVENTY'])]
+keys234 mismatch classes {'S18-TRUNCATION': 800, 'K2-SEVEN-SEVEN': 1720} unexplained rows []
+keys233 W mismatch classes {'K2-SEVEN-SEVEN': 344}
+corrected windows already in a tested list (family, found): {'233W2:False': 150, '233W4:False': 194, 'S18:True': 800, 'W2_:False': 750, 'W4_:False': 970}

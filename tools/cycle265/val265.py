@@ -260,7 +260,9 @@ LISTS = {
  'keys239': (tsv('tools/cycle239/keys239.tsv'), lambda r: las_row(*r), 209940),
  'keys233W': ([(i, r) for i, r in enumerate(L233) if r[0].startswith('W')], None, 209938),
 }
+_FD = {}
 def frozen_digests(name, rows):
+    if name in _FD: return _FD[name]
     p = os.path.join(D, f'digest_{name}.txt') if not LD else os.path.join(OUT, f'digest_{name}.txt')
     if LD:
         fn = 'keys233.bin' if name == 'keys233W' else name + '.bin'
@@ -270,7 +272,7 @@ def frozen_digests(name, rows):
         else:
             assert len(b) == 97 * len(rows), name; ds = [dig(b[i * 97:(i + 1) * 97]) for i in range(len(rows))]
         open(p, 'w').write('\n'.join(ds) + '\n'); say(name, 'frozen bin sha256', hashlib.sha256(b).hexdigest())
-    return [l.strip() for l in open(p)]
+    _FD[name] = [l.strip() for l in open(p)]; return _FD[name]
 summary = {}
 for name, (rows, fn, seed) in LISTS.items():
     if name == 'keys233W': fn2 = lambda ir: base_row(ir[1][0], ir[1][1], ir[1][2], ir[1][3])
@@ -287,7 +289,7 @@ for name, (rows, fn, seed) in LISTS.items():
         t = bytearray(mine[i]); j = rng.randrange(97); t[j] = (t[j] + rng.randrange(1, 26)) % 26
         det += dig(bytes(t)) != ref[i]
     say(f'{name}: rows {len(rows)} mismatching {len(bad)} by family {dict(fams)}; planted wrong-term control {det}/{len(pick)}')
-    summary[name] = {'rows': len(rows), 'mismatch': len(bad), 'by_family': dict(fams), 'control': [det, len(pick)], 'bad_rows': bad[:2000]}
+    summary[name] = {'rows': len(rows), 'mismatch': len(bad), 'by_family': dict(fams), 'control': [det, len(pick)], 'bad_rows': bad}
     if name != 'keys233W':
         summary[name]['rebuild_sha256'] = hashlib.sha256(b''.join(t or b'' for t in mine)).hexdigest()
 # ---------------- classification of keys234 / keys233W mismatches ----------------
@@ -345,6 +347,6 @@ if LD:
             i, r = LISTS['keys233W'][0][j]; fh.write('233\t1\t' + '\t'.join(r) + '\t' + base_row(*r[:4]).hex() + '\n')
 summary['chains'] = len(chains); summary['z_match'] = match
 for k in summary:
-    if isinstance(summary[k], dict): summary[k].pop('bad_rows', None) if k == 'keys236' or k == 'keys239' else None
+    if isinstance(summary[k], dict) and 'bad_rows' in summary[k]: summary[k]['bad_rows'] = len(summary[k]['bad_rows'])
 json.dump(summary, open(os.path.join(OUT, 'summary265.json'), 'w'), indent=1, default=str)
 open(os.path.join(OUT, 'val265.txt'), 'w').write('\n'.join(LOG) + '\n')

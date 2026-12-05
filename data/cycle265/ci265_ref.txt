@@ -1,0 +1,9 @@
+LAS elements derived 92 chains under the decay-chain rule 4
+frozen Z table parsed 92 entries; chain candidates equal to it: [0]
+keys234: rows 20860 mismatching 2520 by family {'S18_lookandsay': 800, 'W2_K2': 750, 'W4_K123': 970}; planted wrong-term control 40/40
+keys236: rows 8792 mismatching 0 by family {}; planted wrong-term control 40/40
+keys239: rows 6810 mismatching 0 by family {}; planted wrong-term control 40/40
+keys233W: rows 652 mismatching 344 by family {'W2_K2': 150, 'W4_K123': 194}; planted wrong-term control 40/40
+K2 words: frozen keys233.py vs case 02 / machine decryption, differences: [('replace', ['SEVEN'], ['SEVENTY'])]
+keys234 mismatch classes {'S18-TRUNCATION': 800, 'K2-SEVEN-SEVEN': 1720} unexplained rows []
+keys233 W mismatch classes {'K2-SEVEN-SEVEN': 344}

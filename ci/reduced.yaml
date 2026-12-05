@@ -173,6 +173,15 @@ cycles:
     cells: "Part E on the 14 spaced carved texts only: K4 totals through S1 / S2 / S3a / S3b and the 8 carved-source exact plants (ci/check_c264.py, rk264.c and rktexts264.py unchanged; alpha.bin from data/cycle255/support/alpha.bin.gz)"
     expected: "ci264.txt identical to data/cycle264/ci264_ref.txt (diff)"
     notes: "~20-40 s. Needs gcc with OpenMP and python3. Book texts (Carter / Smith), qg27.bin, Part H27, nulls (209913-209936) and gate T: hash only (data/cycle264/SHA256SUMS)."
+  265:
+    mode: recipe
+    recipe: ci/recipes/c265.sh
+    subset: full
+    case: 250
+    seeds: {controls: "209938-209940"}
+    cells: "value audit in CI mode: independent rebuild of keys234 / keys236 / keys239 and the keys233 word-length rows against the committed per-row digests (ci/check_c265.py, val265.py unchanged)"
+    expected: "ci265.txt identical to data/cycle265/ci265_ref.txt (diff)"
+    notes: "~2-3 min, python3 only. The coverage cross-check against all published bins (needs the bins) is hash only (data/cycle265/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
