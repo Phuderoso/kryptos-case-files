@@ -1,0 +1,1 @@
+gate T: S lines 27, H lines 859, mismatches 0

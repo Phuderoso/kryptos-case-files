@@ -1,0 +1,13 @@
+gate T: S lines 27, H lines 859, mismatches 0
+gate E 10 /10 []
+gate H 10 /10 []
+null Hmax -5.6612 .. -5.1393 mean -5.418 sd 0.1299
+K4 strict 0 one 0 depth 12 Hmax -5.32872 rank p 0.2 z 0.69
+  K4 top (-5.32872, 'S3a', '1', '0', '67512', '1', '1', '0', 'PE_MINEXTTUTY', 'CQEIR_AMEND')
+  K4 top (-5.53504, 'S3a', '0', '2', '74931', '1', '0', '1', 'OOSICE_MAN_PL', 'MC_WINTKSEX')
+  K4 top (-5.59845, 'S3a', '1', '1', '21425', '0', '1', '1', 'JMBLUTEP_INAO', 'ERE_CREWDBA')
+  K4 top (-5.60343, 'S3a', '1', '1', '34653', '0', '0', '1', 'QWREPT_SUN_OP', 'OM_OVESAZHE')
+  K4 top (-5.60343, 'S3a', '1', '1', '34394', '0', '0', '1', 'QWREPT_SUN_OP', 'OM_OVESAZHE')
+nulls strict/one 0 0
+weakest H plant margin 0.8158
+labels {'PartE': 'EXACT-EXCL', 'PartH27': 'NO-SIGNAL'}

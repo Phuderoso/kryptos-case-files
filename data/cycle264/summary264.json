@@ -1,0 +1,375 @@
+{
+ "gateE": [
+  {
+   "id": 0,
+   "found": true,
+   "lines": 3
+  },
+  {
+   "id": 1,
+   "found": true,
+   "lines": 8
+  },
+  {
+   "id": 2,
+   "found": true,
+   "lines": 4
+  },
+  {
+   "id": 3,
+   "found": true,
+   "lines": 1
+  },
+  {
+   "id": 4,
+   "found": true,
+   "lines": 4
+  },
+  {
+   "id": 5,
+   "found": true,
+   "lines": 1
+  },
+  {
+   "id": 6,
+   "found": true,
+   "lines": 3
+  },
+  {
+   "id": 7,
+   "found": true,
+   "lines": 1
+  },
+  {
+   "id": 8,
+   "found": true,
+   "lines": 1
+  },
+  {
+   "id": 9,
+   "found": true,
+   "lines": 1
+  }
+ ],
+ "gateE_pass": 10,
+ "gateH": [
+  {
+   "id": 10,
+   "planted": -3.57098,
+   "Hmax": -3.57098,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "ELIEVE_THAT_TO_TIME_CERT"
+  },
+  {
+   "id": 11,
+   "planted": -3.83657,
+   "Hmax": -3.83657,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "ND_TO_IT_EITHEELING_TIRE"
+  },
+  {
+   "id": 12,
+   "planted": -4.0174,
+   "Hmax": -4.0174,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "HE_LAST_SURGIERGY_OF_MAN"
+  },
+  {
+   "id": 13,
+   "planted": -4.16357,
+   "Hmax": -4.16357,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "L_SOCIETY_ONLHOW_ON_A_FL"
+  },
+  {
+   "id": 14,
+   "planted": -3.44609,
+   "Hmax": -3.44609,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "CITY_THROUGH__WAS_SO_TO_"
+  },
+  {
+   "id": 15,
+   "planted": -4.32344,
+   "Hmax": -4.32344,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "_PORCELAIN_TOR_UNDERSTAN"
+  },
+  {
+   "id": 16,
+   "planted": -3.47093,
+   "Hmax": -3.47093,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "KS_AND_WAS_ONSE_SIGNS_OF"
+  },
+  {
+   "id": 17,
+   "planted": -4.24338,
+   "Hmax": -4.24338,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "GONE_GRATITUDLL_LIVED_ON"
+  },
+  {
+   "id": 18,
+   "planted": -4.03089,
+   "Hmax": -4.03089,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "FASTNESS_WHERUGE_AS_A_BA"
+  },
+  {
+   "id": 19,
+   "planted": -3.28111,
+   "Hmax": -3.28111,
+   "top": true,
+   "above_nullmax": true,
+   "pass": true,
+   "frag": "R_AN_EFFICIENON_OF_THE_S"
+  }
+ ],
+ "gateH_pass": 10,
+ "nullmax": -5.13926,
+ "null_mean": -5.418020833333333,
+ "null_sd": 0.1298546830923495,
+ "K4": {
+  "strict": 0,
+  "one": 0,
+  "S": [],
+  "depth": 12,
+  "confs": 13230504,
+  "cand": 45190340,
+  "Hmax": -5.32872,
+  "top5": [
+   [
+    -5.32872,
+    "S3a",
+    "1",
+    "0",
+    "67512",
+    "1",
+    "1",
+    "0",
+    "PE_MINEXTTUTY",
+    "CQEIR_AMEND"
+   ],
+   [
+    -5.53504,
+    "S3a",
+    "0",
+    "2",
+    "74931",
+    "1",
+    "0",
+    "1",
+    "OOSICE_MAN_PL",
+    "MC_WINTKSEX"
+   ],
+   [
+    -5.59845,
+    "S3a",
+    "1",
+    "1",
+    "21425",
+    "0",
+    "1",
+    "1",
+    "JMBLUTEP_INAO",
+    "ERE_CREWDBA"
+   ],
+   [
+    -5.60343,
+    "S3a",
+    "1",
+    "1",
+    "34653",
+    "0",
+    "0",
+    "1",
+    "QWREPT_SUN_OP",
+    "OM_OVESAZHE"
+   ],
+   [
+    -5.60343,
+    "S3a",
+    "1",
+    "1",
+    "34394",
+    "0",
+    "0",
+    "1",
+    "QWREPT_SUN_OP",
+    "OM_OVESAZHE"
+   ]
+  ],
+  "rank_p": 0.2,
+  "z": 0.6876982116218714
+ },
+ "nulls": {
+  "N209913": {
+   "Hmax": -5.40017,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209914": {
+   "Hmax": -5.41209,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209915": {
+   "Hmax": -5.38069,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209916": {
+   "Hmax": -5.42176,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209917": {
+   "Hmax": -5.38145,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209918": {
+   "Hmax": -5.43639,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209919": {
+   "Hmax": -5.60323,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209920": {
+   "Hmax": -5.43295,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209921": {
+   "Hmax": -5.1633,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209922": {
+   "Hmax": -5.46041,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209923": {
+   "Hmax": -5.27717,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209924": {
+   "Hmax": -5.58674,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209925": {
+   "Hmax": -5.38193,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209926": {
+   "Hmax": -5.65122,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209927": {
+   "Hmax": -5.13926,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209928": {
+   "Hmax": -5.35928,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209929": {
+   "Hmax": -5.5106,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209930": {
+   "Hmax": -5.37486,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209931": {
+   "Hmax": -5.47946,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209932": {
+   "Hmax": -5.33102,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209933": {
+   "Hmax": -5.66117,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209934": {
+   "Hmax": -5.44617,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  },
+  "N209935": {
+   "Hmax": -5.29361,
+   "strict": 0,
+   "one": 0,
+   "depth": 12
+  },
+  "N209936": {
+   "Hmax": -5.44757,
+   "strict": 0,
+   "one": 0,
+   "depth": 13
+  }
+ },
+ "weakest_H_plant_margin": 0.8158200000000004,
+ "labels": {
+  "PartE": "EXACT-EXCL",
+  "PartH27": "NO-SIGNAL"
+ }
+}

@@ -1,0 +1,12 @@
+K4 S1 T confs 2081532 with_space_seat 1518499 cand 41803 strict 0 one 0 texts 14 symbols 6860
+K4 S2 T confs 741324 with_space_seat 446947 cand 17503 strict 0 one 0 texts 14 symbols 6860
+K4 S3a T confs 5203824 with_space_seat 3199714 cand 135967 strict 0 one 0 texts 14 symbols 6860
+K4 S3b T confs 5203824 with_space_seat 3140503 cand 125362 strict 0 one 0 texts 14 symbols 6860
+P0 S1 found T confs 2081532 with_space_seat 1449842 cand 81516 strict 3 one 0 texts 14 symbols 6860
+P1 S1 found T confs 2081532 with_space_seat 872871 cand 42386 strict 0 one 8 texts 14 symbols 6860
+P2 S1 found T confs 2081532 with_space_seat 850836 cand 41033 strict 4 one 0 texts 14 symbols 6860
+P3 S1 found T confs 2081532 with_space_seat 880388 cand 41727 strict 0 one 1 texts 14 symbols 6860
+P4 S2 found T confs 741324 with_space_seat 449155 cand 20313 strict 4 one 0 texts 14 symbols 6860
+P6 S2 found T confs 741324 with_space_seat 419134 cand 18561 strict 3 one 0 texts 14 symbols 6860
+P7 S3a found T confs 5203824 with_space_seat 2894818 cand 133856 strict 0 one 1 texts 14 symbols 6860
+P9 S3b found T confs 5203824 with_space_seat 3248600 cand 181232 strict 0 one 1 texts 14 symbols 6860
