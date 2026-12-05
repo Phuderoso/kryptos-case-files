@@ -6,7 +6,7 @@ uso:
   ci/run_repro.py --cycles 248,246     ciclos explicitos
   ci/run_repro.py --case 234           caso -> ciclo (via VERDICTS.csv)
   ci/run_repro.py --all-compile        compila + confere sha de todos os ciclos (sem reexecutar nada)
-Para cada ciclo: (1) compila os .c; (2) confere os sha256 de HASHES*/SHA256SUMS dos arquivos presentes no repo;
+Para cada ciclo: (1) compila os .c (executavel se tem main(); biblioteca compartilhada -shared -fPIC -fopenmp se nao tem); (2) confere os sha256 de HASHES*/SHA256SUMS dos arquivos presentes no repo;
 (3) se ci/reduced.yaml registra uma receita, reexecuta com as sementes registradas e confere o resultado publicado.
 Qualquer divergencia = codigo de saida 1. Mensagens deixam claro o que foi REDUZIDO e o que NAO tem repro registrada."""
 import argparse, csv, glob, hashlib, os, re, subprocess, sys, tempfile
@@ -59,18 +59,34 @@ def cycles_from_base(base):
     return sorted(cyc), infra
 
 
+def has_main(src):
+    """True se o .c define main (deteccao grosseira: a palavra main seguida de '(')."""
+    with open(src, encoding="utf-8", errors="replace") as f:
+        return bool(re.search(r"\bmain\s*\(", f.read()))
+
+
 def compile_cycle(n):
     srcs = sorted(glob.glob("tools/cycle%d/*.c" % n))
     out = tempfile.mkdtemp(prefix="cc%d_" % n)
     ok = True
     for s in srcs:
         done = False
-        for tpl in CFG["compile"]["commands"]:
-            cmd = tpl.format(out=os.path.join(out, os.path.basename(s)[:-2]), src=s)
+        outbase = os.path.join(out, os.path.basename(s)[:-2])
+        if has_main(s):
+            tpls = CFG["compile"]["commands"]
+            kind = ""
+        else:
+            tpls = CFG["compile"].get("library_commands") or [
+                "gcc -O2 -w -shared -fPIC -fopenmp -o {out}.so {src} -lm",
+                "gcc -O2 -w -march=native -shared -fPIC -fopenmp -o {out}.so {src} -lm",
+            ]
+            kind = " (shared)"
+        for tpl in tpls:
+            cmd = tpl.format(out=outbase, src=s)
             if subprocess.run(cmd, shell=True, capture_output=True).returncode == 0:
                 done = True
                 break
-        say("  compila %-40s %s" % (s, "ok" if done else "FALHOU"))
+        say("  compila %-40s %s%s" % (s, "ok" if done else "FALHOU", kind if done else ""))
         ok &= done
     if not srcs:
         say("  compila: nenhum .c em tools/cycle%d" % n)
@@ -168,11 +184,25 @@ def main():
     if a.all_compile:
         cyc = sorted(int(re.search(r"cycle(\d+)", d).group(1)) for d in glob.glob("tools/cycle*") if os.path.isdir(d))
     cyc = sorted(set(cyc))
+    compile_all_infra = False
     if infra and not cyc:
-        cyc = [248]  # mudou so a infra: roda a repro registrada como teste de fumaça
-        say("(so a infra mudou: rodando a repro registrada do ciclo 248 como teste de fumaça)")
+        # Mudanca so em ci/ ou .github/ antes so testava o ciclo 248 e deixaria
+        # passar um .c-biblioteca (sem main) em outro ciclo. Compila+hash de
+        # todos primeiro; a receita do 248 continua como teste de fumaca.
+        compile_all_infra = True
+        cyc = [248]
+        say("(so a infra mudou: compilando todos os ciclos + repro do 248 como teste de fumaça)")
     if not cyc:
         say("nenhum ciclo tocado: nada a reproduzir.")
+    if compile_all_infra:
+        alln = sorted(int(re.search(r"cycle(\d+)", d).group(1)) for d in glob.glob("tools/cycle*") if os.path.isdir(d))
+        for n in alln:
+            say("## ciclo %d (compile+hash, infra)" % n)
+            cok = compile_cycle(n)
+            cok &= check_hashes(n)
+            if not cok and n not in FAILS:
+                FAILS.append(n)
+            say("  => ciclo %d: %s" % (n, "OK" if cok else "FALHOU"))
     for n in cyc:
         do_cycle(n)
     say("")

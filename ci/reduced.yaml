@@ -19,6 +19,11 @@ compile:
   commands:
     - "gcc -O2 -w -o {out} {src} -lm"
     - "gcc -O2 -w -march=native -o {out} {src} -lm"
+  # .c sem main(): biblioteca compartilhada (o mesmo formato que pn260.py: -shared -fPIC -fopenmp).
+  # {out} e o caminho sem extensao; o comando acrescenta .so
+  library_commands:
+    - "gcc -O2 -w -shared -fPIC -fopenmp -o {out}.so {src} -lm"
+    - "gcc -O2 -w -march=native -shared -fPIC -fopenmp -o {out}.so {src} -lm"
 hashes:
   # arquivos HASHES*/SHA256SUMS podem listar o mesmo nome mais de uma vez (ex.: sa246.c pre-correcao e pos-correcao,
   # ver caso 232 e HASHES246). Vale se bater com QUALQUER sha listado; se bater so com um anterior, o runner avisa.
