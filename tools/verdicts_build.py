@@ -41,6 +41,7 @@ CORR_TARGET = [
     ("223", "Addendum (cycle 249", "223"),
     ("224", "Addendum (cycle 249", "224"),
     ("238", "Addendum (cycle 255", "238"),
+    ("238", "Addendum (cycle 262", "238"),
 ]
 HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
 
@@ -82,6 +83,11 @@ MANUAL = [
     ("246", "headline", "NO-SIGNAL", dict(statistic="S4 oracle sparse-key log-likelihood ratio on the 73 non-crib letters (true key law + quadgram chain, exact forward); ceiling = power on 1,000 model-matched FFBS plants per cell at N0 95th pct", seeds="209896-209901"), "caso 246: q 0.9 poder no ingles real 0.886/0.968; K4 S4 p N0 0.552/0.231, p N1 (2.000 embaralhamentos, 209897) 0.322/0.221 -> NO-SIGNAL (2 celulas), num q que a carga dos cribs ja exclui; efeito de ordem do caso 242 some sob S4 (I-499)"),
     ("242", "Addendum (cycle 259", None, dict(), "adendo do ciclo 259 (caso 244): efeito de ordem da parte B com uma correcao nas 10 celulas p 0.097, poder 0.45 -> INSUFFICIENT-DISCRIMINATION; nulo cifrado p 0.10; rotulo congelado da parte B mantido; K104 parte A sem EDGE"),
     ("240", "Addendum (cycle 259", None, dict(), "adendo do ciclo 259 (caso 244): nulos LOAD-MATCHED (24 assentos); denominadores do p dado a carga: S1 1390, S2 31 (15/31, CP95 0.30-0.67), S3 483, S4 570, S5 451, S6 419; sem mudanca de rotulo"),
+    ("247", "headline", "CONFIRMED", dict(statistic="exact P(T1 >= K4) of case 238's statistic under case 240's cipher strata (ex262.c: DP over key residue classes / full enumeration) vs Monte Carlo, 13 cells, CP99", value="0.057713", seeds="209902-209907"), "caso 247: 13/13 AGREE; S1 estrato inteiro exato 0.057713 vs MC 1162/20000; S2 p5 0.001319; S3 p5 0.055948, p6 0.024604; S4-S6 tres palavras-chave p5 0.0055-0.0609"),
+    ("247", "headline", "VERIFIED", dict(nulls_total="120000", nulls_hit="120000", statistic="independent C rescoring of case 240's stored null (null255.npz)", seeds="209857"), "caso 247: portao R, 120.000 replicados reproduzidos (max |dT| 9.2e-7, cargas identicas, contagens no valor do K4 iguais)"),
+    ("247", "Case 238 binomial cell", None, dict(plants_hit="20", plants_total="20", nulls_hit="16198", nulls_total="20000", statistic="size of case 238's nominal tests under the post-filter null (K4's 24 offsets permuted, load kept)", value="0.810", p_rank="0.0339", seeds="209904-209906", correction_of="kryptos-case-files:238:*"), "caso 247: G-SIZE FAIL; F0 binomial 2.98e-6 -> hipergeometrica 3.70e-4, tamanho exato 0.527; familia T1 >= 3.92 tamanho 0.810; p da familia 0.0339 (assentos trocaveis) vs 0.18-0.37 nos estratos cifrados (post hoc) -> descritivo; controles 20/20 e 0/20"),
+    ("238", "Addendum (cycle 262", None, dict(), "adendo do ciclo 262 (caso 247): caudas binomiais exatas so para deslocamentos iid; sob o nulo pos-filtro (carga 11 mantida) KRYPTOS 3.7e-4, tamanho 0.53 / 0.81, p da familia 0.034; sem mudanca de rotulo"),
+    ("240", "Addendum (cycle 262", None, dict(), "adendo do ciclo 262 (caso 247): contagens exatas concordam (13/13); S1 exato 0.057713; p dado carga exatamente 11: 0.18-0.37; sem mudanca de rotulo"),
     ("188", "headline", "LOW-POWER", dict(correction_of="kryptos-case-files:187:*"),
      "caso 188 (ciclo 201): retira STAT-DISFAVOURED de P 8, 13, 23 no caso 187 para LOW-POWER (model-sensitive); q_rev 0.090/0.081/0.096"),
     ("215", "V geo a bank p 19", None, dict(correction_of="kryptos-case-files:213:V / geo a"),

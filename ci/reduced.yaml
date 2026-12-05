@@ -146,6 +146,15 @@ cycles:
     cells: "portoes G1-G3, S4 e S3 do K4 nas 10 celulas e a celula AZ q 0.2 inteira (N0 5.000, M 1.000, teto de poder, p do K4) (ci/check_c261.py, pc261.py, pc261.c e ld257.py inalterados)"
     expected: "ci261.txt confere com data/cycle261/ci261_ref.txt via ci/cmp_float.py (I-441)"
     notes: "~15-30 s. Precisa de numpy e gcc com OpenMP. As outras 9 celulas, N1 (209897), E (209899), PC (209900) e o Viterbi: so hash (data/cycle261/SHA256SUMS)."
+  262:
+    mode: recipe
+    recipe: ci/recipes/c262.sh
+    subset: reduced
+    case: 247
+    seeds: {perm: 209904, smoke_gates: 209907}
+    cells: "portoes G-DP e G-T1, recontagem R nos 2.000 primeiros replicados de cada estrato do caso 240, S1 exato (p 5-10), S2 exato p 5, B1 exato e B2 nas 2.000 primeiras permutacoes (ci/check_c262.py, au262.py, ex262.c, fp253.py e cn255.py inalterados)"
+    expected: "ci262.txt confere com data/cycle262/ci262_ref.txt via ci/cmp_float.py (I-441)"
+    notes: "~25-60 s. Precisa de numpy e gcc com OpenMP. S3 p 6 (309M chaves, ~100 s com 3 threads), A3 (9 celulas) e os controles da parte B: so hash (data/cycle262/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
