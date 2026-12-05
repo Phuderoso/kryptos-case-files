@@ -1,0 +1,10 @@
+2fa356f92b9c5c9917a034df9ff2c76890603cc194fd232a7caba8e6a1b6c5ef  pn263.py
+56fd97e0d88ebcce64ccc5ae99afae4af5f1616b81d8f741d4378855d28b8dbc  pn263.c
+6856ca94d355e54603a46408f6b502c000a301aa4cc4e55ee764531a901d865a  run263.sh
+cd931457f371515e16515b9246d7fd206dcf2abe28622f57f6c6a372c1b02a64  smoke263.txt
+70c628cf1420cc6f6bae03450c068e2be9a53fe6e737c1e647b9e5bb2e99ee1c  ../../data/support/quadgrams.json
+b81e8e7bd91e55e060e7c0be69d445ce97017d42b115501e90f389deb65d2615  ../cycle232/k123_eng.txt
+# frozen prereg file (committed c476117 before the run; the 'regression 416 cells' in its text is 832, declared in case 248)
+ea9cc34cc02d7102c8ae7b2a0a8b212ebc7849d5a08ca46e0041e5a3bde334d5  PREREG263.md
+# post-registration (CI, not part of PREREG263): ../../ci/check_c263.py
+9832626986b68737b141a0e27233700bd2a42fa867b2843c64b79c2bdf143b73  ../../ci/check_c263.py

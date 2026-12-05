@@ -1,0 +1,4 @@
+direct loads sha e71176f271e3ea84 sum 75546
+recount 4992/4992
+regression vs pn260 kernel (identity frame, AZ/AZ and KA/KA) differing cells: 0 of 832
+D minp 0.001200 cell 4000 load 17 family 0.454755 n_lt_05 94
