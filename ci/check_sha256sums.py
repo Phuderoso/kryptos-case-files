@@ -3,13 +3,14 @@
 
 Checks every data/cycleN/SHA256SUMS and tools/cycleN/SHA256SUMS: (1) no line names the list itself; (2) every listed path,
 relative to the list's directory, is a file tracked by git. Hash-only records of out-of-repo outputs go to SHA256SUMS.raw
-(not checked here). Lists published before the rule with known, documented path defects are LEGACY (reported, not fatal);
-see IDEAS I-538. Exit 1 on any violation outside LEGACY.
+(not checked here). Lists published before the rule with known, documented path defects were LEGACY (reported, not fatal);
+see IDEAS I-538. Since cycle 267b (CORRECTIONS rows 32-36) LEGACY is empty: all lists are enforced. Exit 1 on any violation outside LEGACY.
 Usage: python3 ci/check_sha256sums.py [repo_root]"""
 import glob, os, re, subprocess, sys
 
-LEGACY = {"data/cycle216/SHA256SUMS", "data/cycle217/SHA256SUMS", "data/cycle226/SHA256SUMS",
-          "data/cycle255/SHA256SUMS", "data/cycle256/SHA256SUMS"}
+# Empty since cycle 267b (CORRECTIONS rows 32-36): the five pre-rule lists (cycles 216, 217, 226, 255, 256)
+# were fixed, so every list is now enforced.
+LEGACY = set()
 LINE = re.compile(r"^([0-9a-f]{64}) [ *](.+)$")
 
 
