@@ -1,0 +1,297 @@
+list	line	path	class	detail
+data/cycle231/HASHES231.txt	2	bank.bin	MISSING	not in tree
+data/cycle231/HASHES231.txt	3	all.bin	MISSING	not in tree
+data/cycle231/HASHES231.txt	4	alpha.bin	MISSING	not in tree
+data/cycle231/HASHES231.txt	5	themed144.bin	MISSING	not in tree
+data/cycle231/HASHES231.txt	6	qg.bin	MISSING	not in tree
+data/cycle231/HASHES231.txt	7	k4.txt	OK-DIR	data/cycle231/k4.txt
+data/cycle231/HASHES231.txt	8	bsk230	MISSING	not in tree
+data/cycle231/HASHES231.txt	9	../src/bsk230.c	OK-ROOT	tools/cycle231/bsk230.c
+data/cycle231/HASHES231.txt	10	../src/plant230.py	OK-ROOT	tools/cycle231/plant230.py
+data/cycle231/HASHES231.txt	11	../src/clus230.py	OK-ROOT	tools/cycle231/clus230.py
+data/cycle231/HASHES231.txt	12	../src/analyze230.py	OK-ROOT	tools/cycle231/analyze230.py
+data/cycle231/HASHES231.txt	13	../src/run231.sh	OK-ROOT	tools/cycle231/run231.sh
+data/cycle231/HASHES231.txt	14	../src/an231.py	OK-ROOT	tools/cycle231/an231.py
+data/cycle231/HASHES231.txt	15	../src/pool231.py	OK-ROOT	tools/cycle231/pool231.py
+data/cycle231/HASHES231.txt	16	plants231.tsv	OK-DIR	data/cycle231/plants231.tsv
+data/cycle231/HASHES231.txt	17	nulls231.txt	OK-DIR	data/cycle231/nulls231.txt
+tools/cycle231/HASHES231.txt	2	bank.bin	MISSING	not in tree
+tools/cycle231/HASHES231.txt	3	all.bin	MISSING	not in tree
+tools/cycle231/HASHES231.txt	4	alpha.bin	MISSING	not in tree
+tools/cycle231/HASHES231.txt	5	themed144.bin	MISSING	not in tree
+tools/cycle231/HASHES231.txt	6	qg.bin	MISSING	not in tree
+tools/cycle231/HASHES231.txt	7	k4.txt	OK-ROOT	data/cycle231/k4.txt
+tools/cycle231/HASHES231.txt	8	bsk230	MISSING	not in tree
+tools/cycle231/HASHES231.txt	9	tools/cycle231/bsk230.c	OK-ROOT	tools/cycle231/bsk230.c
+tools/cycle231/HASHES231.txt	10	tools/cycle231/plant230.py	OK-ROOT	tools/cycle231/plant230.py
+tools/cycle231/HASHES231.txt	11	tools/cycle231/clus230.py	OK-ROOT	tools/cycle231/clus230.py
+tools/cycle231/HASHES231.txt	12	tools/cycle231/analyze230.py	OK-ROOT	tools/cycle231/analyze230.py
+tools/cycle231/HASHES231.txt	13	tools/cycle231/run231.sh	OK-ROOT	tools/cycle231/run231.sh
+tools/cycle231/HASHES231.txt	14	tools/cycle231/an231.py	OK-ROOT	tools/cycle231/an231.py
+tools/cycle231/HASHES231.txt	15	tools/cycle231/pool231.py	OK-ROOT	tools/cycle231/pool231.py
+tools/cycle231/HASHES231.txt	16	plants231.tsv	OK-ROOT	data/cycle231/plants231.tsv
+tools/cycle231/HASHES231.txt	17	nulls231.txt	OK-ROOT	data/cycle231/nulls231.txt
+tools/cycle232/HASHES232.txt	2	bank.bin	MISSING	not in tree
+tools/cycle232/HASHES232.txt	3	all.bin	MISSING	not in tree
+tools/cycle232/HASHES232.txt	4	qg.bin	MISSING	not in tree
+tools/cycle232/HASHES232.txt	5	k4.txt	MISSING	not in tree
+tools/cycle232/HASHES232.txt	6	kb227.bin   (data/cycle227)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	7	geo227a.txt (data/cycle227)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	8	geo227b.txt (data/cycle227)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	9	oracle226.txt (data/cycle226; only feeds kb229's X lines)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	10	kb229.c (tools/cycle229, unchanged)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	11	kb229 binary (c229 build; a fresh gcc -O3 -march=native -fopenmp build of kb229.c is byte-identical)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	12	k123_eng.txt (published here: tools/cycle232/k123_eng.txt; same file used by plant229/230/232)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	13	rk_plain.txt (Project Gutenberg eBook #1260, Jane Eyre, as downloaded; not republished — plant ciphertexts are in plants232.tsv)	MISSING	not in tree
+tools/cycle232/HASHES232.txt	14	plant232.py	OK-DIR	tools/cycle232/plant232.py
+tools/cycle232/HASHES232.txt	15	run232.sh	OK-DIR	tools/cycle232/run232.sh
+tools/cycle232/HASHES232.txt	16	analyze232.py	OK-DIR	tools/cycle232/analyze232.py
+tools/cycle233/HASHES233.txt	1	keys233.tsv	OK-DIR	tools/cycle233/keys233.tsv
+tools/cycle233/HASHES233.txt	2	keys233.py	OK-DIR	tools/cycle233/keys233.py
+tools/cycle233/HASHES233.txt	3	plant233.py	OK-DIR	tools/cycle233/plant233.py
+tools/cycle233/HASHES233.txt	4	check233.py	OK-DIR	tools/cycle233/check233.py
+tools/cycle233/HASHES233.txt	5	../cycle217/gn217.c	OK-DIR	tools/cycle217/gn217.c
+tools/cycle234/HASHES234.txt	1	keys234.py	OK-DIR	tools/cycle234/keys234.py
+tools/cycle234/HASHES234.txt	2	plant234.py	OK-DIR	tools/cycle234/plant234.py
+tools/cycle234/HASHES234.txt	3	check234.py	OK-DIR	tools/cycle234/check234.py
+tools/cycle234/HASHES234.txt	4	keys234.tsv	OK-DIR	tools/cycle234/keys234.tsv
+tools/cycle234/HASHES234.txt	5	runA.sh	OK-DIR	tools/cycle234/runA.sh
+tools/cycle234/HASHES234.txt	6	runP.sh	OK-DIR	tools/cycle234/runP.sh
+tools/cycle234/HASHES234.txt	7	../cycle217/gn217.c	OK-DIR	tools/cycle217/gn217.c
+tools/cycle235/HASHES235.txt	1	gn235.c	OK-DIR	tools/cycle235/gn235.c
+tools/cycle235/HASHES235.txt	2	plant235.py	OK-DIR	tools/cycle235/plant235.py
+tools/cycle235/HASHES235.txt	3	mknull235.py	OK-DIR	tools/cycle235/mknull235.py
+tools/cycle235/HASHES235.txt	4	check235.py	OK-DIR	tools/cycle235/check235.py
+tools/cycle235/HASHES235.txt	5	run235.sh	OK-DIR	tools/cycle235/run235.sh
+tools/cycle235/HASHES235.txt	6	analyze235.py	OK-DIR	tools/cycle235/analyze235.py
+tools/cycle235/HASHES235.txt	7	qg.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	8	keys233.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	9	alpha.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	10	bank.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	11	all.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	12	themed144.bin	MISSING	not in tree
+tools/cycle235/HASHES235.txt	13	k4.txt	MISSING	not in tree
+tools/cycle235/HASHES235.txt	14	quadgrams.json	MISSING	not in tree
+tools/cycle235/HASHES235.txt	15	k123_eng.txt	MISSING	not in tree
+tools/cycle236/HASHES236.txt	1	keys236.tsv	OK-DIR	tools/cycle236/keys236.tsv
+tools/cycle236/HASHES236.txt	2	keys236.py	OK-DIR	tools/cycle236/keys236.py
+tools/cycle236/HASHES236.txt	3	plant236.py	OK-DIR	tools/cycle236/plant236.py
+tools/cycle236/HASHES236.txt	4	check236.py	OK-DIR	tools/cycle236/check236.py
+tools/cycle236/HASHES236.txt	5	mknull236.py	OK-DIR	tools/cycle236/mknull236.py
+tools/cycle236/HASHES236.txt	6	runA.sh	OK-DIR	tools/cycle236/runA.sh
+tools/cycle236/HASHES236.txt	7	runP.sh	OK-DIR	tools/cycle236/runP.sh
+tools/cycle236/HASHES236.txt	8	../cycle217/gn217.c	OK-DIR	tools/cycle217/gn217.c
+tools/cycle237/HASHES237.txt	1	keys237.py	OK-DIR	tools/cycle237/keys237.py
+tools/cycle237/HASHES237.txt	2	las_exact.py	OK-DIR	tools/cycle237/las_exact.py
+tools/cycle237/HASHES237.txt	3	plant237.py	OK-DIR	tools/cycle237/plant237.py
+tools/cycle237/HASHES237.txt	4	check237.py	OK-DIR	tools/cycle237/check237.py
+tools/cycle237/HASHES237.txt	5	mknull237.py	OK-DIR	tools/cycle237/mknull237.py
+tools/cycle237/HASHES237.txt	6	mknull237nm.py	OK-DIR	tools/cycle237/mknull237nm.py
+tools/cycle237/HASHES237.txt	7	runA.sh	OK-DIR	tools/cycle237/runA.sh
+tools/cycle237/HASHES237.txt	8	runP.sh	OK-DIR	tools/cycle237/runP.sh
+tools/cycle237/HASHES237.txt	9	runNM.sh	OK-DIR	tools/cycle237/runNM.sh
+tools/cycle237/HASHES237.txt	10	gn237nm.c	OK-DIR	tools/cycle237/gn237nm.c
+tools/cycle237/HASHES237.txt	11	keys237.tsv	OK-DIR	tools/cycle237/keys237.tsv
+tools/cycle237/HASHES237.txt	12	../cycle217/gn217.c	OK-DIR	tools/cycle217/gn217.c
+tools/cycle237/HASHES237.txt	13	keys237.bin (regenerate: python3 keys237.py keys217.bin keys218.bin keys221.bin keys233.bin keys234.bin keys236.bin; las_exact.py reads b005341.txt = ../../data/cycle237/b005341.txt)	MISSING	not in tree
+tools/cycle237/HASHES237.txt	14	runN.sh	OK-DIR	tools/cycle237/runN.sh
+tools/cycle238/HASHES238.txt	1	audit238.py	OK-DIR	tools/cycle238/audit238.py
+tools/cycle238/HASHES238.txt	2	calN.py	OK-DIR	tools/cycle238/calN.py
+tools/cycle238/HASHES238.txt	3	indep238.py	OK-DIR	tools/cycle238/indep238.py
+tools/cycle238/HASHES238.txt	4	mknull238.py	OK-DIR	tools/cycle238/mknull238.py
+tools/cycle238/HASHES238.txt	5	plant238.py	OK-DIR	tools/cycle238/plant238.py
+tools/cycle238/HASHES238.txt	6	runB.sh	OK-DIR	tools/cycle238/runB.sh
+tools/cycle238/HASHES238.txt	7	srcscan238.sh	OK-DIR	tools/cycle238/srcscan238.sh
+tools/cycle238/HASHES238.txt	9	PREREG238.md	OK-DIR	tools/cycle238/PREREG238.md
+tools/cycle239/HASHES239.txt	1	PREREG239.md	OK-DIR	tools/cycle239/PREREG239.md
+tools/cycle239/HASHES239.txt	2	conway_table.py	OK-DIR	tools/cycle239/conway_table.py
+tools/cycle239/HASHES239.txt	3	keys239.bin	OK-DIR	tools/cycle239/keys239.bin
+tools/cycle239/HASHES239.txt	4	keys239.py	OK-DIR	tools/cycle239/keys239.py
+tools/cycle239/HASHES239.txt	5	keys239.tsv	OK-DIR	tools/cycle239/keys239.tsv
+tools/cycle239/HASHES239.txt	6	las_exact.py	OK-DIR	tools/cycle239/las_exact.py
+tools/cycle239/HASHES239.txt	7	mknull239.py	OK-DIR	tools/cycle239/mknull239.py
+tools/cycle239/HASHES239.txt	8	mw221.py	OK-DIR	tools/cycle239/mw221.py
+tools/cycle239/HASHES239.txt	9	nulls239.tsv	OK-DIR	tools/cycle239/nulls239.tsv
+tools/cycle239/HASHES239.txt	10	plant239.py	OK-DIR	tools/cycle239/plant239.py
+tools/cycle239/HASHES239.txt	11	plants239.tsv	OK-DIR	tools/cycle239/plants239.tsv
+tools/cycle239/HASHES239.txt	12	runA.sh	OK-DIR	tools/cycle239/runA.sh
+tools/cycle239/HASHES239.txt	13	runAll.sh	OK-DIR	tools/cycle239/runAll.sh
+tools/cycle239/HASHES239.txt	14	runP.sh	OK-DIR	tools/cycle239/runP.sh
+tools/cycle240/HASHES240.txt	1	gn235.c	MISSING	not in tree
+tools/cycle240/HASHES240.txt	2	check235.py	MISSING	not in tree
+tools/cycle240/HASHES240.txt	3	audit238.py	MISSING	not in tree
+tools/cycle240/HASHES240.txt	4	partial240.py	OK-DIR	tools/cycle240/partial240.py
+tools/cycle240/HASHES240.txt	5	ladder240.py	OK-DIR	tools/cycle240/ladder240.py
+tools/cycle240/HASHES240.txt	6	plant240.py	OK-DIR	tools/cycle240/plant240.py
+tools/cycle240/HASHES240.txt	7	mknull240.py	OK-DIR	tools/cycle240/mknull240.py
+tools/cycle240/HASHES240.txt	8	run240.sh	OK-DIR	tools/cycle240/run240.sh
+tools/cycle240/HASHES240.txt	9	analyze240.py	OK-DIR	tools/cycle240/analyze240.py
+tools/cycle240/HASHES240.txt	10	trace240.py	OK-DIR	tools/cycle240/trace240.py
+tools/cycle240/HASHES240.txt	11	plants240.tsv	OK-DIR	tools/cycle240/plants240.tsv
+tools/cycle240/HASHES240.txt	12	nulls240.tsv	OK-DIR	tools/cycle240/nulls240.tsv
+tools/cycle240/HASHES240.txt	13	keys233.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	14	qg.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	15	quadgrams.json	MISSING	not in tree
+tools/cycle240/HASHES240.txt	16	k123_eng.txt	MISSING	not in tree
+tools/cycle240/HASHES240.txt	17	summary232.json	MISSING	not in tree
+tools/cycle240/HASHES240.txt	18	summary235.json	MISSING	not in tree
+tools/cycle240/HASHES240.txt	19	alpha.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	20	bank.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	21	all.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	22	themed144.bin	MISSING	not in tree
+tools/cycle240/HASHES240.txt	23	k4.txt	MISSING	not in tree
+tools/cycle244/HASHES244.txt	1	h244.py	OK-DIR	tools/cycle244/h244.py
+tools/cycle244/HASHES244.txt	2	inf244.py	OK-DIR	tools/cycle244/inf244.py
+tools/cycle244/HASHES244.txt	3	mknull244.py	OK-DIR	tools/cycle244/mknull244.py
+tools/cycle244/HASHES244.txt	4	seat244.py	OK-DIR	tools/cycle244/seat244.py
+tools/cycle244/HASHES244.txt	5	sweep244.py	OK-DIR	tools/cycle244/sweep244.py
+tools/cycle244/HASHES244.txt	6	twin244.py	OK-DIR	tools/cycle244/twin244.py
+tools/cycle244/HASHES244.txt	7	run244.sh	OK-DIR	tools/cycle244/run244.sh
+tools/cycle244/HASHES244.txt	8	../../data/cycle244/nulls244.tsv	OK-DIR	data/cycle244/nulls244.tsv
+tools/cycle244/HASHES244.txt	9	rk243.c	MISSING	not in tree
+tools/cycle245/HASHES245.txt	1	tri245.py	OK-DIR	tools/cycle245/tri245.py
+tools/cycle245/HASHES245.txt	2	kc245.c	OK-DIR	tools/cycle245/kc245.c
+tools/cycle245/HASHES245.txt	3	run245.sh	OK-DIR	tools/cycle245/run245.sh
+tools/cycle245/HASHES245.txt	4	analyze245.py	OK-DIR	tools/cycle245/analyze245.py
+tools/cycle245/HASHES245.txt	5	proto.py	OK-DIR	tools/cycle245/proto.py
+tools/cycle245/HASHES245.txt	6	alpha.bin	MISSING	not in tree
+tools/cycle245/HASHES245.txt	7	themed144.bin	MISSING	not in tree
+tools/cycle245/HASHES245.txt	8	azka.bin	MISSING	not in tree
+tools/cycle245/HASHES245.txt	9	qg.bin	MISSING	not in tree
+tools/cycle245/HASHES245.txt	10	texts243.txt	MISSING	not in tree
+tools/cycle246/HASHES246.txt	1	ser246.py	OK-DIR	tools/cycle246/ser246.py
+tools/cycle246/HASHES246.txt	2	sa246.c	MISMATCH-HIST	tools/cycle246/sa246.c matched at 1572e97
+tools/cycle246/HASHES246.txt	3	partb246.py	OK-DIR	tools/cycle246/partb246.py
+tools/cycle246/HASHES246.txt	4	satstart.py	OK-DIR	tools/cycle246/satstart.py
+tools/cycle246/HASHES246.txt	5	gatet246.py	OK-DIR	tools/cycle246/gatet246.py
+tools/cycle246/HASHES246.txt	6	devplants.py	OK-DIR	tools/cycle246/devplants.py
+tools/cycle246/HASHES246.txt	7	run246.sh	OK-DIR	tools/cycle246/run246.sh
+tools/cycle246/HASHES246.txt	8	qg.bin	MISSING	not in tree
+tools/cycle246/HASHES246.txt	9	texts243.txt	MISSING	not in tree
+tools/cycle246/HASHES246.txt	10	tri245.py	MISSING	not in tree
+tools/cycle246/HASHES246.txt	12	sa246.c	OK-DIR	tools/cycle246/sa246.c
+tools/cycle246/HASHES246.txt	13	analyze246.py	OK-DIR	tools/cycle246/analyze246.py
+tools/cycle247/HASHES247.txt	1	null247.py	OK-DIR	tools/cycle247/null247.py
+tools/cycle247/HASHES247.txt	2	partb247.py	OK-DIR	tools/cycle247/partb247.py
+tools/cycle247/HASHES247.txt	3	memb247.py	OK-DIR	tools/cycle247/memb247.py
+tools/cycle247/HASHES247.txt	4	twin247.py	OK-DIR	tools/cycle247/twin247.py
+tools/cycle247/HASHES247.txt	5	val218.py	OK-DIR	tools/cycle247/val218.py
+tools/cycle247/HASHES247.txt	6	run247.sh	OK-DIR	tools/cycle247/run247.sh
+tools/cycle247/HASHES247.txt	8	sa247fix.c	OK-DIR	tools/cycle247/sa247fix.c
+tools/cycle248/HASHES248.txt	1	perms248.py	OK-DIR	tools/cycle248/perms248.py
+tools/cycle248/HASHES248.txt	2	sc248.c	OK-DIR	tools/cycle248/sc248.c
+tools/cycle248/HASHES248.txt	3	gen248.py	OK-DIR	tools/cycle248/gen248.py
+tools/cycle248/HASHES248.txt	4	perms248.bin	MISSING	not in tree
+tools/cycle248/HASHES248.txt	5	qg.bin	MISSING	not in tree
+tools/cycle248/HASHES248.txt	6	texts243.txt	MISSING	not in tree
+tools/cycle251/HASHES251.txt	1	PREREG251.md	OK-DIR	tools/cycle251/PREREG251.md
+tools/cycle251/HASHES251.txt	2	keys251.py	OK-DIR	tools/cycle251/keys251.py
+tools/cycle251/HASHES251.txt	3	plant251.py	OK-DIR	tools/cycle251/plant251.py
+tools/cycle251/HASHES251.txt	4	mknull251.py	OK-DIR	tools/cycle251/mknull251.py
+tools/cycle251/HASHES251.txt	5	plants251.tsv	OK-DIR	tools/cycle251/plants251.tsv
+tools/cycle251/HASHES251.txt	6	nulls251.tsv	OK-DIR	tools/cycle251/nulls251.tsv
+tools/cycle251/HASHES251.txt	7	runA.sh	OK-DIR	tools/cycle251/runA.sh
+tools/cycle251/HASHES251.txt	8	runP.sh	OK-DIR	tools/cycle251/runP.sh
+tools/cycle251/HASHES251.txt	9	runAll.sh	OK-DIR	tools/cycle251/runAll.sh
+tools/cycle251/HASHES251.txt	10	keys251.bin.gz	OK-DIR	tools/cycle251/keys251.bin.gz
+tools/cycle251/HASHES251.txt	11	keys251.tsv.gz	OK-DIR	tools/cycle251/keys251.tsv.gz
+tools/cycle251/HASHES251.txt	12	audit251.txt	OK-DIR	tools/cycle251/audit251.txt
+tools/cycle251/HASHES251.txt	13	../cycle217/gn217.c	OK-DIR	tools/cycle217/gn217.c
+tools/cycle252/HASHES252.txt	1	plants252.tsv	OK-DIR	tools/cycle252/plants252.tsv
+tools/cycle252/HASHES252.txt	2	nulls252.tsv	OK-DIR	tools/cycle252/nulls252.tsv
+tools/cycle252/HASHES252.txt	3	rest252.bin	MISSING	not in tree
+tools/cycle252/HASHES252.txt	4	smoke252.txt	OK-DIR	tools/cycle252/smoke252.txt
+tools/cycle252/HASHES252.txt	5	gn252.c	OK-DIR	tools/cycle252/gn252.c
+tools/cycle252/HASHES252.txt	6	gn217.c	MISSING	not in tree
+tools/cycle252/HASHES252.txt	7	check237.py	MISSING	not in tree
+tools/cycle252/HASHES252.txt	8	k4.txt	MISSING	not in tree
+tools/cycle252/HASHES252.txt	9	themed144.bin	MISSING	not in tree
+tools/cycle252/HASHES252.txt	10	bank.bin	MISSING	not in tree
+tools/cycle252/HASHES252.txt	11	all.bin	MISSING	not in tree
+tools/cycle252/HASHES252.txt	12	keys251.bin	MISSING	not in tree
+tools/cycle252/HASHES252.txt	13	runP.sh	OK-DIR	tools/cycle252/runP.sh
+tools/cycle252/HASHES252.txt	14	runA.sh	OK-DIR	tools/cycle252/runA.sh
+tools/cycle252/HASHES252.txt	15	runAll.sh	OK-DIR	tools/cycle252/runAll.sh
+tools/cycle252/HASHES252.txt	16	plant252.py	OK-DIR	tools/cycle252/plant252.py
+tools/cycle252/HASHES252.txt	17	mknull252.py	OK-DIR	tools/cycle252/mknull252.py
+tools/cycle252/HASHES252.txt	19	rest252.bin	MISSING	not in tree
+tools/cycle253/HASHES253.txt	1	fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle253/HASHES253.txt	2	posthoc253.py	OK-DIR	tools/cycle253/posthoc253.py
+tools/cycle253/HASHES253.txt	3	smoke253.txt	OK-DIR	tools/cycle253/smoke253.txt
+tools/cycle253/HASHES253.txt	4	null253_N1.npy	MISSING	not in tree
+tools/cycle253/HASHES253.txt	5	null253_N2.npy	MISSING	not in tree
+tools/cycle254/HASHES254.txt	1	sw254.c	OK-DIR	tools/cycle254/sw254.c
+tools/cycle254/HASHES254.txt	2	run254.sh	OK-DIR	tools/cycle254/run254.sh
+tools/cycle254/HASHES254.txt	3	plants254.py	OK-DIR	tools/cycle254/plants254.py
+tools/cycle254/HASHES254.txt	4	common254.py	OK-DIR	tools/cycle254/common254.py
+tools/cycle254/HASHES254.txt	5	analyze254.py	OK-DIR	tools/cycle254/analyze254.py
+tools/cycle254/HASHES254.txt	6	alpha.bin	MISSING	not in tree
+tools/cycle254/HASHES254.txt	7	themed144.bin	MISSING	not in tree
+tools/cycle255/HASHES255.txt	1	cn255.py	MISMATCH-HIST	tools/cycle255/cn255.py matched at 8adbc6a
+tools/cycle255/HASHES255.txt	2	run255.sh	OK-DIR	tools/cycle255/run255.sh
+tools/cycle255/HASHES255.txt	3	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle255/HASHES255.txt	4	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle255/HASHES255.txt	7	cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle255/HASHES255.txt	8	posthoc255.py (post hoc, descriptive)	MISSING	not in tree
+tools/cycle256/HASHES256.txt	1	au256.py	OK-DIR	tools/cycle256/au256.py
+tools/cycle256/HASHES256.txt	2	run256.sh	OK-DIR	tools/cycle256/run256.sh
+tools/cycle256/HASHES256.txt	3	../cycle255/cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle256/HASHES256.txt	4	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle256/HASHES256.txt	5	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle256/HASHES256.txt	7	posthoc256.py	OK-DIR	tools/cycle256/posthoc256.py
+tools/cycle257/HASHES257.txt	1	ld257.py	OK-DIR	tools/cycle257/ld257.py
+tools/cycle257/HASHES257.txt	2	run257.sh	OK-DIR	tools/cycle257/run257.sh
+tools/cycle257/HASHES257.txt	3	../cycle255/cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle257/HASHES257.txt	4	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle257/HASHES257.txt	5	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle257/HASHES257.txt	6	../../data/support/quadgrams.json	OK-DIR	data/support/quadgrams.json
+tools/cycle257/HASHES257.txt	8	../../ci/check_c257.py	OK-DIR	ci/check_c257.py
+tools/cycle258/HASHES258.txt	1	au258.py	OK-DIR	tools/cycle258/au258.py
+tools/cycle258/HASHES258.txt	2	run258.sh	OK-DIR	tools/cycle258/run258.sh
+tools/cycle258/HASHES258.txt	3	../cycle256/au256.py	OK-DIR	tools/cycle256/au256.py
+tools/cycle258/HASHES258.txt	4	../cycle255/cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle258/HASHES258.txt	5	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle258/HASHES258.txt	6	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle258/HASHES258.txt	8	../../ci/check_c258.py	OK-DIR	ci/check_c258.py
+tools/cycle259/HASHES259.txt	1	au259.py	OK-DIR	tools/cycle259/au259.py
+tools/cycle259/HASHES259.txt	2	run259.sh	OK-DIR	tools/cycle259/run259.sh
+tools/cycle259/HASHES259.txt	3	../cycle257/ld257.py	OK-DIR	tools/cycle257/ld257.py
+tools/cycle259/HASHES259.txt	4	../cycle255/cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle259/HASHES259.txt	5	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle259/HASHES259.txt	6	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle259/HASHES259.txt	7	../../data/support/quadgrams.json	OK-DIR	data/support/quadgrams.json
+tools/cycle259/HASHES259.txt	9	../../ci/check_c259.py	OK-DIR	ci/check_c259.py
+tools/cycle260/HASHES260.txt	1	pn260.py	OK-DIR	tools/cycle260/pn260.py
+tools/cycle260/HASHES260.txt	2	pn260.c	OK-DIR	tools/cycle260/pn260.c
+tools/cycle260/HASHES260.txt	3	run260.sh	OK-DIR	tools/cycle260/run260.sh
+tools/cycle260/HASHES260.txt	4	../../data/support/quadgrams.json	OK-DIR	data/support/quadgrams.json
+tools/cycle260/HASHES260.txt	5	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle260/HASHES260.txt	7	summ260.py	OK-DIR	tools/cycle260/summ260.py
+tools/cycle260/HASHES260.txt	9	../../ci/check_c260.py	OK-DIR	ci/check_c260.py
+tools/cycle261/HASHES261.txt	1	pc261.py	OK-DIR	tools/cycle261/pc261.py
+tools/cycle261/HASHES261.txt	2	pc261.c	OK-DIR	tools/cycle261/pc261.c
+tools/cycle261/HASHES261.txt	3	run261.sh	OK-DIR	tools/cycle261/run261.sh
+tools/cycle261/HASHES261.txt	4	smoke261.txt	OK-DIR	tools/cycle261/smoke261.txt
+tools/cycle261/HASHES261.txt	5	../cycle257/ld257.py	OK-DIR	tools/cycle257/ld257.py
+tools/cycle261/HASHES261.txt	6	../../data/support/qg.bin	OK-DIR	data/support/qg.bin
+tools/cycle262/HASHES262.txt	1	au262.py	OK-DIR	tools/cycle262/au262.py
+tools/cycle262/HASHES262.txt	2	ex262.c	OK-DIR	tools/cycle262/ex262.c
+tools/cycle262/HASHES262.txt	3	run262.sh	OK-DIR	tools/cycle262/run262.sh
+tools/cycle262/HASHES262.txt	4	smoke262.txt	OK-DIR	tools/cycle262/smoke262.txt
+tools/cycle262/HASHES262.txt	5	../cycle253/fp253.py	OK-DIR	tools/cycle253/fp253.py
+tools/cycle262/HASHES262.txt	6	../cycle255/cn255.py	OK-DIR	tools/cycle255/cn255.py
+tools/cycle262/HASHES262.txt	7	../../data/cycle262/support/null255.npz	OK-DIR	data/cycle262/support/null255.npz
+tools/cycle263/HASHES263.txt	1	pn263.py	OK-DIR	tools/cycle263/pn263.py
+tools/cycle263/HASHES263.txt	2	pn263.c	OK-DIR	tools/cycle263/pn263.c
+tools/cycle263/HASHES263.txt	3	run263.sh	OK-DIR	tools/cycle263/run263.sh
+tools/cycle263/HASHES263.txt	4	smoke263.txt	OK-DIR	tools/cycle263/smoke263.txt
+tools/cycle263/HASHES263.txt	5	../../data/support/quadgrams.json	OK-DIR	data/support/quadgrams.json
+tools/cycle263/HASHES263.txt	6	../cycle232/k123_eng.txt	OK-DIR	tools/cycle232/k123_eng.txt
+tools/cycle263/HASHES263.txt	8	PREREG263.md	OK-DIR	tools/cycle263/PREREG263.md
+tools/cycle263/HASHES263.txt	10	../../ci/check_c263.py	OK-DIR	ci/check_c263.py
+tools/cycle265/HASHES265.txt	1	PREREG265.md	OK-DIR	tools/cycle265/PREREG265.md
+tools/cycle265/HASHES265.txt	2	run265.sh	MISMATCH-HIST	tools/cycle265/run265.sh matched at 64cb172
+tools/cycle265/HASHES265.txt	3	val265.py	MISMATCH-HIST	tools/cycle265/val265.py matched at 64cb172
+tools/cycle265/HASHES265.txt	4	val265.py (post-run fix, cycle 265 deviations; the earlier line for this file is the frozen PREREG265 sha)	MISSING	not in tree
+tools/cycle265/HASHES265.txt	5	run265.sh (post-run fix, cycle 265 deviations; the earlier line for this file is the frozen PREREG265 sha)	MISSING	not in tree
+# totals MISMATCH-HIST=4 MISSING=76 OK-DIR=198 OK-ROOT=17 lists=34

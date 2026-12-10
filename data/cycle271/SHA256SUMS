@@ -1,0 +1,4 @@
+4f25bd0ced5edfdccd7591f8b9a9c39bf3dba578a0d8a80d2c0a9bd421410f9a  ./hashaudit271.tsv
+4770b81be1c951dca88c2b4d6dd73374754a66f7973e1a8fd23174b60f348836  ../../tools/cycle271/hashaudit271.py
+9f3127ae94ecb138249c6634a1477b3acd3b26bee6dd863ea710d61bce531784  ../../tools/cycle271/test_hashaudit271.py
+bcae585e220e698bd8aebf86df8ea758b7b89d6cf793254c878eeb97cffd8b97  ../../ci/recipes/c271.sh
