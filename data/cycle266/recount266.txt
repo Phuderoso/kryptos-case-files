@@ -1,0 +1,21 @@
+T2a K4 L 6 primers 2200 mismatch 0
+T2a K4 L 7 primers 2200 mismatch 0
+T2a NULL1 L 6 primers 2200 mismatch 0
+T2a NULL1 L 7 primers 2200 mismatch 0
+T2a NULL2 L 6 primers 2200 mismatch 0
+T2a NULL2 L 7 primers 2200 mismatch 0
+T2a P00 L 6 primers 2200 mismatch 0
+T2a P00 L 7 primers 2200 mismatch 0
+T2a P08 L 6 primers 2200 mismatch 0
+T2a P08 L 7 primers 2200 mismatch 0
+T2b K4 F lines 4246 python-infeasible 0
+T2c K4 bank ix 0 frames 20 python 22 gm266 22
+T2c K4 bank ix 1 frames 20 python 43 gm266 43
+T2c K4 all ix 0 frames 20 python 16 gm266 16
+T2c K4 all ix 1 frames 20 python 34 gm266 34
+T2c NULL1 bank ix 0 frames 20 python 6 gm266 6
+T2c NULL1 bank ix 1 frames 20 python 38 gm266 38
+T2c NULL1 all ix 0 frames 20 python 0 gm266 0
+T2c NULL1 all ix 1 frames 20 python 39 gm266 39
+T3 replay 3350 failures 0
+GATE_T PASS mismatches 0 replay_failures 0

@@ -1,0 +1,14 @@
+Wed Dec  9 16:53:12 MST 2026
+anneal configs 5222 todo 5222
+exit 124
+Wed Dec  9 17:03:12 MST 2026
+--- chunk 2 (ONLY=P,NULL)
+Wed Dec  9 17:03:24 MST 2026
+anneal configs 5222 todo 976
+anneal done
+exit 0
+Wed Dec  9 17:04:45 MST 2026
+--- deep
+deep configs 10 todo 10
+deep done
+exit 0

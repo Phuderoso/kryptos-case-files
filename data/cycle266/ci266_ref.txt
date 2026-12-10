@@ -1,0 +1,23 @@
+H K4 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H K4 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 2 frames_strict 0 frames_onee 1
+H K4 ix0 L4 frames 1 stride 1 primers 10000 strict 3 onee 134 frames_strict 1 frames_onee 1
+H K4 ix0 L5 frames 1 stride 1 primers 100000 strict 39 onee 1397 frames_strict 1 frames_onee 1
+H K4 ix0 L6 frames 1 stride 1 primers 1000000 strict 412 onee 16369 frames_strict 1 frames_onee 1
+P00 L6 true primer found
+P01 L6 true primer found
+P02 L6 true primer found
+P03 L6 true primer found
+P04 L6 true primer found
+P05 L6 true primer found
+P06 L6 true primer found
+P07 L6 true primer found
+P08 L7 true primer found
+P09 L7 true primer found
+P10 L7 true primer found
+P11 L7 true primer found
+P12 L7 true primer found
+P13 L7 true primer found
+P14 L7 true primer found
+P15 L7 true primer found
+python recount K4 L6 300 primers mismatches 0 ; F lines 412
+replay deep texts 10 failures 0

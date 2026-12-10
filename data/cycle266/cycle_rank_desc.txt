@@ -1,0 +1,7 @@
+K4 edges 24 nodes 27 components 5 cycle_rank 2 distinct_carved 14
+NULL1 edges 24 nodes 28 components 4 cycle_rank 0 distinct_carved 15
+NULL2 edges 24 nodes 31 components 7 cycle_rank 0 distinct_carved 18
+NULL3 edges 24 nodes 29 components 5 cycle_rank 0 distinct_carved 16
+NULL4 edges 24 nodes 29 components 6 cycle_rank 1 distinct_carved 16
+NULL5 edges 24 nodes 31 components 7 cycle_rank 0 distinct_carved 18
+NULL6 edges 24 nodes 30 components 6 cycle_rank 0 distinct_carved 17

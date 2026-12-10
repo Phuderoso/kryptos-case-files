@@ -1,0 +1,290 @@
+H K4 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H K4 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 2 frames_strict 0 frames_onee 1
+H K4 ix0 L4 frames 1 stride 1 primers 10000 strict 3 onee 134 frames_strict 1 frames_onee 1
+H K4 ix0 L5 frames 1 stride 1 primers 100000 strict 39 onee 1397 frames_strict 1 frames_onee 1
+END K4
+H K4 ix0 L6 frames 1 stride 1 primers 1000000 strict 412 onee 16369 frames_strict 1 frames_onee 1
+H K4 ix0 L7 frames 1 stride 1 primers 10000000 strict 3834 onee 162308 frames_strict 1 frames_onee 1
+END K4
+H K4 ix0 L8 frames 1 stride 1 primers 100000000 strict 41178 onee -1 frames_strict 1 frames_onee -1
+END K4
+H NULL1 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 2 frames_strict 0 frames_onee 1
+H NULL1 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 66 frames_strict 0 frames_onee 1
+H NULL1 ix0 L4 frames 1 stride 1 primers 10000 strict 43 onee 641 frames_strict 1 frames_onee 1
+H NULL1 ix0 L5 frames 1 stride 1 primers 100000 strict 325 onee 6139 frames_strict 1 frames_onee 1
+END NULL1
+H NULL1 ix0 L6 frames 1 stride 1 primers 1000000 strict 4746 onee 79748 frames_strict 1 frames_onee 1
+H NULL1 ix0 L7 frames 1 stride 1 primers 10000000 strict 42248 onee 737287 frames_strict 1 frames_onee 1
+END NULL1
+H NULL1 ix0 L8 frames 1 stride 1 primers 100000000 strict 402955 onee -1 frames_strict 1 frames_onee -1
+END NULL1
+H NULL2 ix0 L2 frames 1 stride 1 primers 100 strict 2 onee 16 frames_strict 1 frames_onee 1
+H NULL2 ix0 L3 frames 1 stride 1 primers 1000 strict 54 onee 342 frames_strict 1 frames_onee 1
+H NULL2 ix0 L4 frames 1 stride 1 primers 10000 strict 486 onee 2832 frames_strict 1 frames_onee 1
+H NULL2 ix0 L5 frames 1 stride 1 primers 100000 strict 4995 onee 31279 frames_strict 1 frames_onee 1
+END NULL2
+H NULL2 ix0 L6 frames 1 stride 1 primers 1000000 strict 52838 onee 314416 frames_strict 1 frames_onee 1
+H NULL2 ix0 L7 frames 1 stride 1 primers 10000000 strict 514980 onee 3129380 frames_strict 1 frames_onee 1
+END NULL2
+H NULL2 ix0 L8 frames 1 stride 1 primers 100000000 strict 4951719 onee -1 frames_strict 1 frames_onee -1
+END NULL2
+H NULL3 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 4 frames_strict 0 frames_onee 1
+H NULL3 ix0 L3 frames 1 stride 1 primers 1000 strict 30 onee 197 frames_strict 1 frames_onee 1
+H NULL3 ix0 L4 frames 1 stride 1 primers 10000 strict 108 onee 1161 frames_strict 1 frames_onee 1
+H NULL3 ix0 L5 frames 1 stride 1 primers 100000 strict 1586 onee 14784 frames_strict 1 frames_onee 1
+END NULL3
+H NULL3 ix0 L6 frames 1 stride 1 primers 1000000 strict 14139 onee 139416 frames_strict 1 frames_onee 1
+H NULL3 ix0 L7 frames 1 stride 1 primers 10000000 strict 145114 onee 1413239 frames_strict 1 frames_onee 1
+END NULL3
+H NULL3 ix0 L8 frames 1 stride 1 primers 100000000 strict 1438521 onee -1 frames_strict 1 frames_onee -1
+END NULL3
+H NULL4 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 4 frames_strict 0 frames_onee 1
+H NULL4 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 118 frames_strict 0 frames_onee 1
+H NULL4 ix0 L4 frames 1 stride 1 primers 10000 strict 8 onee 603 frames_strict 1 frames_onee 1
+H NULL4 ix0 L5 frames 1 stride 1 primers 100000 strict 93 onee 8684 frames_strict 1 frames_onee 1
+END NULL4
+H NULL4 ix0 L6 frames 1 stride 1 primers 1000000 strict 929 onee 80677 frames_strict 1 frames_onee 1
+H NULL4 ix0 L7 frames 1 stride 1 primers 10000000 strict 8978 onee 805540 frames_strict 1 frames_onee 1
+END NULL4
+H NULL4 ix0 L8 frames 1 stride 1 primers 100000000 strict 91342 onee -1 frames_strict 1 frames_onee -1
+END NULL4
+H NULL5 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 18 frames_strict 0 frames_onee 1
+H NULL5 ix0 L3 frames 1 stride 1 primers 1000 strict 87 onee 329 frames_strict 1 frames_onee 1
+H NULL5 ix0 L4 frames 1 stride 1 primers 10000 strict 708 onee 3143 frames_strict 1 frames_onee 1
+H NULL5 ix0 L5 frames 1 stride 1 primers 100000 strict 6129 onee 31228 frames_strict 1 frames_onee 1
+END NULL5
+H NULL5 ix0 L6 frames 1 stride 1 primers 1000000 strict 63494 onee 313854 frames_strict 1 frames_onee 1
+H NULL5 ix0 L7 frames 1 stride 1 primers 10000000 strict 652573 onee 3156117 frames_strict 1 frames_onee 1
+END NULL5
+H NULL5 ix0 L8 frames 1 stride 1 primers 100000000 strict 6348976 onee -1 frames_strict 1 frames_onee -1
+END NULL5
+H NULL6 ix0 L2 frames 1 stride 1 primers 100 strict 2 onee 20 frames_strict 1 frames_onee 1
+H NULL6 ix0 L3 frames 1 stride 1 primers 1000 strict 37 onee 272 frames_strict 1 frames_onee 1
+H NULL6 ix0 L4 frames 1 stride 1 primers 10000 strict 161 onee 1592 frames_strict 1 frames_onee 1
+H NULL6 ix0 L5 frames 1 stride 1 primers 100000 strict 1784 onee 17790 frames_strict 1 frames_onee 1
+END NULL6
+H NULL6 ix0 L6 frames 1 stride 1 primers 1000000 strict 17083 onee 179390 frames_strict 1 frames_onee 1
+H NULL6 ix0 L7 frames 1 stride 1 primers 10000000 strict 173407 onee 1775736 frames_strict 1 frames_onee 1
+END NULL6
+H NULL6 ix0 L8 frames 1 stride 1 primers 100000000 strict 1747752 onee -1 frames_strict 1 frames_onee -1
+END NULL6
+H P00 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 8 frames_strict 0 frames_onee 1
+H P00 ix0 L3 frames 1 stride 1 primers 1000 strict 12 onee 273 frames_strict 1 frames_onee 1
+H P00 ix0 L4 frames 1 stride 1 primers 10000 strict 154 onee 2472 frames_strict 1 frames_onee 1
+H P00 ix0 L5 frames 1 stride 1 primers 100000 strict 818 onee 24060 frames_strict 1 frames_onee 1
+END P00
+H P00 ix0 L6 frames 1 stride 1 primers 1000000 strict 7860 onee 236795 frames_strict 1 frames_onee 1
+H P00 ix0 L7 frames 1 stride 1 primers 10000000 strict 78994 onee 2525177 frames_strict 1 frames_onee 1
+END P00
+H P01 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P01 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P01 ix0 L4 frames 1 stride 1 primers 10000 strict 4 onee 140 frames_strict 1 frames_onee 1
+H P01 ix0 L5 frames 1 stride 1 primers 100000 strict 0 onee 1354 frames_strict 0 frames_onee 1
+END P01
+H P01 ix0 L6 frames 1 stride 1 primers 1000000 strict 532 onee 14163 frames_strict 1 frames_onee 1
+H P01 ix0 L7 frames 1 stride 1 primers 10000000 strict 6203 onee 157638 frames_strict 1 frames_onee 1
+END P01
+H P02 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P02 ix0 L3 frames 1 stride 1 primers 1000 strict 1 onee 51 frames_strict 1 frames_onee 1
+H P02 ix0 L4 frames 1 stride 1 primers 10000 strict 20 onee 531 frames_strict 1 frames_onee 1
+H P02 ix0 L5 frames 1 stride 1 primers 100000 strict 401 onee 6000 frames_strict 1 frames_onee 1
+END P02
+H P02 ix0 L6 frames 1 stride 1 primers 1000000 strict 3782 onee 62841 frames_strict 1 frames_onee 1
+H P02 ix0 L7 frames 1 stride 1 primers 10000000 strict 39272 onee 630084 frames_strict 1 frames_onee 1
+END P02
+H P03 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P03 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P03 ix0 L4 frames 1 stride 1 primers 10000 strict 0 onee 12 frames_strict 0 frames_onee 1
+H P03 ix0 L5 frames 1 stride 1 primers 100000 strict 0 onee 75 frames_strict 0 frames_onee 1
+END P03
+H P03 ix0 L6 frames 1 stride 1 primers 1000000 strict 23 onee 1021 frames_strict 1 frames_onee 1
+H P03 ix0 L7 frames 1 stride 1 primers 10000000 strict 208 onee 10974 frames_strict 1 frames_onee 1
+END P03
+H P04 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P04 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P04 ix0 L4 frames 1 stride 1 primers 10000 strict 0 onee 63 frames_strict 0 frames_onee 1
+H P04 ix0 L5 frames 1 stride 1 primers 100000 strict 52 onee 959 frames_strict 1 frames_onee 1
+END P04
+H P04 ix0 L6 frames 1 stride 1 primers 1000000 strict 219 onee 8118 frames_strict 1 frames_onee 1
+H P04 ix0 L7 frames 1 stride 1 primers 10000000 strict 2229 onee 77516 frames_strict 1 frames_onee 1
+END P04
+H P05 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 6 frames_strict 0 frames_onee 1
+H P05 ix0 L3 frames 1 stride 1 primers 1000 strict 9 onee 162 frames_strict 1 frames_onee 1
+H P05 ix0 L4 frames 1 stride 1 primers 10000 strict 82 onee 1136 frames_strict 1 frames_onee 1
+H P05 ix0 L5 frames 1 stride 1 primers 100000 strict 759 onee 11950 frames_strict 1 frames_onee 1
+END P05
+H P05 ix0 L6 frames 1 stride 1 primers 1000000 strict 9081 onee 128985 frames_strict 1 frames_onee 1
+H P05 ix0 L7 frames 1 stride 1 primers 10000000 strict 87024 onee 1275954 frames_strict 1 frames_onee 1
+END P05
+H P06 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P06 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P06 ix0 L4 frames 1 stride 1 primers 10000 strict 0 onee 33 frames_strict 0 frames_onee 1
+H P06 ix0 L5 frames 1 stride 1 primers 100000 strict 12 onee 397 frames_strict 1 frames_onee 1
+END P06
+H P06 ix0 L6 frames 1 stride 1 primers 1000000 strict 96 onee 3309 frames_strict 1 frames_onee 1
+H P06 ix0 L7 frames 1 stride 1 primers 10000000 strict 1075 onee 40102 frames_strict 1 frames_onee 1
+END P06
+H P07 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P07 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 40 frames_strict 0 frames_onee 1
+H P07 ix0 L4 frames 1 stride 1 primers 10000 strict 16 onee 492 frames_strict 1 frames_onee 1
+H P07 ix0 L5 frames 1 stride 1 primers 100000 strict 133 onee 3022 frames_strict 1 frames_onee 1
+END P07
+H P07 ix0 L6 frames 1 stride 1 primers 1000000 strict 1075 onee 34005 frames_strict 1 frames_onee 1
+H P07 ix0 L7 frames 1 stride 1 primers 10000000 strict 12734 onee 338700 frames_strict 1 frames_onee 1
+END P07
+H P08 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P08 ix0 L3 frames 1 stride 1 primers 1000 strict 3 onee 54 frames_strict 1 frames_onee 1
+H P08 ix0 L4 frames 1 stride 1 primers 10000 strict 4 onee 337 frames_strict 1 frames_onee 1
+H P08 ix0 L5 frames 1 stride 1 primers 100000 strict 102 onee 3245 frames_strict 1 frames_onee 1
+END P08
+H P08 ix0 L6 frames 1 stride 1 primers 1000000 strict 996 onee 35575 frames_strict 1 frames_onee 1
+H P08 ix0 L7 frames 1 stride 1 primers 10000000 strict 9231 onee 353546 frames_strict 1 frames_onee 1
+END P08
+H P09 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P09 ix0 L3 frames 1 stride 1 primers 1000 strict 2 onee 44 frames_strict 1 frames_onee 1
+H P09 ix0 L4 frames 1 stride 1 primers 10000 strict 3 onee 403 frames_strict 1 frames_onee 1
+H P09 ix0 L5 frames 1 stride 1 primers 100000 strict 45 onee 2874 frames_strict 1 frames_onee 1
+END P09
+H P09 ix0 L6 frames 1 stride 1 primers 1000000 strict 659 onee 35631 frames_strict 1 frames_onee 1
+H P09 ix0 L7 frames 1 stride 1 primers 10000000 strict 7089 onee 338394 frames_strict 1 frames_onee 1
+END P09
+H P10 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 4 frames_strict 0 frames_onee 1
+H P10 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 56 frames_strict 0 frames_onee 1
+H P10 ix0 L4 frames 1 stride 1 primers 10000 strict 25 onee 804 frames_strict 1 frames_onee 1
+H P10 ix0 L5 frames 1 stride 1 primers 100000 strict 600 onee 9300 frames_strict 1 frames_onee 1
+END P10
+H P10 ix0 L6 frames 1 stride 1 primers 1000000 strict 4284 onee 90013 frames_strict 1 frames_onee 1
+H P10 ix0 L7 frames 1 stride 1 primers 10000000 strict 45709 onee 906684 frames_strict 1 frames_onee 1
+END P10
+H P11 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 3 frames_strict 0 frames_onee 1
+H P11 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P11 ix0 L4 frames 1 stride 1 primers 10000 strict 0 onee 57 frames_strict 0 frames_onee 1
+H P11 ix0 L5 frames 1 stride 1 primers 100000 strict 30 onee 818 frames_strict 1 frames_onee 1
+END P11
+H P11 ix0 L6 frames 1 stride 1 primers 1000000 strict 275 onee 7816 frames_strict 1 frames_onee 1
+H P11 ix0 L7 frames 1 stride 1 primers 10000000 strict 2765 onee 80226 frames_strict 1 frames_onee 1
+END P11
+H P12 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 2 frames_strict 0 frames_onee 1
+H P12 ix0 L3 frames 1 stride 1 primers 1000 strict 20 onee 101 frames_strict 1 frames_onee 1
+H P12 ix0 L4 frames 1 stride 1 primers 10000 strict 26 onee 583 frames_strict 1 frames_onee 1
+H P12 ix0 L5 frames 1 stride 1 primers 100000 strict 366 onee 6838 frames_strict 1 frames_onee 1
+END P12
+H P12 ix0 L6 frames 1 stride 1 primers 1000000 strict 3464 onee 69260 frames_strict 1 frames_onee 1
+H P12 ix0 L7 frames 1 stride 1 primers 10000000 strict 36077 onee 697970 frames_strict 1 frames_onee 1
+END P12
+H P13 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P13 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 32 frames_strict 0 frames_onee 1
+H P13 ix0 L4 frames 1 stride 1 primers 10000 strict 17 onee 326 frames_strict 1 frames_onee 1
+H P13 ix0 L5 frames 1 stride 1 primers 100000 strict 132 onee 3062 frames_strict 1 frames_onee 1
+END P13
+H P13 ix0 L6 frames 1 stride 1 primers 1000000 strict 1105 onee 25992 frames_strict 1 frames_onee 1
+H P13 ix0 L7 frames 1 stride 1 primers 10000000 strict 11285 onee 263758 frames_strict 1 frames_onee 1
+END P13
+H P14 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P14 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 22 frames_strict 0 frames_onee 1
+H P14 ix0 L4 frames 1 stride 1 primers 10000 strict 12 onee 240 frames_strict 1 frames_onee 1
+H P14 ix0 L5 frames 1 stride 1 primers 100000 strict 93 onee 1930 frames_strict 1 frames_onee 1
+END P14
+H P14 ix0 L6 frames 1 stride 1 primers 1000000 strict 637 onee 19601 frames_strict 1 frames_onee 1
+H P14 ix0 L7 frames 1 stride 1 primers 10000000 strict 7100 onee 191561 frames_strict 1 frames_onee 1
+END P14
+H P15 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P15 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 10 frames_strict 0 frames_onee 1
+H P15 ix0 L4 frames 1 stride 1 primers 10000 strict 9 onee 161 frames_strict 1 frames_onee 1
+H P15 ix0 L5 frames 1 stride 1 primers 100000 strict 38 onee 1598 frames_strict 1 frames_onee 1
+END P15
+H P15 ix0 L6 frames 1 stride 1 primers 1000000 strict 717 onee 19044 frames_strict 1 frames_onee 1
+H P15 ix0 L7 frames 1 stride 1 primers 10000000 strict 7045 onee 203907 frames_strict 1 frames_onee 1
+END P15
+H P16 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P16 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 4 frames_strict 0 frames_onee 1
+H P16 ix0 L4 frames 1 stride 1 primers 10000 strict 0 onee 4 frames_strict 0 frames_onee 1
+H P16 ix0 L5 frames 1 stride 1 primers 100000 strict 8 onee 63 frames_strict 1 frames_onee 1
+END P16
+H P16 ix0 L6 frames 1 stride 1 primers 1000000 strict 3 onee 421 frames_strict 1 frames_onee 1
+H P16 ix0 L7 frames 1 stride 1 primers 10000000 strict 40 onee 3476 frames_strict 1 frames_onee 1
+END P16
+H P17 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 0 frames_strict 0 frames_onee 0
+H P17 ix0 L3 frames 1 stride 1 primers 1000 strict 0 onee 6 frames_strict 0 frames_onee 1
+H P17 ix0 L4 frames 1 stride 1 primers 10000 strict 23 onee 115 frames_strict 1 frames_onee 1
+H P17 ix0 L5 frames 1 stride 1 primers 100000 strict 7 onee 347 frames_strict 1 frames_onee 1
+END P17
+H P17 ix0 L6 frames 1 stride 1 primers 1000000 strict 84 onee 4704 frames_strict 1 frames_onee 1
+H P17 ix0 L7 frames 1 stride 1 primers 10000000 strict 611 onee 45001 frames_strict 1 frames_onee 1
+END P17
+H P18 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 14 frames_strict 0 frames_onee 1
+H P18 ix0 L3 frames 1 stride 1 primers 1000 strict 65 onee 393 frames_strict 1 frames_onee 1
+H P18 ix0 L4 frames 1 stride 1 primers 10000 strict 770 onee 3169 frames_strict 1 frames_onee 1
+H P18 ix0 L5 frames 1 stride 1 primers 100000 strict 8008 onee 34402 frames_strict 1 frames_onee 1
+END P18
+H P18 ix0 L6 frames 1 stride 1 primers 1000000 strict 89204 onee 363468 frames_strict 1 frames_onee 1
+H P18 ix0 L7 frames 1 stride 1 primers 10000000 strict 875837 onee 3621064 frames_strict 1 frames_onee 1
+END P18
+H P19 ix0 L2 frames 1 stride 1 primers 100 strict 0 onee 2 frames_strict 0 frames_onee 1
+H P19 ix0 L3 frames 1 stride 1 primers 1000 strict 2 onee 61 frames_strict 1 frames_onee 1
+H P19 ix0 L4 frames 1 stride 1 primers 10000 strict 53 onee 1021 frames_strict 1 frames_onee 1
+H P19 ix0 L5 frames 1 stride 1 primers 100000 strict 473 onee 8080 frames_strict 1 frames_onee 1
+END P19
+H P19 ix0 L6 frames 1 stride 1 primers 1000000 strict 6152 onee 94958 frames_strict 1 frames_onee 1
+H P19 ix0 L7 frames 1 stride 1 primers 10000000 strict 64189 onee 1024253 frames_strict 1 frames_onee 1
+END P19
+H P00 ix0 L6 frames 1 stride 1 primers 1000000 strict 7860 onee 236795 frames_strict 1 frames_onee 1
+H P00 ix0 L7 frames 1 stride 1 primers 10000000 strict 78994 onee 2525177 frames_strict 1 frames_onee 1
+END P00
+H P01 ix0 L6 frames 1 stride 1 primers 1000000 strict 532 onee 14163 frames_strict 1 frames_onee 1
+H P01 ix0 L7 frames 1 stride 1 primers 10000000 strict 6203 onee 157638 frames_strict 1 frames_onee 1
+END P01
+H P02 ix0 L6 frames 1 stride 1 primers 1000000 strict 3782 onee 62841 frames_strict 1 frames_onee 1
+H P02 ix0 L7 frames 1 stride 1 primers 10000000 strict 39272 onee 630084 frames_strict 1 frames_onee 1
+END P02
+H P03 ix0 L6 frames 1 stride 1 primers 1000000 strict 23 onee 1021 frames_strict 1 frames_onee 1
+H P03 ix0 L7 frames 1 stride 1 primers 10000000 strict 208 onee 10974 frames_strict 1 frames_onee 1
+END P03
+H P04 ix0 L6 frames 1 stride 1 primers 1000000 strict 219 onee 8118 frames_strict 1 frames_onee 1
+H P04 ix0 L7 frames 1 stride 1 primers 10000000 strict 2229 onee 77516 frames_strict 1 frames_onee 1
+END P04
+H P05 ix0 L6 frames 1 stride 1 primers 1000000 strict 9081 onee 128985 frames_strict 1 frames_onee 1
+H P05 ix0 L7 frames 1 stride 1 primers 10000000 strict 87024 onee 1275954 frames_strict 1 frames_onee 1
+END P05
+H P06 ix0 L6 frames 1 stride 1 primers 1000000 strict 96 onee 3309 frames_strict 1 frames_onee 1
+H P06 ix0 L7 frames 1 stride 1 primers 10000000 strict 1075 onee 40102 frames_strict 1 frames_onee 1
+END P06
+H P07 ix0 L6 frames 1 stride 1 primers 1000000 strict 1075 onee 34005 frames_strict 1 frames_onee 1
+H P07 ix0 L7 frames 1 stride 1 primers 10000000 strict 12734 onee 338700 frames_strict 1 frames_onee 1
+END P07
+H P08 ix0 L6 frames 1 stride 1 primers 1000000 strict 996 onee 35575 frames_strict 1 frames_onee 1
+H P08 ix0 L7 frames 1 stride 1 primers 10000000 strict 9231 onee 353546 frames_strict 1 frames_onee 1
+END P08
+H P09 ix0 L6 frames 1 stride 1 primers 1000000 strict 659 onee 35631 frames_strict 1 frames_onee 1
+H P09 ix0 L7 frames 1 stride 1 primers 10000000 strict 7089 onee 338394 frames_strict 1 frames_onee 1
+END P09
+H P10 ix0 L6 frames 1 stride 1 primers 1000000 strict 4284 onee 90013 frames_strict 1 frames_onee 1
+H P10 ix0 L7 frames 1 stride 1 primers 10000000 strict 45709 onee 906684 frames_strict 1 frames_onee 1
+END P10
+H P11 ix0 L6 frames 1 stride 1 primers 1000000 strict 275 onee 7816 frames_strict 1 frames_onee 1
+H P11 ix0 L7 frames 1 stride 1 primers 10000000 strict 2765 onee 80226 frames_strict 1 frames_onee 1
+END P11
+H P12 ix0 L6 frames 1 stride 1 primers 1000000 strict 3464 onee 69260 frames_strict 1 frames_onee 1
+H P12 ix0 L7 frames 1 stride 1 primers 10000000 strict 36077 onee 697970 frames_strict 1 frames_onee 1
+END P12
+H P13 ix0 L6 frames 1 stride 1 primers 1000000 strict 1105 onee 25992 frames_strict 1 frames_onee 1
+H P13 ix0 L7 frames 1 stride 1 primers 10000000 strict 11285 onee 263758 frames_strict 1 frames_onee 1
+END P13
+H P14 ix0 L6 frames 1 stride 1 primers 1000000 strict 637 onee 19601 frames_strict 1 frames_onee 1
+H P14 ix0 L7 frames 1 stride 1 primers 10000000 strict 7100 onee 191561 frames_strict 1 frames_onee 1
+END P14
+H P15 ix0 L6 frames 1 stride 1 primers 1000000 strict 717 onee 19044 frames_strict 1 frames_onee 1
+H P15 ix0 L7 frames 1 stride 1 primers 10000000 strict 7045 onee 203907 frames_strict 1 frames_onee 1
+END P15
+H P16 ix0 L6 frames 1 stride 1 primers 1000000 strict 3 onee 421 frames_strict 1 frames_onee 1
+H P16 ix0 L7 frames 1 stride 1 primers 10000000 strict 40 onee 3476 frames_strict 1 frames_onee 1
+END P16
+H P17 ix0 L6 frames 1 stride 1 primers 1000000 strict 84 onee 4704 frames_strict 1 frames_onee 1
+H P17 ix0 L7 frames 1 stride 1 primers 10000000 strict 611 onee 45001 frames_strict 1 frames_onee 1
+END P17
+H P18 ix0 L6 frames 1 stride 1 primers 1000000 strict 89204 onee 363468 frames_strict 1 frames_onee 1
+H P18 ix0 L7 frames 1 stride 1 primers 10000000 strict 875837 onee 3621064 frames_strict 1 frames_onee 1
+END P18
+H P19 ix0 L6 frames 1 stride 1 primers 1000000 strict 6152 onee 94958 frames_strict 1 frames_onee 1
+H P19 ix0 L7 frames 1 stride 1 primers 10000000 strict 64189 onee 1024253 frames_strict 1 frames_onee 1
+END P19

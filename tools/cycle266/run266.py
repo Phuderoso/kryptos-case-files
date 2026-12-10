@@ -66,6 +66,9 @@ elif stage in ('anneal', 'deep'):
     for f in glob.glob(os.path.join(OUT, pref + '*.txt')):
         have |= {l.split()[1] for l in open(f) if l.startswith('S ')}
     todo = [c for c in cfg if c[2] not in have]
+    if os.environ.get('ONLY'):   # resume filter for a chunk (e.g. ONLY=P,_L6_): results do not depend on order (per-config seeds)
+        keys = os.environ['ONLY'].split(',')
+        todo = [c for c in todo if any(c[2].startswith(k) if k.endswith('P') or k == 'P' else k in c[2] for k in keys)]
     print(stage, 'configs', len(cfg), 'todo', len(todo), flush=True)
     by = {}
     for c in todo: by.setdefault(c[1], []).append(c)
