@@ -3,7 +3,7 @@
 (unchanged), reruns K4's direct census at L 2-6 (strict and one-error) and the 16 direct plants' census at their L (true primer
 must be in the F lines), then the pure-Python recount (check266.py) of 300 random L 6 primers on K4 against gm266, and the replay
 of K4's ten deep-stage texts (data/cycle266/deep266.txt). Frames (bank.bin / all.bin), L 7-8, the annealer and the nulls: hash
-only (data/cycle266/SHA256SUMS). Output must equal data/cycle266/ci266_ref.txt."""
+only (data/cycle266/SHA256SUMS.raw; committed files: data/cycle266/SHA256SUMS). Output must equal data/cycle266/ci266_ref.txt."""
 import os, random, subprocess, sys, tempfile
 R = os.path.abspath(sys.argv[1]); T = os.path.join(R, 'tools', 'cycle266'); sys.path.insert(0, T)
 import check266 as C

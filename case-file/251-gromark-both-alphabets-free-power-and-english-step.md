@@ -75,3 +75,6 @@ Not decided: direct L 3 one-error and L ≥ 4 (the cribs pass K4 at the null rat
 
 ## Reproduce
 `gcc -O3 -march=native -fopenmp -o gm266 tools/cycle266/gm266.c -lm`; `python3 tools/cycle266/mk266.py k4.txt carter1.txt bank.bin all.bin`; then `run266.py SUP OUT census|frames|anneal|deep`, `analyze266.py`, `recount266.py`, `pack266.py`. SUP holds k4.txt, qg.bin, bank.bin, all.bin, the two tsv files and the binary. CI: `ci/recipes/c266.sh` (reduced).
+
+## Addendum (cycle 267) — Adendo 2026-12-10: SHA256SUMS split into committed and raw lists
+The text above is kept as written. As published in cycle 266, `data/cycle266/SHA256SUMS` had 179 lines and 163 of them pointed to `raw/out/…`, raw outputs that were never committed, so a plain `sha256sum -c` failed (16 OK, 163 unreadable). The file is now split, with every hash copied unchanged: `data/cycle266/SHA256SUMS` lists only the 16 committed files (`sha256sum -c`: 16 OK), and `data/cycle266/SHA256SUMS.raw` keeps the 163 out-of-repo hashes as a record only (its header says they are not in the repo and cannot be checked with `-c`). No data file, number or label of this case changes (data unchanged). Found by Firefly after the cycle 266 merge; CORRECTIONS row 31. Comments in `ci/recipes/c266.sh`, `ci/check_c266.py` and `ci/reduced.yaml` now point to both files; the reduced repro output is unchanged.

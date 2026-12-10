@@ -44,6 +44,8 @@ CORR_TARGET = [
     ("238", "Addendum (cycle 262", "238"),
     ("219", "Addendum (cycle 265", "219"),
     ("220", "Addendum (cycle 265", "220"),
+    ("228", "Addendum (cycle 267", "228"),
+    ("251", "Addendum (cycle 267", "251"),
 ]
 HOUSE_PATH = re.compile(r"(?:/hom[e]/bo[x]|/workspac[e])[^\s,;)`]*")
 

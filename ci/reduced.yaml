@@ -190,7 +190,7 @@ cycles:
     seeds: {plants: 209942}
     cells: "K4 direct census L 2-6 strict / one-error, the 16 direct plants' true primers, Python recount of 300 L 6 primers and replay of the 10 deep-stage texts (ci/check_c266.py; gm266.c and check266.py unchanged)"
     expected: "ci266.txt identical to data/cycle266/ci266_ref.txt (diff)"
-    notes: "~10-30 s. Needs gcc with OpenMP and python3. Frames (bank.bin / all.bin), L 7-8, annealer runs (qg.bin), nulls (209943-209948) and pool draws (209949): hash only (data/cycle266/SHA256SUMS)."
+    notes: "~10-30 s. Needs gcc with OpenMP and python3. Frames (bank.bin / all.bin), L 7-8, annealer runs (qg.bin), nulls (209943-209948) and pool draws (209949): hash only (data/cycle266/SHA256SUMS.raw; committed files in data/cycle266/SHA256SUMS)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}
