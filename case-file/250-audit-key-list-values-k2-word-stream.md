@@ -94,3 +94,6 @@ Their "partly tested" describes their coverage. On ours, two items are covered e
 
 ## Run
 `setsid timeout 300 ./run265.sh OUTDIR LISTDIR`, single-threaded: 139 s wall (16:41:25–16:43:44 MST). CI: `bash ci/recipes/c265.sh` (≈ 2.5 min, the full audit in CI mode against the committed digests; the coverage cross-check is hash only). Seeds 209938–209940; **next free seed 209941**.
+
+## Addendum (cycle 270, case 253): I-521 done
+The 2,064 corrected windows were re-derived from case 02 (0 mismatches) and rerun in [case 253](253-corrected-k2-word-length-windows-rerun.md): K4 0 hits in direct, bank and all.bin (`EXACT-EXCL`), Part Q `NO-SIGNAL`. The re-scoped cells of cases 219 / 220 are now covered by the rerun.
