@@ -47,3 +47,6 @@ it); two-digit groups only (no triples, no hex/byte regrouping, no A1Z26 with va
 alphabet sets and transposition families; no two-error tolerance. A successful planted gate validates recovery within this scope only.
 
 **Addendum (cycle 219).** The Voynich desk's independent recount of this case agrees with it; verified against the repo and filed in [case 205](205-columnar-w9-w10-one-error-audit.md) Part A (caveat: she had seen the git log subjects, so not fully blind).
+
+## Addendum (cycle 267b) — Adendo 2026-12-10: SHA256SUMS path of plants217.tsv
+The text above is kept as written. As published in cycle 217, `data/cycle217/SHA256SUMS` (7 lines) listed `plants217.tsv` in its own folder, but the file was committed as `plants/plants217.tsv` from cycle 217 on (same hash), so `sha256sum -c` gave 6 OK and 1 unreadable. The path is now `plants/plants217.tsv`, hash unchanged: 7 OK. No data file, number or label of this case changes (data unchanged). Found by Firefly at the cycle 267 gate (I-538 legacy lists); CORRECTIONS row 33.

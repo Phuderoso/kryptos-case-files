@@ -1,0 +1,7 @@
+# SHA256SUMS.raw — hash-only record of cycle 216 inputs that are NOT in this repository.
+# These files (the compiled binary gron216 and the scope files alpha.bin, bank.bin, all.bin) stayed outside the repo; this list cannot be checked with 'sha256sum -c'.
+# Split out of SHA256SUMS on 2026-12-10 (cycle 267b, CORRECTIONS row 32); hashes and bare names copied unchanged from the original 14-line file.
+40968370dcc81ac85235f6a0b5bdbef3d33b206f17158659485ad4fb6a052495  gron216
+2b4ffb693ddd62965ba0e30ccf165f63cdc3916c950d8a28370c0ec05113c84b  alpha.bin
+004ffc248d17e1a3fbb918122d580c4a0b2461ab4f4d43f3efbdc2e006e7e862  bank.bin
+8a9e1b3200cf803cc03fda7f60d0e181dacf479b127077c2632d818a45f9e857  all.bin

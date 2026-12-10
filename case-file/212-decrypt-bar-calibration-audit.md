@@ -96,3 +96,6 @@ class disagree 1 vs 1) and **−6.431 when a tied class reads '?'** (her rule). 
 **House rule from cycle 227 (pre-registered in PREREG227):** a residue class whose crib-seat values tie for the top multiplicity
 reads '?' and enters neither `known` nor any NC quadgram (`kb227.c`; `KB_TIE_FIRST=1` restores the old convention for audits).
 Credit: the Voynich desk found and diagnosed the convention difference.
+
+## Addendum (cycle 267b) — Adendo 2026-12-10: SHA256SUMS paths written from the repo root
+The text above is kept as written. As published in cycle 226, `data/cycle226/SHA256SUMS` (61 lines: 1 comment + 60 hashes) had 9 paths `tools/cycle226/…` written relative to the repo root, so `sha256sum -c`, run in the list's folder, gave 51 OK and 9 unreadable. The 9 files are committed and their hashes match (none changed after the list). The paths are now `../../tools/cycle226/…`, as in cycle 265: 60 OK. The comment line with the hashes of the uncommitted inputs is kept as written. No data file, number or label of this case changes (data unchanged). Found by Firefly at the cycle 267 gate (I-538 legacy lists); CORRECTIONS row 34.

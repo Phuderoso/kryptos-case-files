@@ -1,0 +1,4 @@
+# SHA256SUMS.raw — hash-only record of the cycle 256 output null256.npz, which is NOT in this repository (support backup only).
+# This list cannot be checked with 'sha256sum -c'.
+# Split out of SHA256SUMS on 2026-12-10 (cycle 267b, CORRECTIONS row 36); hash copied unchanged from the original line, whose inline note (a local path) is not carried over.
+22409d1b7ee37a015c0f01c2a812a9bdafd6ae891a043904fd59ff0aa242c6e1  null256.npz
