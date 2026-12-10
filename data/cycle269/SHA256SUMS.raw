@@ -1,0 +1,5 @@
+# SHA256SUMS.raw — hash-only record of cycle 269 inputs/outputs NOT in this repository (not checkable with sha256sum -c).
+# fold269 = gcc -O2 -fopenmp tools/cycle269/fold269.c (this box); qg.bin = house quadgram table (also used in cycle 266); carter1.txt = English source of the plants.
+e2b94ce872f4957bb8abb4426df5c34d50040a2e2fe58f6dcfdbc6c7bec389ee  binary/fold269
+support/qg.bin
+support/carter1.txt

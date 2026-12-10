@@ -1,0 +1,6 @@
+SUM K4 units_sym 791 units_ord 2792 configs 4471584 feasible_free 3978000 det 3978000 strict 0 oneW 0 maxm 8 bij_tables S1 0 S2 0 S3a 624 S3b 624 of 624
+NULL1 strict 0 oneW 0 maxm 8
+NULL2 strict 0 oneW 0 maxm 7
+NULL3 strict 0 oneW 0 maxm 8
+plants recovered 26 of 26
+recount 300 configs mismatches 0

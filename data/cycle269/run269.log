@@ -1,0 +1,52 @@
+SUM K4 units_sym 791 units_ord 2792 configs 4471584 feasible_free 3978000 det 3978000 strict 0 oneW 0 maxm 8 bij_tables S1 0 S2 0 S3a 624 S3b 624 of 624
+NULL1 209952 strict 0 oneW 0 maxm 8 bestQ -6.9406
+NULL2 209953 strict 0 oneW 0 maxm 7 bestQ -6.9578
+NULL3 209954 strict 0 oneW 0 maxm 8 bestQ -6.8284
+NULL4 209955 strict 0 oneW 0 maxm 7 bestQ -6.9726
+NULL5 209956 strict 0 oneW 0 maxm 8 bestQ -6.9383
+NULL6 209957 strict 0 oneW 0 maxm 8 bestQ -6.8629
+NULL7 209958 strict 0 oneW 0 maxm 8 bestQ -6.9838
+NULL8 209959 strict 0 oneW 0 maxm 8 bestQ -6.8507
+NULL9 209960 strict 0 oneW 0 maxm 8 bestQ -6.8577
+NULL10 209961 strict 0 oneW 0 maxm 7 bestQ -6.9496
+NULL11 209962 strict 0 oneW 0 maxm 8 bestQ -6.9826
+NULL12 209963 strict 0 oneW 0 maxm 7 bestQ -6.6442
+NULL13 209964 strict 0 oneW 0 maxm 9 bestQ -6.8234
+NULL14 209965 strict 0 oneW 0 maxm 7 bestQ -6.99
+NULL15 209966 strict 0 oneW 0 maxm 7 bestQ -6.9486
+NULL16 209967 strict 0 oneW 0 maxm 8 bestQ -6.9394
+NULL17 209968 strict 0 oneW 0 maxm 7 bestQ -6.7222
+NULL18 209969 strict 0 oneW 0 maxm 7 bestQ -6.9185
+NULL19 209970 strict 0 oneW 0 maxm 8 bestQ -7.0727
+NULL20 209971 strict 0 oneW 0 maxm 7 bestQ -6.8806
+P00 strict S1 recovered hits 1 top-Q not a hit
+P01 strict S2 recovered hits 3 top-Q not a hit
+P02 strict S3a recovered hits 110 top-Q is a hit
+P03 strict S3b recovered hits 110 top-Q is a hit
+P04 strict S1 recovered hits 2 top-Q not a hit
+P05 strict S2 recovered hits 3 top-Q not a hit
+P06 strict S3a recovered hits 26 top-Q is a hit
+P07 strict S3b recovered hits 5 top-Q is a hit
+P08 strict S1 recovered hits 2 top-Q not a hit
+P09 strict S2 recovered hits 14 top-Q not a hit
+P10 strict S3a recovered hits 115 top-Q is a hit
+P11 strict S3b recovered hits 5 top-Q is a hit
+P12 strict S1 recovered hits 2 top-Q not a hit
+P13 strict S2 recovered hits 1 top-Q not a hit
+P14 strict S3a recovered hits 1 top-Q is a hit
+P15 strict S3b recovered hits 26 top-Q is a hit
+P16 strict S1 recovered hits 1 top-Q not a hit
+P17 strict S2 recovered hits 1 top-Q not a hit
+P18 strict S3a recovered hits 30 top-Q is a hit
+P19 strict S3b recovered hits 30 top-Q is a hit
+P20 oneerr S1 recovered hits 5 top-Q not a hit
+P21 oneerr S2 recovered hits 1 top-Q not a hit
+P22 oneerr S3a recovered hits 26 top-Q is a hit
+P23 oneerr S3b recovered hits 1 top-Q is a hit
+P24 oneerr S1 recovered hits 5 top-Q not a hit
+P25 oneerr S2 recovered hits 13 top-Q not a hit
+PLANTS recovered 26 of 26
+
+real	1m28.181s
+user	2m8.442s
+sys	0m0.420s

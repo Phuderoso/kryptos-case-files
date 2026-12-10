@@ -1,0 +1,14 @@
+raw geometries 7056 crib-crib pairs histogram [(0, 1176), (3, 312), (4, 600), (5, 264), (8, 552), (9, 36), (10, 2046), (11, 2070)]
+with < 4 crib-crib pairs: 1488 (21.1 %); with 0: 1176
+shape 14x7 fold H min 0 max 11
+shape 14x7 fold V min 0 max 9
+shape 14x7 fold HV min 10 max 11
+shape 7x14 fold H min 0 max 9
+shape 7x14 fold V min 0 max 11
+shape 7x14 fold HV min 10 max 11
+shape 2x49 fold H min 4 max 11
+shape 2x49 fold V min 3 max 11
+shape 2x49 fold HV min 4 max 11
+shape 49x2 fold H min 3 max 11
+shape 49x2 fold V min 4 max 11
+shape 49x2 fold HV min 4 max 11

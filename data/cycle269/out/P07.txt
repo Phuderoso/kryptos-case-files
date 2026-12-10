@@ -1,0 +1,63 @@
+SUM P07 units_sym 791 units_ord 2792 configs 4471584 feasible_free 3978000 det 3978000 strict 5 oneW 5 maxm 24 bij_tables S1 0 S2 0 S3a 624 S3b 624 of 624
+CELL P07 S1 H 14x7 units_cfg 117312 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 H 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 H 2x49 units_cfg 91104 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 H 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 V 14x7 units_cfg 104832 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 V 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 V 2x49 units_cfg 119808 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 V 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 HV 14x7 units_cfg 60528 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 HV 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 HV 2x49 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S1 HV 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 H 14x7 units_cfg 117312 feasible_free 117312 det 117312 strict 0 oneW 0
+CELL P07 S2 H 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 H 2x49 units_cfg 91104 feasible_free 91104 det 91104 strict 0 oneW 0
+CELL P07 S2 H 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 V 14x7 units_cfg 104832 feasible_free 104832 det 104832 strict 0 oneW 0
+CELL P07 S2 V 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 V 2x49 units_cfg 119808 feasible_free 119808 det 119808 strict 0 oneW 0
+CELL P07 S2 V 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 HV 14x7 units_cfg 60528 feasible_free 60528 det 60528 strict 0 oneW 0
+CELL P07 S2 HV 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 HV 2x49 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S2 HV 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3a H 14x7 units_cfg 230880 feasible_free 230880 det 230880 strict 0 oneW 0
+CELL P07 S3a H 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3a H 2x49 units_cfg 152256 feasible_free 152256 det 152256 strict 0 oneW 0
+CELL P07 S3a H 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3a V 14x7 units_cfg 209664 feasible_free 209664 det 209664 strict 0 oneW 0
+CELL P07 S3a V 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3a V 2x49 units_cfg 239616 feasible_free 239616 det 239616 strict 0 oneW 0
+CELL P07 S3a V 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3a HV 14x7 units_cfg 242112 feasible_free 242112 det 242112 strict 1 oneW 1
+CELL P07 S3a HV 7x14 units_cfg 243360 feasible_free 243360 det 243360 strict 0 oneW 0
+CELL P07 S3a HV 2x49 units_cfg 181584 feasible_free 181584 det 181584 strict 0 oneW 0
+CELL P07 S3a HV 49x2 units_cfg 242736 feasible_free 242736 det 242736 strict 0 oneW 0
+CELL P07 S3b H 14x7 units_cfg 230880 feasible_free 230880 det 230880 strict 0 oneW 0
+CELL P07 S3b H 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3b H 2x49 units_cfg 152256 feasible_free 152256 det 152256 strict 0 oneW 0
+CELL P07 S3b H 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3b V 14x7 units_cfg 209664 feasible_free 209664 det 209664 strict 0 oneW 0
+CELL P07 S3b V 7x14 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3b V 2x49 units_cfg 239616 feasible_free 239616 det 239616 strict 0 oneW 0
+CELL P07 S3b V 49x2 units_cfg 0 feasible_free 0 det 0 strict 0 oneW 0
+CELL P07 S3b HV 14x7 units_cfg 242112 feasible_free 242112 det 242112 strict 2 oneW 2
+CELL P07 S3b HV 7x14 units_cfg 243360 feasible_free 243360 det 243360 strict 1 oneW 1
+CELL P07 S3b HV 2x49 units_cfg 181584 feasible_free 181584 det 181584 strict 0 oneW 0
+CELL P07 S3b HV 49x2 units_cfg 242736 feasible_free 242736 det 242736 strict 1 oneW 1
+HIST P07 1623156 1464484 652606 185654 41400 7823 1490 240 378 287 120 24 116 12 8 7 5 5 160 10 0 10 0 0 5
+BEST P07 0 q -4.5426 S3b VB ap0 ak1 ac1 d16 mism0 unit(sh0 path0 foldHV n31 o0) USRUSHESANDWATERFOWLSEASTNORTHEASTEEPLATELXIVONTHEFRONTPANELOFTBERLINCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 1 q -4.6384 S3b VB ap0 ak1 ac1 d16 mism0 unit(sh3 path2 foldHV n31 o1) USRUSHESANDWATERFOWLSEASTNORTHEASTEEPLATELXIVONETEFRONTPANELOFTBERLINCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 2 q -4.6872 S3b VB ap0 ak1 ac1 d16 mism3 unit(sh0 path0 foldHV n30 o0) USRUSHESANDWATERFOWLSEASTNORTHVASTEEPLATELXIVONTHEFRONTPANELOFTBENAINCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 3 q -4.6995 S3b VB ap0 ak1 ac1 d16 mism5 unit(sh0 path0 foldHV n29 o0) USRUSHESANDWATERFOWLSEASTNORTNVASTEEPLATELXIVONTHEFRONTPANELOFTBENTUNCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 4 q -4.7469 S3b VB ap0 ak1 ac1 d16 mism3 unit(sh0 path0 foldHV n32 o0) USRUSHESANDWATERFOWLSEASTNORTHEUSTEEPLATELXIVONTHEFRONTPANELOFTBXMLINCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 5 q -4.7830 S3b VB ap0 ak1 ac1 d16 mism3 unit(sh3 path2 foldHV n30 o1) USRUSHESANDWATERFOWLSEASTNORTHVASTEEPLATELXIVONETEFRONTPANELOFTBENAINCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 6 q -4.7952 S3b VB ap0 ak1 ac1 d16 mism5 unit(sh3 path2 foldHV n29 o1) USRUSHESANDWATERFOWLSEASTNORTNVASTEEPLATELXIVONETEFRONTPANELOFTBENTUNCLOCKHEBACKOFTHETHRONEISABEA
+BEST P07 7 q -4.7989 S3b VB ap0 ak1 ac1 d16 mism7 unit(sh0 path0 foldHV n28 o0) USRUSHESANDWATERFOWLSEASTNORENVASTEEPLATELXIVONTHEFRONTPANELOFTBENTFJCLOCKHEBACKOFTHETHRONEISABEA
+HIT P07 S3a VB ap0 ak1 ac1 d16 mism0 det1 unit(sh0 path5 foldHV n31 o1) pairs=7:89,8:88,9:87,10:86,11:85,12:84,13:83,14:82,15:81,16:80,17:79,18:78,19:77,20:76,34:61,35:60,36:59,37:58,38:57,39:56,40:55,41:54,42:53,43:52,44:51,45:50,46:49,47:48,62:33,63:32,64:31,66:30,67:29,68:28,69:27,70:26,71:25,72:24,73:23,74:22,75:21,90:6,91:5,92:4,93:3,94:2,95:1,96:0
+HIT P07 S3b VB ap0 ak1 ac1 d16 mism0 det1 unit(sh0 path0 foldHV n31 o0) pairs=0:96,1:95,2:94,3:93,4:92,5:91,6:90,7:89,8:88,9:87,10:86,11:85,12:84,13:83,14:82,15:81,16:80,17:79,18:78,19:77,20:76,21:75,22:74,23:73,24:72,25:71,26:70,27:69,28:68,29:67,30:66,31:64,32:63,33:62,34:61,35:60,36:59,37:58,38:57,39:56,40:55,41:54,42:53,43:52,44:51,45:50,46:49,47:48
+HIT P07 S3b VB ap0 ak1 ac1 d16 mism0 det1 unit(sh0 path4 foldHV n31 o1) pairs=0:96,1:95,2:94,3:93,4:92,5:91,6:90,21:75,22:74,23:73,24:72,25:71,26:70,27:69,28:68,29:67,30:66,31:64,32:63,33:62,48:47,49:46,50:45,51:44,52:43,53:42,54:41,55:40,56:39,57:38,58:37,59:36,60:35,61:34,76:20,77:19,78:18,79:17,80:16,81:15,82:14,83:13,84:12,85:11,86:10,87:9,88:8,89:7
+HIT P07 S3b VB ap0 ak1 ac1 d16 mism0 det1 unit(sh1 path1 foldHV n31 o1) pairs=0:96,1:95,2:94,3:93,4:92,5:91,6:90,7:89,8:88,9:87,10:86,11:85,12:84,13:83,14:82,15:81,16:80,17:79,18:78,19:77,20:76,21:75,22:74,23:73,24:72,25:71,26:70,27:69,28:68,29:67,30:66,31:64,32:63,33:62,34:61,35:60,36:59,37:58,38:57,39:56,40:55,48:47,49:46,50:45,51:44,52:43,53:42,54:41
+HIT P07 S3b VB ap0 ak1 ac1 d16 mism0 det1 unit(sh3 path2 foldHV n31 o1) pairs=0:96,1:95,2:94,3:93,4:92,5:91,6:90,7:89,8:88,9:87,10:86,11:85,12:84,13:83,14:82,15:81,16:80,17:79,18:78,19:77,20:76,21:75,22:74,23:73,24:72,25:71,26:70,27:69,28:68,29:67,30:66,31:64,32:63,33:62,34:61,35:60,36:59,37:58,38:57,39:56,40:55,41:54,42:53,43:52,44:51,45:50,46:49,48:47
