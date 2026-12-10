@@ -13,7 +13,12 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdint.h>
+#ifdef _OPENMP
 #include <omp.h>
+#else
+#define omp_get_max_threads() 1
+#define omp_get_thread_num() 0
+#endif
 #define NT 97
 static const char *KA="KRYPTOSABCDEFGHIJLMNQUVWXZ";
 static int AL[2][26], ALI[2][26]; /* AL[a][letter]=index ; ALI[a][index]=letter */
