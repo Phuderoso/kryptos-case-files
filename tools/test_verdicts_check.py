@@ -3,7 +3,7 @@
 Uso, na raiz do repo:  python3 tools/test_verdicts_check.py [--voynich <clone de voynich-case-files>]
 Os repos de teste sao montados em diretorio temporario do sistema. O teste negativo quebra uma linha de proposito
 e exige que o validador falhe. Com --voynich, confere tambem o VERDICTS.csv real do clone indicado (somente leitura)."""
-import csv, os, shutil, subprocess, sys, tempfile, unittest
+import csv, os, re, shutil, subprocess, sys, tempfile, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -62,6 +62,9 @@ class KryptosRepo(unittest.TestCase):
         code, out = run(ROOT, "VERDICTS.csv", "--git")
         self.assertEqual(code, 0, out)
         self.assertRegex(out, r"^OK: \d+ linhas, \d+ casos, schema v1\n$")  # counts grow every cycle; was hard-coded 936 / 252
+        m = re.match(r"^OK: (\d+) linhas, (\d+) casos", out)
+        self.assertGreaterEqual(int(m.group(1)), 947, out)  # floor (cycle 271): rows only grow
+        self.assertGreaterEqual(int(m.group(2)), 254, out)  # floor (cycle 271): cases only grow
 
     def test_explicit_kryptos_same_output(self):
         a = run(ROOT, "VERDICTS.csv", "--git")
@@ -172,7 +175,7 @@ class VoynichReal(unittest.TestCase):
     def test_real_voynich_csv_runs_without_crash(self):
         code, out = run(VOYNICH, "VERDICTS.csv", "--git")
         self.assertNotIn("Traceback", out)
-        self.assertIn("259 linhas", out)
+        self.assertRegex(out, r"\b\d+ linhas\b")  # cycle 271: the external CSV grows; was hard-coded 259
 
 
 if __name__ == "__main__":

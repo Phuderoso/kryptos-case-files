@@ -60,3 +60,8 @@ Not tested: other grids (97 is prime; 98 only as above), diagonal or off-centre 
 
 ## Reproduce
 `gcc -O2 -fopenmp -o fold269 tools/cycle269/fold269.c`; `python3 tools/cycle269/mk269.py nulls k4.txt 209952 20`; `python3 tools/cycle269/mk269.py plants k4.txt carter1.txt 209951` (carter1.txt: Gutenberg text, offset 30,000); `K4=k4.txt python3 tools/cycle269/run269.py ./fold269 qg.bin out`; `python3 tools/cycle269/recount269.py ./fold269 <text> 209972 3000`. CI: `ci/recipes/c269.sh` (reduced, ≈ 15 s).
+
+## Addendum 2026-12-10 (cycle 271, CORRECTIONS row 38)
+- **"unchanged" was wrong.** The docstring of `ci/check_c269.py` and the cycle 269 entry of `ci/reduced.yaml` call `fold269.c` "unchanged". It was amended after the data commit, in a8a6881 (the `#ifndef _OPENMP` stub of item 4 above; census output identical). The yaml entry now says so; the docstring is left as published because `data/cycle269/SHA256SUMS` hashes that file. No registered number changes.
+- **Missing hashes.** `data/cycle269/SHA256SUMS.raw` listed `support/qg.bin` and `support/carter1.txt` as bare paths. Hashes added (qg.bin 4a02ba4e…9f69, the same table as cycles 226, 266 and 270; carter1.txt 05e90d80…2f46), each checked by reproduction: `fold269 run` on NULL1 with that qg.bin gives bestQ −6.9406, as in `run269.log`; `mk269.py plants` with that carter1.txt and seed 209951 rebuilds `tools/cycle269/plants269.tsv` byte for byte.
+- **Test.** `tools/test_verdicts_check.py` now has a floor (≥ 947 rows, ≥ 254 cases) and no longer asserts exactly 259 rows in the external Voynich CSV (it grows).

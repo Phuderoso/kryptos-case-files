@@ -1,5 +1,6 @@
 # SHA256SUMS.raw — hash-only record of cycle 269 inputs/outputs NOT in this repository (not checkable with sha256sum -c).
 # fold269 = gcc -O2 -fopenmp tools/cycle269/fold269.c (this box); qg.bin = house quadgram table (also used in cycle 266); carter1.txt = English source of the plants.
 e2b94ce872f4957bb8abb4426df5c34d50040a2e2fe58f6dcfdbc6c7bec389ee  binary/fold269
-support/qg.bin
-support/carter1.txt
+4a02ba4eca0b6840a3a5eafe00678e854b25703c36b99e9e26a7697d4ed89f69  support/qg.bin
+05e90d80a0e4469f523156381764c219b571c656d83360fed2dfabbbdaf12f46  support/carter1.txt
+# 2026-12-10 (cycle 271, CORRECTIONS row 38): the two lines above were published as bare paths; hashes added. Verified by reproduction: fold269 with this qg.bin gives NULL1 bestQ -6.9406 as in the registered run, and mk269.py plants with this carter1.txt (seed 209951) rebuilds tools/cycle269/plants269.tsv byte for byte.
