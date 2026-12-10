@@ -205,6 +205,12 @@ def main():
             say("  => ciclo %d: %s" % (n, "OK" if cok else "FALHOU"))
     for n in cyc:
         do_cycle(n)
+    # Regra da casa (ciclo 267): SHA256SUMS so lista arquivos commitados e nunca a si mesmo (ci/check_sha256sums.py).
+    r = subprocess.run([sys.executable, "ci/check_sha256sums.py", "."], capture_output=True, text=True)
+    for l in r.stdout.splitlines():
+        say(l)
+    if r.returncode != 0:
+        FAILS.append("SHA256SUMS")
     say("")
     say("RESULTADO: %s" % ("FALHOU em " + ", ".join(map(str, FAILS)) if FAILS else "OK (%d ciclo(s))" % len(cyc)))
     sp = os.environ.get("GITHUB_STEP_SUMMARY")
