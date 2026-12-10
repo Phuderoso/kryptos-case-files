@@ -61,7 +61,7 @@ class KryptosRepo(unittest.TestCase):
     def test_kryptos_csv_ok(self):
         code, out = run(ROOT, "VERDICTS.csv", "--git")
         self.assertEqual(code, 0, out)
-        self.assertEqual(out, "OK: 936 linhas, 252 casos, schema v1\n")
+        self.assertRegex(out, r"^OK: \d+ linhas, \d+ casos, schema v1\n$")  # counts grow every cycle; was hard-coded 936 / 252
 
     def test_explicit_kryptos_same_output(self):
         a = run(ROOT, "VERDICTS.csv", "--git")
