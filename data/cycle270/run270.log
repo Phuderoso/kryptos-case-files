@@ -1,0 +1,42 @@
+08:33:42 plant 0 direct seat -1 H lines 1 PASS | T rows=1 pairforms=46722336624 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:43 plant 1 direct seat 1 H lines 1 PASS | T rows=1 pairforms=46185298272 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:43 plant 2 direct seat -1 H lines 1 PASS | T rows=1 pairforms=46722336624 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:43 plant 3 direct seat 11 H lines 2 PASS | T rows=1 pairforms=46722336624 windows=2064 hits24=0 hits23=2 | # lines 2 agreement mismatches 0
+08:33:43 plant 4 direct seat -1 H lines 1 PASS | T rows=1 pairforms=46722336624 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:43 plant 5 direct seat 1 H lines 2 PASS | T rows=1 pairforms=46185298272 windows=2064 hits24=0 hits23=2 | # lines 2 agreement mismatches 0
+08:33:43 plant 6 direct seat -1 H lines 2 PASS | T rows=1 pairforms=46185298272 windows=2064 hits24=2 hits23=0 | # lines 2 agreement mismatches 0
+08:33:43 plant 7 direct seat 7 H lines 2 PASS | T rows=1 pairforms=46185298272 windows=2064 hits24=0 hits23=2 | # lines 2 agreement mismatches 0
+08:33:43 plant 8 bank seat -1 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:44 plant 9 bank seat 4 H lines 1 PASS | T rows=82 pairforms=20404224 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:44 plant 10 bank seat -1 H lines 1 PASS | T rows=82 pairforms=20404224 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:44 plant 11 bank seat 10 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:44 plant 12 bank seat -1 H lines 1 PASS | T rows=82 pairforms=20404224 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:45 plant 13 bank seat 7 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:45 plant 14 bank seat -1 H lines 1 PASS | T rows=82 pairforms=20404224 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:45 plant 15 bank seat 22 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:46 plant 16 all seat -1 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:46 plant 17 all seat 16 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:46 plant 18 all seat -1 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:46 plant 19 all seat 17 H lines 2 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=2 | # lines 2 agreement mismatches 0
+08:33:47 plant 20 all seat -1 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=1 hits23=0 | # lines 1 agreement mismatches 0
+08:33:47 plant 21 all seat 14 H lines 1 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=1 | # lines 1 agreement mismatches 0
+08:33:47 plant 22 all seat -1 H lines 2 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=2 hits23=0 | # lines 2 agreement mismatches 0
+08:33:47 plant 23 all seat 17 H lines 2 PASS | T rows=83 pairforms=20653056 windows=2064 hits24=0 hits23=2 | # lines 2 agreement mismatches 0
+08:33:47 GATE P 24 of 24 5s
+08:33:55 qplant Q0 PASS top -4.5780 planted X Y form w 141 118 0 1054 | top X=141 Y=118 form=0 w=1054 | S configs=128397312 n_ge_Tstar=1 max_score=-4.5780 | A best_agree=24 count=1
+08:34:02 qplant Q1 PASS top -4.3390 planted X Y form w 142 41 1 1231 | top X=142 Y=41 form=1 w=1231 | S configs=128397312 n_ge_Tstar=1 max_score=-4.3390 | A best_agree=24 count=1
+08:34:09 qplant Q2 PASS top -4.4565 planted X Y form w 21 103 2 654 | top X=21 Y=103 form=2 w=654 | S configs=128397312 n_ge_Tstar=1 max_score=-4.4565 | A best_agree=24 count=1
+08:34:17 qplant Q3 PASS top -4.5448 planted X Y form w 20 76 2 73 | top X=20 Y=76 form=2 w=73 | S configs=128397312 n_ge_Tstar=1 max_score=-4.5448 | A best_agree=24 count=1
+08:34:24 qplant Q4 PASS top -4.4029 planted X Y form w 112 68 1 1657 | top X=112 Y=68 form=1 w=1657 | S configs=128397312 n_ge_Tstar=1 max_score=-4.4029 | A best_agree=24 count=1
+08:34:32 qplant Q5 PASS top -4.2199 planted X Y form w 51 8 1 1508 | top X=51 Y=8 form=1 w=1508 | S configs=128397312 n_ge_Tstar=1 max_score=-4.2199 | A best_agree=24 count=2
+08:34:32 GATE Q 6 of 6 44s
+08:35:11 null 209973 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.7997 | A best_agree=10 count=3 39s
+08:36:01 null 209974 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.7798 | A best_agree=10 count=3 89s
+08:38:34 null 209975 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.8057 | A best_agree=10 count=1 243s
+08:41:05 null 209976 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.7664 | A best_agree=10 count=1 393s
+08:42:37 null 209977 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.8092 | A best_agree=9 count=20 486s
+08:43:12 null 209978 T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 | T rows=16507 pairforms=4107469824 windows=2064 hits24=0 hits23=0 | T rows=16579 pairforms=4125385728 windows=2064 hits24=0 hits23=0 | S configs=128397312 n_ge_Tstar=0 max_score=-6.7658 | A best_agree=10 count=3 521s
+08:43:15 K4 direct T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0 3s
+08:45:11 K4 bank T rows=165065 pairforms=41073454080 windows=2064 hits24=0 hits23=0 118s
+08:47:18 K4 all T rows=165782 pairforms=41251866624 windows=2064 hits24=0 hits23=0 246s
+08:47:26 K4 qg S configs=128397312 n_ge_Tstar=0 max_score=-6.8373 | A best_agree=9 count=17 | B -6.8373 X=15 Y=34 form=1 w=449 agree=3 NJECIAPWINIRJCWRRHW

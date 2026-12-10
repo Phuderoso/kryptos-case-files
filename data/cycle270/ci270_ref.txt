@@ -1,0 +1,6 @@
+keys270 2064 9c2d6a208eea45e06794ed5b13d3e19bcf951c205f1772a76f662984354b2d74
+nulls identical True
+K4 direct T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0
+direct plants recovered 8 of 8
+K4 Q S configs=128397312 n_ge_Tstar=0 max_score=-6.8373 | A best_agree=9 count=17
+Q0 top-1 is planted True

@@ -1,0 +1,4 @@
+K2 words 75 K1+K2+K3 words 163 SEVENTY at word {'W2_K2': 63, 'W4_K123': 76}
+rows 2064 derivation mismatches 0 rows not reaching SEVENTY 0 dropped {} kept 2064 constant-on-crib-seats 0 sha256 9c2d6a208eea45e06794ed5b13d3e19bcf951c205f1772a76f662984354b2d74
+kept by (list, family) {('234', 'W2_K2'): 750, ('234', 'W4_K123'): 970, ('233', 'W2_K2'): 150, ('233', 'W4_K123'): 194}
+plants 24 (seed 209979), quadgram plants 6 (seed 209980), nulls 6 (209973-209978)

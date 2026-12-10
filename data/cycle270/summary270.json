@@ -1,0 +1,66 @@
+{
+ "case": 253,
+ "cycle": 270,
+ "prereg_commit": "de496a1",
+ "windows": 2064,
+ "list_sha256": "9c2d6a208eea45e06794ed5b13d3e19bcf951c205f1772a76f662984354b2d74",
+ "gate_P": "24/24 (8 direct, 8 bank, 8 all.bin; 12 one-wrong), check237 agreement mismatches 0",
+ "gate_Q": "6/6 top-1 = planted (scores -4.578 .. -4.220)",
+ "nulls": {
+  "209973": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.7997,
+   "best_agree": 10
+  },
+  "209974": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.7798,
+   "best_agree": 10
+  },
+  "209975": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.8057,
+   "best_agree": 10
+  },
+  "209976": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.7664,
+   "best_agree": 10
+  },
+  "209977": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.8092,
+   "best_agree": 9
+  },
+  "209978": {
+   "direct": "0 hits23=0",
+   "bank_r10": "0 hits23=0",
+   "all_r10": "0 hits23=0",
+   "qmax": -6.7658,
+   "best_agree": 10
+  }
+ },
+ "K4": {
+  "direct": "0 hits23=0",
+  "bank": "0 hits23=0",
+  "all": "0 hits23=0",
+  "qmax": -6.8373,
+  "n_ge_Tstar": 0,
+  "best_agree": 9,
+  "q_nulls_ge": 6,
+  "q_p_rank": 1.0,
+  "agree_nulls_ge": 6
+ },
+ "seeds": "209973-209980",
+ "next_seed": 209981
+}

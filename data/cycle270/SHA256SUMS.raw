@@ -1,0 +1,22 @@
+# SHA256SUMS.raw — hash-only record of cycle 270 inputs/outputs NOT in this repository (not checkable with sha256sum -c).
+# Support bins as published by earlier cycles (hashes also in tools/cycle235/HASHES235.txt, HASHES243.txt); binaries built on this box: gcc -O3 -fopenmp (gn217), gcc -O3 -march=native -fopenmp (qg270).
+9c2d6a208eea45e06794ed5b13d3e19bcf951c205f1772a76f662984354b2d74  support/keys270.bin
+2b4ffb693ddd62965ba0e30ccf165f63cdc3916c950d8a28370c0ec05113c84b  support/alpha.bin
+e0c1b627f6316b89d2cc4a5158e01374ccd1350f8c7b41e91eb55c0608e2a790  support/themed144.bin
+004ffc248d17e1a3fbb918122d580c4a0b2461ab4f4d43f3efbdc2e006e7e862  support/bank.bin
+8a9e1b3200cf803cc03fda7f60d0e181dacf479b127077c2632d818a45f9e857  support/all.bin
+4a02ba4eca0b6840a3a5eafe00678e854b25703c36b99e9e26a7697d4ed89f69  support/qg.bin
+70c628cf1420cc6f6bae03450c068e2be9a53fe6e737c1e647b9e5bb2e99ee1c  support/quadgrams.json
+b81e8e7bd91e55e060e7c0be69d445ce97017d42b115501e90f389deb65d2615  support/k123_eng.txt
+d9674e6512582e9a3c7f04e3170c2a3cc0f3b62b3e506e6098b40e048623c42d  support/keys217.bin
+e3f46e438b2131bb76dde8bec897567ed51c2641166ef9574e6d404cebfdb872  support/keys218.bin
+7ce38188bf07c5bcf903829212032d741eaab26b2ed3629e3012136c8389925f  support/keys221.bin
+aef84534c6a53c9d0dd4415c8bd0f5a76d67635cf364e481cd75f47d022d4cfe  support/keys221a.bin
+d99c3badf9922f62ce93b5b712c211f175f6ad175a21a69cfa2698770627f8b8  support/keys222b.bin
+4d03ca5b3741857462b076304dea3ab29ae6aac530a5abc8209bf6ff6711a33e  support/keys233.bin
+369313455222b5cd4b1f581575d5757288a6e519cbad482dfbd282bd88f3e365  support/keys234.bin
+6707dda27020d88ef99ee62f721ad49f3b93f70b99f04d4df6acdc18f24946cc  support/keys236.bin
+b43e35dbd1d2bf3e6396ef7219901d2c03aa254a277c98dae7a619be59ae414f  support/keys237.bin
+4bcec305f6e48d5e35c3f3e3480240be2a9ae1539d825e539305871fc22d00ae  support/keys239.bin
+a3d6ed0fd496d7d958cf65928c7d5458395c3130486cfdde738b9a1eecc82b05  binary/gn217
+3d02bf0446dbccc3e8bb1bd07d05b6a81e09511c9a97cb517643cc9623ffe5fc  binary/qg270

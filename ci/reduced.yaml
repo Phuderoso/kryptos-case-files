@@ -200,6 +200,15 @@ cycles:
     cells: "K4 census of the fold-partner family (4,471,584 configurations: strict / one-wrong / determined counts), 3 of the 20 nulls, the 26 registered plants (planted configuration among the hits) and a 300-config Python recount (ci/check_c269.py; fold269.c, mk269.py, recount269.py unchanged)"
     expected: "ci269.txt identical to data/cycle269/ci269_ref.txt (diff)"
     notes: "~15 s. Needs gcc with OpenMP and python3. Quadgram statistics (qg.bin), the full output of the 20 nulls and the 3,000-config recounts: committed in data/cycle269/ (recount269.txt, out/) or hash only (data/cycle269/SHA256SUMS.raw)."
+  270:
+    mode: recipe
+    recipe: ci/recipes/c270.sh
+    subset: reduced
+    case: 253
+    seeds: {nulls: "209973-209978", plants: 209979, qplants: 209980}
+    cells: "re-derivation of the 2,064 corrected K2 word-length windows (keys270.bin sha256), the 6 nulls regenerated, K4 gn217 direct at full scale, the 8 direct plants on their slices, Part Q (qg270) on K4 and on quadgram plant Q0 (ci/check_c270.py; gn217.c, qg270.c unchanged)"
+    expected: "ci270.txt identical to data/cycle270/ci270_ref.txt (diff)"
+    notes: "~40 s. Needs gcc with OpenMP and python3. bank.bin / all.bin scopes (K4, nulls at row stride 10, 16 family plants): committed outputs in data/cycle270/out/, inputs hash only (data/cycle270/SHA256SUMS.raw)."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}

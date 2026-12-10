@@ -1,0 +1,2 @@
+H perm=112842 dir=0 ix=1 X=119 Y=55 form=0 w=1961 agree=24
+T rows=83 pairforms=20653056 windows=2064 hits24=1 hits23=0

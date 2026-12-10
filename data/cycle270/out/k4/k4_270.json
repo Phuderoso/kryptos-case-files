@@ -1,0 +1,10 @@
+{
+ "direct": "T rows=1 pairforms=46577873307312 windows=2064 hits24=0 hits23=0",
+ "bank": "T rows=165065 pairforms=41073454080 windows=2064 hits24=0 hits23=0",
+ "all": "T rows=165782 pairforms=41251866624 windows=2064 hits24=0 hits23=0",
+ "qg": {
+  "A": "A best_agree=9 count=17",
+  "S": "S configs=128397312 n_ge_Tstar=0 max_score=-6.8373",
+  "best": "B -6.8373 X=15 Y=34 form=1 w=449 agree=3 NJECIAPWINIRJCWRRHWBAMHSMBPRETILLEIAAWNLBKDDQRKQAGOKSMASTMORZVDGQFLNPOSGREAVLEENOCKFLOEINITIDECOC"
+ }
+}
