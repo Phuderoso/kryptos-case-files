@@ -14,7 +14,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 K4 = "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR"
 POS = list(range(21, 34)) + list(range(63, 74)); CRIB = "EASTNORTHEAST" + "BERLINCLOCK"
-BANK = os.environ.get('BANK272', "/home/box/kryptos_support_backup/perms97.bin")
+BANK = os.environ.get("BANK272", os.path.expanduser("~/kryptos_support_backup/perms97.bin"))
 BANK_SHA = "004ffc248d17e1a3fbb918122d580c4a0b2461ab4f4d43f3efbdc2e006e7e862"
 SEEDS = dict(plants=209981, D_null=209982, A_null=209983, subset=209984, smoke=209985, dom=209986)   # dom uses 209986 (declared in PREREG272 as extra)
 NA = int(os.environ.get('NA272', 20)); NSUB = 330131   # NSUB = all frames (the scan is fast enough: ~6 s per text)
