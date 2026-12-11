@@ -153,9 +153,10 @@ def run(k4flag):
                             direct_p=float((1 + (dn >= dk).sum()) / (len(dn) + 1)), pass_direct=nd0 / len(dn), pass_direct_ci=[lo, hi],
                             K4_sub=sk, sub_null_min=int(sn.min()), sub_null_max=int(sn.max()), pass_sub=ns0 / len(sn), pass_sub_ci=[slo, shi]))
     # family on the direct frame: per-cell p over the 208 cells, min-p vs the nulls' own min-p (rank) 
-    pc = np.array([(1 + (MD[1:, k] >= MD[0, k]).sum()) / (len(MD) ) for k in range(208)])
-    nullp = np.zeros((len(MD) - 1, 208))
-    for t in range(1, len(MD)): nullp[t - 1] = [(1 + (MD[1:, k] >= MD[t, k]).sum()) / len(MD) for k in range(208)]
+    pc = np.array([(1 + (MD[1:, k] >= MD[0, k]).sum()) / len(MD) for k in range(208)])
+    srt = np.sort(MD[1:], axis=0); nn = len(MD)                  # tail counts by searchsorted (vectorised; same value as the direct count)
+    def tailp(vals, k): return (1 + (len(srt) - np.searchsorted(srt[:, k], vals, side='left'))) / nn
+    nullp = np.stack([tailp(MD[1:, k], k) for k in range(208)], axis=1)
     fam_p = float((1 + (nullp.min(1) <= pc.min()).sum()) / len(MD))
     first24 = {w: next((r['p'] for r in tab if r['w'] == w and r['M'] == 24), None) for w in range(4)}
     summ = dict(smoke=smoke, seeds=SEEDS, NA=NA, ND=ND, NSUB=NSUB, nframes=len(F), gates={k: list(v) for k, v in g.items()}, table=tab, first_p_empty=first24,

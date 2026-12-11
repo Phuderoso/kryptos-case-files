@@ -1,3 +1,5 @@
 3f70b2b2efd77d86dc624eb8af3438d94ece0da7b47ab54e5cc1e853e91829b1  afb272.py
 ac8cf35ef75a345c97572f15a421a938d3affb0120818b05795d9192d9bd3591  afb272.c
 9a72244c69ad13101ad35284e7421875e824ec74539026f8bf47983ae1631dca  run272.sh
+# --- frozen at the PREREG272 commit (a214706) above; afb272.py was changed afterwards ONLY in the family-p tail count (nested Python loop -> searchsorted, same values, measured on the smoke run: family p 0.104 before and after). Current:
+2d02139de1aecfc974997cdfa5a4ba94d39efb078bab8c51c3ba2699ff65cd67  afb272.py

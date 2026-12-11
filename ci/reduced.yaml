@@ -218,6 +218,15 @@ cycles:
     cells: "HASHES*.txt census (tools/cycle271/hashaudit271.py, read-only) and its planted control (test_hashaudit271.py, 5 classes); census must equal data/cycle271/hashaudit271.tsv"
     expected: "control PASS and census identical to data/cycle271/hashaudit271.tsv (diff)"
     notes: "~2 s. python3 + git only. Audit cycle, no case file, no seed."
+  272:
+    mode: recipe
+    recipe: ci/recipes/c272.sh
+    subset: reduced
+    case: 254
+    seeds: {plants: 209981, D_null: 209982, A_null: 209983, dominance: 209986}
+    cells: "fast controls (testfast: 6 MILP recounts, 200 random-permutation plants, dominance over the case 248 keyword alphabets on 3 texts) and K4's 208 relaxed loads on the identity frame (afb272.py direct --k4)"
+    expected: "controls pass and ci272.txt identical to data/cycle272/ci272_ref.txt (diff)"
+    notes: "~15 s. Needs gcc with OpenMP, python3, numpy, scipy. All-frames scan (330,131 frames), 20 shuffles and the 10,000-shuffle direct statistic need perms97.bin (not in the repo): committed outputs in data/cycle272/."
   # --- Ciclos com SAT/SA: ficam em compile-and-hash-only ate haver subconjunto reduzido registrado. ---
   # (lista = tools/cycleN com pysat/CaDiCaL no codigo; ver `grep -l pysat tools/cycle*/*.py`)
   83:  {mode: compile-and-hash-only, heavy: true, reason: "SAT (pysat) periodos 7-8; as instancias estouravam 420 s cada", reduced: "nao registrado"}

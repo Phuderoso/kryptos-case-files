@@ -1,0 +1,10 @@
+afb272 run start 2026-12-11 00:24:00 MST NA 20 ND 10000
+frames 330131
+GATE recount (scipy MILP vs C, 208 cells each): 40/40
+GATE plants (random permutation alphabets): 2000/2000 relaxed >= true >= 24-e; relaxed == true in 776
+GATE dominance over case 248 keyword alphabets: 40320/40320
+gates done (76s)
+A exact scan over all frames done (82s)
+D direct done (84s)
+A subset done (214s)
+first p with M=24 per w: {0: 3, 1: 1, 2: 1, 3: 1}; direct min-p 0.0275, family p 0.109; wall 214s
